@@ -8844,7 +8844,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .phone-screen .m-ed-card {
   position: relative;
-  height: 156px;
+  height: 164px;
   border-radius: 15px;
   overflow: hidden;
   background: #061a33;
@@ -8858,7 +8858,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .phone-screen .m-ed-card--tall {
-  height: 188px;
+  height: 180px;
 }
 
 .phone-screen .m-ed-card:hover {
@@ -8988,9 +8988,9 @@ h1, h2, h3, h4, h5, h6 {
   overflow: hidden;
 }
 
-/* Trail Poster Card matched to 188px Masonry Slot */
+/* Trail Poster Card matched to 180px Masonry Slot */
 .phone-screen .m-ed-trail-card {
-  height: 188px;
+  height: 180px;
   border-radius: 15px;
   padding: 11px 10px;
 }
@@ -16368,27 +16368,53 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
 
   function renderGuide() {
     const filtered = getFilteredGuide();
-    const visible = filtered.slice(0, state.guideLimit);
+    const canShowTrail = !state.guideQuery && state.guideCat === 'all' && !state.guideFavOnly && filtered.length >= 3;
+    // Ensure total rendered 2-column Masonry cells are ALWAYS even so the bottom row closes with 2 cards side-by-side
+    const baseLimit = state.guideLimit % 2 === 0 ? state.guideLimit : state.guideLimit + 1;
+    const sliceLimit = canShowTrail && filtered.length > baseLimit ? baseLimit + 1 : baseLimit;
+    const visible = filtered.slice(0, sliceLimit);
     const activeCatObj = GUIDE_CATS.find((c) => c.key === state.guideCat);
     const govThumbs = GOV_DIR_10.length ? GOV_DIR_10 : TEN_GOVERNORATES;
     const hideGovOnCards = state.guideGov !== 'all';
 
-    // Build true 2-column Masonry cells with balanced staggered heights (zero dead gaps!)
-    const showTrailCard = !state.guideQuery && state.guideCat === 'all' && !state.guideFavOnly && visible.length >= 3;
+    // Build true 2-column Masonry cells with balanced staggered heights and paired bottom row
+    const showTrailCard = canShowTrail && visible.length >= 3 && (visible.length % 2 === 1 || visible.length >= 10);
     const rawItems = [];
     visible.forEach((p, idx) => {
       if (showTrailCard && idx === 1) {
-        rawItems.push({ kind: 'trail' });
+        rawItems.push({ kind: 'trail', variant: 'primary' });
       }
       rawItems.push({ kind: 'place', place: p });
     });
+    if (rawItems.length >= 3 && rawItems.length % 2 === 1) {
+      rawItems.push({ kind: 'trail', variant: 'companion' });
+    }
 
     const gridCells = rawItems.map((entry, cIdx) => {
       if (entry.kind === 'trail') {
-        const trailTitle = state.guideGov === 'المخواة' ? 'مسار ذي عين وشدا' : 'مسار قمم السراة';
-        const trailImg = state.guideGov === 'المخواة' ? 'ain' : 'almalad-forts-aerial';
+        const isCompanion = entry.variant === 'companion';
+        if (isCompanion && !canShowTrail) {
+          return `
+            <article class="m-ed-trail-card" data-plan-jump-map="1">
+              <img src="${MEDIA.raghdan || MEDIA.ain}" alt="رحلتي في الباحة" />
+              <div class="m-ed-trail-top">
+                <span class="m-ed-trail-kicker">رحلتي التفاعلية</span>
+                <h4>رتّب محطاتك على الخريطة</h4>
+              </div>
+              <div class="m-ed-trail-bottom">
+                <div class="m-ed-trail-sadu"></div>
+                <div class="m-ed-trail-cta-row">
+                  <span>افتح رحلتي</span>
+                  <span class="m-scenic-arrow-btn m-ed-trail-arrow" aria-hidden="true">${ic('arrow-diag', 'ic ic-sm')}</span>
+                </div>
+              </div>
+            </article>`;
+        }
+        const useTihamah = isCompanion ? state.guideGov !== 'المخواة' : state.guideGov === 'المخواة';
+        const trailTitle = useTihamah ? 'مسار ذي عين وشدا' : 'مسار قمم السراة';
+        const trailImg = useTihamah ? 'ain' : 'almalad-forts-aerial';
         return `
-          <article class="m-ed-trail-card" data-open-trail="${state.guideGov === 'المخواة' ? 'tihamah' : 'sarawat'}">
+          <article class="m-ed-trail-card" data-open-trail="${useTihamah ? 'tihamah' : 'sarawat'}">
             <img src="${MEDIA[trailImg] || MEDIA.ain}" alt="${trailTitle}" />
             <div class="m-ed-trail-top">
               <span class="m-ed-trail-kicker">مسار مختار</span>
@@ -19716,10 +19742,12 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
           ? [slugToGuideId('dhee-ain', 6), slugToGuideId('shada', 4), slugToGuideId('khalif', 20)]
           : [slugToGuideId('raghdan', 1), slugToGuideId('hussam', 2), slugToGuideId('khairah-forest-park', 8), slugToGuideId('khulb', 10)];
       state.plannerDays = 2;
-      state.plannerTab = 'trip';
+      state.tripOpenDays = [1];
       state.tripApproved = false;
-      navigate('planner');
-      showToast(kind === 'tihamah' ? 'تم تحميل مسار تهامة وذي عين في مخطط رحلتك ✓' : 'تم تحميل مسار قمم السراة في مخطط رحلتك ✓');
+      state.mapStyleFilter = 'all';
+      state.mapAutoPlay = true;
+      navigate('map');
+      showToast(kind === 'tihamah' ? 'تم تحميل مسار تهامة وذي عين في رحلتي ✓' : 'تم تحميل مسار قمم السراة في رحلتي ✓');
       return;
     }
 
