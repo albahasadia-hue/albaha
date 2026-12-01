@@ -13109,6 +13109,65 @@ html {
   }
 }
 
+/* ==========================================================================
+   HOME HERO DISPLAY TITLE SCALE & EDITORIAL GOLD EYEBROW UPGRADE
+   ("غابة رغدان" / "شلال غابة خيرة" / "قرية ذي عين" / "جبل شدا الأعلى" / "منتزه الأمير حسام")
+   ========================================================================== */
+.phone-screen .m-site-hero-overlay {
+  padding: 20px 14px 76px !important;
+}
+
+.phone-screen .m-site-hero-eyebrow {
+  font-size: clamp(0.75rem, 3.25cqi, 0.84rem) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  color: #fde68a !important;
+  margin-bottom: 6px !important;
+  gap: 8px !important;
+  text-shadow: 0 2px 10px rgba(4, 15, 32, 0.65) !important;
+}
+
+.phone-screen .m-site-hero-eyebrow::before,
+.phone-screen .m-site-hero-eyebrow::after {
+  width: 18px !important;
+  height: 1.5px !important;
+  border-radius: 99px;
+  background: linear-gradient(90deg, rgba(253, 230, 138, 0.25), #f3d089) !important;
+}
+
+.phone-screen .m-site-hero-eyebrow::after {
+  background: linear-gradient(90deg, #f3d089, rgba(253, 230, 138, 0.25)) !important;
+}
+
+.phone-screen .m-site-hero-title {
+  font-family: var(--font-display) !important;
+  font-size: clamp(1.42rem, 6.6cqi, 1.72rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.22 !important;
+  letter-spacing: 0 !important;
+  color: #ffffff !important;
+  margin: 0 0 4px !important;
+  text-shadow:
+    0 2px 8px rgba(4, 15, 32, 0.58),
+    0 10px 28px rgba(4, 15, 32, 0.72) !important;
+}
+
+@keyframes heroSlideTitleSwap {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.phone-screen .m-site-hero-eyebrow.is-hero-swap,
+.phone-screen .m-site-hero-title.is-hero-swap {
+  animation: heroSlideTitleSwap 0.44s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
   </style>
 </head>
 <body>
@@ -21293,8 +21352,18 @@ window.ALBAHA_MAP_DATA = {"width":1024,"height":896,"stations":{"hussam":[659.3,
       const kEl = banner.querySelector('.m-site-hero-eyebrow');
       const tEl = banner.querySelector('.m-site-hero-title');
       if (imgEl && MEDIA[sl.imgKey]) imgEl.src = MEDIA[sl.imgKey];
-      if (kEl) kEl.textContent = sl.kicker;
-      if (tEl) tEl.textContent = sl.title;
+      if (kEl) {
+        kEl.textContent = sl.kicker;
+        kEl.classList.remove('is-hero-swap');
+        void kEl.offsetWidth;
+        kEl.classList.add('is-hero-swap');
+      }
+      if (tEl) {
+        tEl.textContent = sl.title;
+        tEl.classList.remove('is-hero-swap');
+        void tEl.offsetWidth;
+        tEl.classList.add('is-hero-swap');
+      }
       banner.querySelectorAll('[data-hero-dot]').forEach((btn, i) => {
         btn.classList.toggle('is-active', i === state.heroSlide);
       });
