@@ -12443,6 +12443,268 @@ html {
   transform: translateY(-1px);
 }
 
+/* ==========================================================================
+   SCREEN 07 (بلاغ — البلاغ البلدي المرئي) EXECUTIVE VISUAL & UX UPGRADE:
+   1. Taller Scenic Hero Image (168px) with Light Single-Hue Blue Overlay & Clean Title Only
+   2. Bespoke Category SVGs Before Each Category Title + Clean Tagless SLA Row with Icon
+   3. Single-Row Symmetric 3-Button Subcategory Strip (Zero Clipping, Zero Horizontal Scroll)
+   ========================================================================== */
+.phone-screen .m-rep-hero-card {
+  height: 168px !important;
+  min-height: 168px !important;
+  border-radius: 20px !important;
+}
+
+.phone-screen .m-rep-hero-card > img {
+  object-position: center 42%;
+}
+
+.phone-screen .m-rep-hero-shade {
+  height: 168px !important;
+  min-height: 168px !important;
+  padding: 14px 15px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  align-items: flex-start !important;
+  /* Light single-hue royal/cerulean blue overlay so the scenic background photo shines clearly */
+  background: linear-gradient(
+    180deg,
+    rgba(12, 56, 118, 0.06) 0%,
+    rgba(12, 56, 118, 0.16) 52%,
+    rgba(8, 42, 96, 0.54) 100%
+  ) !important;
+}
+
+.phone-screen .m-rep-hero-shade h4 {
+  margin: 0 !important;
+  font-family: var(--font-display);
+  font-size: clamp(0.92rem, 4.1cqi, 1.04rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.32 !important;
+  color: #ffffff !important;
+  text-shadow: 0 2px 10px rgba(6, 24, 56, 0.48) !important;
+}
+
+/* Unified Step Header + Progress Track */
+.phone-screen .m-rep-step-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 2px 2px 0;
+}
+
+.phone-screen .m-rep-step-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.phone-screen .m-rep-step-title {
+  font-family: var(--font-display);
+  font-size: var(--fs-md) !important;
+  font-weight: 700 !important;
+  color: var(--ink-strong);
+  line-height: 1.3;
+}
+
+.phone-screen .m-rep-step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(0, 108, 53, 0.1);
+  border: 1px solid rgba(0, 108, 53, 0.2);
+  color: #005c2d;
+  font-family: var(--font-display);
+  font-size: var(--fs-2xs) !important;
+  font-weight: 700;
+  direction: ltr;
+}
+
+.phone-screen .m-rep-wizard-steps {
+  margin-bottom: 0 !important;
+}
+
+/* Elevated 2x2 Category Bento Cards with Custom SVG Badge + Tagless SLA Footer */
+.phone-screen .m-rep-bento-grid {
+  gap: 9px !important;
+}
+
+.phone-screen .m-sla-card {
+  position: relative;
+  padding: 12px 11px 10px !important;
+  border-radius: 17px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 7px !important;
+  min-height: 122px;
+  cursor: pointer;
+  transition: transform 0.18s var(--ease), box-shadow 0.2s, border-color 0.2s, background 0.2s !important;
+}
+
+.phone-screen .m-sla-card:hover {
+  transform: translateY(-1px);
+}
+
+.phone-screen .m-sla-card.is-selected {
+  background: linear-gradient(155deg, rgba(236, 253, 245, 0.92) 0%, rgba(255, 255, 255, 0.88) 100%) !important;
+  box-shadow:
+    0 0 0 1.5px rgba(0, 108, 53, 0.55),
+    0 12px 24px -6px rgba(0, 108, 53, 0.16),
+    inset 0 1.5px 0 #ffffff !important;
+}
+
+.phone-screen .m-sla-check {
+  top: 9px !important;
+  inset-inline-end: 9px !important;
+  width: 19px !important;
+  height: 19px !important;
+}
+
+.phone-screen .m-sla-check .ic {
+  width: 11px;
+  height: 11px;
+}
+
+.phone-screen .m-sla-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-inline-end: 18px;
+}
+
+.phone-screen .m-sla-cat-ico {
+  width: 31px;
+  height: 31px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 3px 8px rgba(6, 26, 51, 0.06);
+}
+
+.phone-screen .m-sla-cat-ico .ic {
+  width: 16px;
+  height: 16px;
+}
+
+.phone-screen .m-sla-cat-ico--emerald {
+  background: linear-gradient(135deg, rgba(0, 108, 53, 0.14), rgba(16, 185, 129, 0.18));
+  color: #006c35;
+}
+
+.phone-screen .m-sla-cat-ico--amber {
+  background: linear-gradient(135deg, rgba(217, 119, 6, 0.14), rgba(245, 158, 11, 0.2));
+  color: #b45309;
+}
+
+.phone-screen .m-sla-cat-ico--blue {
+  background: linear-gradient(135deg, rgba(14, 78, 150, 0.14), rgba(37, 99, 235, 0.18));
+  color: #0e4e96;
+}
+
+.phone-screen .m-sla-cat-ico--teal {
+  background: linear-gradient(135deg, rgba(13, 110, 130, 0.14), rgba(20, 184, 166, 0.18));
+  color: #0e6478;
+}
+
+.phone-screen .m-sla-title {
+  font-family: var(--font-display);
+  font-size: clamp(0.79rem, 3.55cqi, 0.86rem) !important;
+  font-weight: 700 !important;
+  color: var(--ink-strong);
+  line-height: 1.25;
+}
+
+.phone-screen .m-sla-sub {
+  font-size: clamp(0.7rem, 3.1cqi, 0.75rem) !important;
+  color: #4b6074;
+  line-height: 1.42;
+  flex: 1;
+}
+
+/* Tagless SLA Row: Small Refined Font + Preceding Completion SVG (No Pill/Box!) */
+.phone-screen .m-sla-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 2px;
+  padding-top: 6px;
+  background: transparent !important;
+  border: 0 !important;
+  border-top: 1px solid rgba(10, 46, 92, 0.07) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  font-size: clamp(0.64rem, 2.8cqi, 0.7rem) !important;
+  font-weight: 600 !important;
+  color: #0c6b3f !important;
+  line-height: 1.25;
+}
+
+.phone-screen .m-sla-meta .ic {
+  width: 13px;
+  height: 13px;
+  color: #0d8a50;
+  flex: none;
+}
+
+/* Single-Row 3-Column Subcategory Buttons (Zero Clipping, Zero Horizontal Scroll!) */
+.phone-screen .m-rep-subcats-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 6px !important;
+  overflow: visible !important;
+  padding: 0 !important;
+}
+
+.phone-screen .m-rep-subcat-btn {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 4px !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(255, 255, 255, 0.92) !important;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.84) 0%, rgba(244, 250, 248, 0.68) 100%) !important;
+  box-shadow:
+    0 4px 12px rgba(6, 26, 51, 0.06),
+    inset 0 1px 0 #ffffff !important;
+  color: var(--ink-strong) !important;
+  font-family: var(--font-display);
+  font-size: clamp(0.62rem, 2.68cqi, 0.69rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  transition: transform 0.16s var(--ease), box-shadow 0.18s, background 0.18s, color 0.18s;
+}
+
+.phone-screen .m-rep-subcat-btn:hover {
+  transform: translateY(-1px);
+}
+
+.phone-screen .m-rep-subcat-btn.is-selected {
+  background: linear-gradient(135deg, #006c35 0%, #14864c 100%) !important;
+  border-color: rgba(255, 255, 255, 0.65) !important;
+  color: #ffffff !important;
+  box-shadow:
+    0 6px 14px rgba(0, 108, 53, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+}
+
+.phone-screen .m-rep-next-btn:disabled {
+  background: linear-gradient(135deg, #cbd5e1 0%, #94a3b8 100%) !important;
+  color: #334155 !important;
+  opacity: 0.85 !important;
+  box-shadow: none !important;
+}
+
 /* 2. Four Hero KPI Glass Cards — Pure Crisp White Subtitle Copy (Zero Washed-Out Gray!) */
 .hero-kpi-card {
   background: linear-gradient(
@@ -12605,6 +12867,11 @@ html {
     <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17h14v-5l-2-5H7L5 12v5Z"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></symbol>
     <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16.5 9 5 9-5"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-rep-clean" viewBox="0 0 24 24"><path d="M4 7h14M9 7V4.8c0-.5.4-.8.9-.8h2.2c.5 0 .9.3.9.8V7"/><path d="m6 7 .9 11.4a1.8 1.8 0 0 0 1.8 1.6h4.6a1.8 1.8 0 0 0 1.8-1.6L16 7"/><path d="M9.5 11v5M12.5 11v5"/><path d="m19 3 .6 1.6 1.6.6-1.6.6-.6 1.6-.6-1.6-1.6-.6 1.6-.6.6-1.6Z"/></symbol>
+    <symbol id="i-rep-light" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M8.6 14.4A6 6 0 1 1 15.4 14.4c-.7.6-1.2 1.4-1.4 2.3h-4c-.2-.9-.7-1.7-1.4-2.3Z"/><path d="M12 2v1.6M4.2 5.2l1.2 1.2M19.8 5.2l-1.2 1.2"/></symbol>
+    <symbol id="i-rep-road" viewBox="0 0 24 24"><path d="M4 20 8.5 4h7L20 20"/><path d="M12 6v2.5M12 11.5v3M12 17.5V20"/></symbol>
+    <symbol id="i-rep-visual" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M4 16v2.5A1.5 1.5 0 0 0 5.5 20H8M16 20h2.5a1.5 1.5 0 0 0 1.5-1.5V16"/><path d="M8 20v-7.5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1V20"/><path d="M10.5 14.5h3M10.5 17h3M9.5 8.5l2 2 3.5-3"/></symbol>
+    <symbol id="i-rep-sla" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.8"/><path d="m8.7 12.2 2.2 2.2 4.6-4.6"/></symbol>
   </defs>
 </svg>
 
@@ -18580,23 +18847,42 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
 
   // --- SCREEN 07: VISION REPORTING (4 STEPS + 5-STAGE TRACKER) ---
   const REPORT_CATS = [
-    { id: 'clean', title: 'نظافة عامة', sub: 'تراكم نفايات أو حاويات ممتلئة', sla: 'إغلاق خلال 24 ساعة', muni: 'بلدية بلجرشي', ai: 'حاوية نفايات ممتلئة · أولوية مرتفعة' },
-    { id: 'light', title: 'إنارة', sub: 'عمود إنارة مطفأ أو تالف', sla: 'إغلاق خلال 48 ساعة', muni: 'إدارة الصيانة والإنارة', ai: 'عطل كشاف إنارة طريق · أولوية متوسطة' },
-    { id: 'roads', title: 'أرصفة وطرق', sub: 'حفرة أو رصيف متضرر', sla: 'إغلاق خلال 72 ساعة', muni: 'إدارة الطرق والمشاريع', ai: 'تلف رصف إسفلتي · فحص ميداني عاجل' },
-    { id: 'visual', title: 'تشوّه بصري', sub: 'لوحات أو مبانٍ مشوّهة للمنظر', sla: 'إغلاق خلال 5 أيام', muni: 'إدارة المشهد الحضري', ai: 'لوحة إعلانية متضررة · معالجة مشهد حضري' },
+    { id: 'clean', icon: 'rep-clean', tone: 'emerald', title: 'نظافة عامة', sub: 'تراكم نفايات أو حاويات ممتلئة', sla: 'إغلاق خلال 24 ساعة', muni: 'بلدية بلجرشي', ai: 'حاوية نفايات ممتلئة · أولوية مرتفعة' },
+    { id: 'light', icon: 'rep-light', tone: 'amber', title: 'إنارة', sub: 'عمود إنارة مطفأ أو تالف', sla: 'إغلاق خلال 48 ساعة', muni: 'إدارة الصيانة والإنارة', ai: 'عطل كشاف إنارة طريق · أولوية متوسطة' },
+    { id: 'roads', icon: 'rep-road', tone: 'blue', title: 'أرصفة وطرق', sub: 'حفرة أو رصيف متضرر', sla: 'إغلاق خلال 72 ساعة', muni: 'إدارة الطرق والمشاريع', ai: 'تلف رصف إسفلتي · فحص ميداني عاجل' },
+    { id: 'visual', icon: 'rep-visual', tone: 'teal', title: 'تشوّه بصري', sub: 'لوحات أو مبانٍ مشوّهة للمنظر', sla: 'إغلاق خلال 5 أيام', muni: 'إدارة المشهد الحضري', ai: 'لوحة إعلانية متضررة · معالجة مشهد حضري' },
   ];
+
+  const REPORT_SUB_CATS = [
+    { id: 'parks', title: 'الحدائق والمرافق', sub: 'صيانة مرافق أو مسطحات خضراء', sla: 'إغلاق خلال 48 ساعة', muni: 'إدارة الحدائق والتجميل', ai: 'ملاحظة بمرفق حديقة عامة · صيانة دورية' },
+    { id: 'env', title: 'الإصحاح البيئي', sub: 'مكافحة آفات أو تجمعات مياه', sla: 'إغلاق خلال 24 ساعة', muni: 'إدارة صحة البيئة', ai: 'ملاحظة إصحاح بيئي · معالجة ميدانية عاجلة' },
+    { id: 'violations', title: 'مخالفات بلدية', sub: 'إشغال رصيف أو مخالفة تنظيمية', sla: 'إغلاق خلال 72 ساعة', muni: 'الرقابة البلدية الميدانية', ai: 'رصد مخالفة تنظيمية · توجيه للرقابة البلدية' },
+  ];
+
+  const ALL_REPORT_CATS = [...REPORT_CATS, ...REPORT_SUB_CATS];
+
+  function renderReportHeroAndTabsHtml(activeMode) {
+    return `
+      <div class="m-scenic-hero-card m-rep-hero-card">
+        <img src="${MEDIA.city}" alt="البلاغ البلدي المرئي في الباحة" />
+        <div class="m-scenic-hero-shade m-rep-hero-shade">
+          <h4>البلاغ البلدي المرئي والتتبّع اللحظي</h4>
+        </div>
+      </div>
+      <div class="m-seg-filter" style="grid-template-columns:1fr 1fr">
+        <button type="button" class="m-seg-btn ${activeMode === 'report' ? 'is-active' : ''}" data-report-mode="report">${ic('camera', 'ic')} <span>بلاغ بلدي مرئي</span></button>
+        <button type="button" class="m-seg-btn ${activeMode === 'feedback' ? 'is-active' : ''}" data-report-mode="feedback">${ic('chat', 'ic')} <span>ملاحظة أو اقتراح</span></button>
+      </div>`;
+  }
 
   function renderReportWizard() {
     const step = state.reportStep;
-    const cat = REPORT_CATS.find((c) => c.id === state.reportType);
+    const cat = ALL_REPORT_CATS.find((c) => c.id === state.reportType);
 
     if (state.reportMode === 'feedback') {
       viewport.innerHTML = `
-        <div class="m-pad m-stack">
-          <div class="m-time-switch" style="grid-template-columns:1fr 1fr">
-            <button type="button" class="m-time-btn" data-report-mode="report">بلاغ بلدي مرئي</button>
-            <button type="button" class="m-time-btn is-active" data-report-mode="feedback">ملاحظة أو اقتراح</button>
-          </div>
+        <div class="m-pad m-stack" style="gap:10px">
+          ${renderReportHeroAndTabsHtml('feedback')}
           <div class="m-place-card" style="padding:14px">
             <h4 style="margin:0 0 6px;color:var(--navy)">شاركنا اقتراحك لتطوير خدمات الباحة</h4>
             <p style="margin:0 0 12px;font-size:0.8125rem;color:var(--muted)">ميزة مدمجة من صفحة /feedback بموقع أمانة الباحة لتلقي الملاحظات والأفكار التطويرية.</p>
@@ -18610,30 +18896,46 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
       return;
     }
 
+    const stepTitles = {
+      1: 'نوع البلاغ',
+      2: 'الصور والموقع',
+      3: 'وصف مختصر',
+      4: 'تأكيد الاستلام',
+    };
+
     let bodyHtml = '';
     if (step === 1) {
       bodyHtml = `
-        <strong style="font-size:0.9375rem;color:var(--navy)">الخطوة 1 من 4 — نوع البلاغ</strong>
-        <div class="m-bento-grid">
+        <div class="m-bento-grid m-rep-bento-grid">
           ${REPORT_CATS.map(
             (c) => `
             <button type="button" class="m-sla-card ${state.reportType === c.id ? 'is-selected' : ''}" data-rep-type="${c.id}">
               <span class="m-sla-check">${ic('check', 'ic')}</span>
-              <strong style="font-size:0.875rem;color:var(--navy)">${esc(c.title)}</strong>
-              <span style="font-size:0.75rem;color:var(--muted)">${esc(c.sub)}</span>
-              <span class="m-sla-time">${esc(c.sla)}</span>
+              <div class="m-sla-head">
+                <span class="m-sla-cat-ico m-sla-cat-ico--${c.tone}">${ic(c.icon, 'ic')}</span>
+                <strong class="m-sla-title">${esc(c.title)}</strong>
+              </div>
+              <span class="m-sla-sub">${esc(c.sub)}</span>
+              <span class="m-sla-meta">
+                ${ic('rep-sla', 'ic')}
+                <span>${esc(c.sla)}</span>
+              </span>
             </button>`
           ).join('')}
         </div>
-        <div class="m-chips-row">
-          <button type="button" class="m-chip" data-rep-type="clean">الحدائق والمرافق</button>
-          <button type="button" class="m-chip" data-rep-type="visual">الإصحاح البيئي</button>
-          <button type="button" class="m-chip" data-rep-type="roads">مخالفات بلدية</button>
+        <div class="m-rep-subcats-grid" role="group" aria-label="تصنيفات بلدية إضافية">
+          ${REPORT_SUB_CATS.map(
+            (sc) => `
+            <button type="button" class="m-rep-subcat-btn ${state.reportType === sc.id ? 'is-selected' : ''}" data-rep-type="${sc.id}">
+              ${esc(sc.title)}
+            </button>`
+          ).join('')}
         </div>
-        <button type="button" class="m-btn m-btn--navy" data-rep-step="2" ${state.reportType ? '' : 'disabled'}>التالي</button>`;
+        <button type="button" class="m-btn m-btn--navy m-rep-next-btn" data-rep-step="2" ${state.reportType ? '' : 'disabled'}>${
+          cat ? `متابعة بلاغ «${esc(cat.title)}» ←` : 'اختر نوع البلاغ للمتابعة'
+        }</button>`;
     } else if (step === 2) {
       bodyHtml = `
-        <strong style="font-size:0.9375rem;color:var(--navy)">الخطوة 2 من 4 — الصور والموقع</strong>
         <div class="m-upload-zone">
           ${
             state.reportPhoto
@@ -18666,12 +18968,11 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
         </div>`;
     } else if (step === 3) {
       bodyHtml = `
-        <strong style="font-size:0.9375rem;color:var(--navy)">الخطوة 3 من 4 — وصف مختصر</strong>
         <textarea class="m-input" id="repDescInput" rows="3" placeholder="اكتب وصفًا مختصرًا للحالة...">${esc(state.reportDesc)}</textarea>
-        <div class="m-chips-row">
-          <button type="button" class="m-chip" data-rep-preset="حاوية ممتلئة وتحتاج تفريغ عاجل">حاوية ممتلئة</button>
-          <button type="button" class="m-chip" data-rep-preset="عمود إنارة مطفأ بالكامل على الطريق">إنارة متوقفة</button>
-          <button type="button" class="m-chip" data-rep-preset="حفرة بالرصيف تحتاج صيانة">تضرر بالرصيف</button>
+        <div class="m-rep-subcats-grid">
+          <button type="button" class="m-rep-subcat-btn" data-rep-preset="حاوية ممتلئة وتحتاج تفريغ عاجل">حاوية ممتلئة</button>
+          <button type="button" class="m-rep-subcat-btn" data-rep-preset="عمود إنارة مطفأ بالكامل على الطريق">إنارة متوقفة</button>
+          <button type="button" class="m-rep-subcat-btn" data-rep-preset="حفرة بالرصيف تحتاج صيانة">تضرر بالرصيف</button>
         </div>
         <div style="display:grid;grid-template-columns:1fr 1.6fr;gap:8px">
           <button type="button" class="m-btn m-btn--soft" data-rep-step="2">السابق</button>
@@ -18680,7 +18981,6 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
     } else if (step === 4 && state.reportTicket) {
       const tk = state.reportTicket;
       bodyHtml = `
-        <strong style="font-size:0.9375rem;color:var(--navy)">الخطوة 4 من 4 — التأكيد</strong>
         <div class="m-confirm-box" style="text-align:right">
           <div class="m-confirm-check">${ic('check', 'ic ic-lg')}</div>
           <h4 style="text-align:center;margin:0 0 10px;color:var(--navy)">تم استلام بلاغك <span class="ltr">${esc(tk.id)}</span></h4>
@@ -18698,26 +18998,16 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
     }
 
     viewport.innerHTML = `
-      <div class="m-pad m-stack">
-        <div class="m-scenic-hero-card" style="min-height:108px">
-          <img src="${MEDIA.city}" alt="" />
-          <div class="m-scenic-hero-shade" style="min-height:108px">
-            <div class="m-scenic-hero-top">
-              <span class="m-scenic-kicker-pill">${ic('camera', 'ic')} منظومة 940 الذكية</span>
-              <span class="m-scenic-kicker-pill" style="color:#a7f3d0">دقة Vision AI 94%</span>
-            </div>
-            <div>
-              <h4>البلاغ البلدي المرئي والتتبّع اللحظي</h4>
-              <p>صوّر الملاحظة ليتم تصنيفها وتوجيهها آليًا للبلدية المختصة</p>
-            </div>
+      <div class="m-pad m-stack" style="gap:10px">
+        ${renderReportHeroAndTabsHtml('report')}
+        <div class="m-rep-step-head">
+          <div class="m-rep-step-row">
+            <strong class="m-rep-step-title">الخطوة ${step} من 4 — ${esc(stepTitles[step] || 'نوع البلاغ')}</strong>
+            <span class="m-rep-step-badge">${step}/4</span>
           </div>
-        </div>
-        <div class="m-seg-filter" style="grid-template-columns:1fr 1fr">
-          <button type="button" class="m-seg-btn is-active" data-report-mode="report">${ic('camera', 'ic')} <span>بلاغ بلدي مرئي</span></button>
-          <button type="button" class="m-seg-btn" data-report-mode="feedback">${ic('chat', 'ic')} <span>ملاحظة أو اقتراح</span></button>
-        </div>
-        <div class="m-wizard-steps">
-          ${[1, 2, 3, 4].map((n) => `<span class="m-wizard-seg ${step >= n ? 'is-done' : ''}"></span>`).join('')}
+          <div class="m-wizard-steps m-rep-wizard-steps">
+            ${[1, 2, 3, 4].map((n) => `<span class="m-wizard-seg ${step >= n ? 'is-done' : ''}"></span>`).join('')}
+          </div>
         </div>
         ${bodyHtml}
       </div>`;
@@ -20193,7 +20483,7 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
     }
 
     if (t.closest('#repSubmitBtn')) {
-      const cat = REPORT_CATS.find((c) => c.id === state.reportType) || REPORT_CATS[0];
+      const cat = ALL_REPORT_CATS.find((c) => c.id === state.reportType) || REPORT_CATS[0];
       state.reportTicket = {
         id: `#BR-2026-${Math.floor(100000 + Math.random() * 899999)}`,
         type: cat.title,
