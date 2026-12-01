@@ -13168,6 +13168,14 @@ html {
   animation: heroSlideTitleSwap 0.44s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+.phone-screen .m-scenic-card {
+  cursor: pointer;
+}
+
+.phone-screen .m-scenic-marquee.is-dragging .m-scenic-card {
+  cursor: grabbing;
+}
+
   </style>
 </head>
 <body>
@@ -15734,10 +15742,13 @@ window.ALBAHA_MAP_DATA = {"width":1024,"height":896,"stations":{"hussam":[659.3,
 
     let offset = 0;
     let isDragging = false;
+    let hasCapture = false;
     let isHovered = false;
     let didDrag = false;
     let startX = 0;
+    let startY = 0;
     let startOffset = 0;
+    let pressedCard = null;
     let resumeAt = 0;
     let lastTs = 0;
 
@@ -15765,34 +15776,70 @@ window.ALBAHA_MAP_DATA = {"width":1024,"height":896,"stations":{"hussam":[659.3,
     function onPointerDown(e) {
       if (e.pointerType === 'mouse' && e.button !== 0) return;
       isDragging = true;
+      hasCapture = false;
       didDrag = false;
       startX = e.clientX;
+      startY = e.clientY;
       startOffset = offset;
-      box.classList.add('is-dragging');
-      try { box.setPointerCapture(e.pointerId); } catch (_) {}
+      pressedCard = e.target && e.target.closest ? e.target.closest('.m-scenic-card') : null;
     }
 
     function onPointerMove(e) {
       if (!isDragging) return;
       const dx = e.clientX - startX;
-      if (Math.abs(dx) > 6) didDrag = true;
-      offset = startOffset + dx;
-      applyTransform();
+      const dy = e.clientY - startY;
+      if (!didDrag) {
+        // Allow natural vertical page scrolling if finger moves vertically first
+        if (Math.abs(dy) > 9 && Math.abs(dy) > Math.abs(dx)) {
+          isDragging = false;
+          pressedCard = null;
+          return;
+        }
+        if (Math.abs(dx) > 7) {
+          didDrag = true;
+          box.classList.add('is-dragging');
+          if (!hasCapture) {
+            hasCapture = true;
+            try { box.setPointerCapture(e.pointerId); } catch (_) {}
+          }
+        }
+      }
+      if (didDrag) {
+        offset = startOffset + dx;
+        applyTransform();
+      }
     }
 
     function onPointerUp(e) {
       if (!isDragging) return;
+      const wasCancel = e.type === 'pointercancel';
+      const targetCard = pressedCard;
       isDragging = false;
+      pressedCard = null;
       box.classList.remove('is-dragging');
       resumeAt = performance.now() + 1800;
-      try { box.releasePointerCapture(e.pointerId); } catch (_) {}
+      if (hasCapture) {
+        hasCapture = false;
+        try { box.releasePointerCapture(e.pointerId); } catch (_) {}
+      }
       if (didDrag) {
         const suppressClick = (ev) => {
           ev.preventDefault();
           ev.stopPropagation();
         };
         box.addEventListener('click', suppressClick, { capture: true, once: true });
-        setTimeout(() => box.removeEventListener('click', suppressClick, { capture: true }), 80);
+        setTimeout(() => box.removeEventListener('click', suppressClick, { capture: true }), 90);
+      } else if (!wasCancel && targetCard) {
+        // Ensure mobile touch taps always trigger card navigation even if browser suppressed synthetic click
+        let nativeClicked = false;
+        const markNative = () => { nativeClicked = true; };
+        targetCard.addEventListener('click', markNative, { capture: true, once: true });
+        setTimeout(() => {
+          targetCard.removeEventListener('click', markNative, { capture: true });
+          if (!nativeClicked && document.body.contains(targetCard)) {
+            targetCard.click();
+          }
+        }, 45);
       }
     }
 
