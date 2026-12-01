@@ -12873,49 +12873,107 @@ html {
   transform: translateY(0.5px);
 }
 
-/* Day Card 50/50 Subrow: Tagless Contrasting Stops Count + Left-Aligned Time */
+/* Day Card Minimal Airy Layout:
+   - Collapsed: [Day #] | اليوم الأول <---> محطتان (contrasting) + من 09:00 إلى 11:55 below | [⌄]
+   - Expanded: Reveals day theme subtitle + ordered station rows cleanly */
+.phone-screen .m-summary-day-toggle {
+  min-height: 56px !important;
+  padding: 10px 12px !important;
+  gap: 10px !important;
+}
+
 .phone-screen .m-summary-day-num-badge {
-  width: 35px !important;
-  height: 35px !important;
-  border-radius: 10px !important;
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 9px !important;
+  font-size: clamp(0.76rem, 3.3cqi, 0.82rem) !important;
+  font-weight: 700 !important;
+  background: rgba(10, 46, 92, 0.06) !important;
+  color: #0a2e5c !important;
+  border: 1px solid rgba(10, 46, 92, 0.1) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85) !important;
+}
+
+.phone-screen .m-summary-day-card.is-open .m-summary-day-num-badge {
+  background: linear-gradient(135deg, #061a33 0%, #006c35 100%) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+  box-shadow: 0 4px 10px rgba(0, 108, 53, 0.2) !important;
 }
 
 .phone-screen .m-summary-day-info {
-  gap: 5px !important;
+  gap: 3px !important;
+}
+
+.phone-screen .m-summary-day-toprow {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
 }
 
 .phone-screen .m-summary-day-heading {
-  font-size: clamp(0.76rem, 3.38cqi, 0.84rem) !important;
-}
-
-.phone-screen .m-summary-day-subrow {
-  width: 100% !important;
-  display: grid !important;
-  grid-template-columns: 1fr 1fr !important;
-  align-items: center !important;
-  gap: 8px !important;
+  font-size: clamp(0.82rem, 3.6cqi, 0.89rem) !important;
+  font-weight: 700 !important;
+  color: #061a33 !important;
+  line-height: 1.3 !important;
 }
 
 .phone-screen .m-summary-stops-count {
-  justify-self: start;
   background: transparent !important;
   border: 0 !important;
   padding: 0 !important;
   border-radius: 0 !important;
   color: #006c35 !important;
-  font-size: clamp(0.68rem, 2.95cqi, 0.74rem) !important;
+  font-size: clamp(0.7rem, 3.05cqi, 0.76rem) !important;
   font-weight: 700 !important;
   line-height: 1.25 !important;
+  white-space: nowrap;
+  flex: none;
 }
 
-.phone-screen .m-summary-time-span {
-  justify-self: end;
-  padding-inline-end: 4px;
-  font-size: clamp(0.68rem, 2.95cqi, 0.74rem) !important;
+.phone-screen .m-summary-day-timerow {
+  display: block;
+  font-size: clamp(0.66rem, 2.85cqi, 0.72rem) !important;
+  font-weight: 500 !important;
+  color: #64748b !important;
+  line-height: 1.3 !important;
+}
+
+.phone-screen .m-summary-day-chev {
+  width: 22px !important;
+  height: 22px !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: #64748b !important;
+}
+
+.phone-screen .m-summary-day-card.is-open .m-summary-day-chev {
+  background: transparent !important;
+  border: 0 !important;
+  color: #006c35 !important;
+}
+
+.phone-screen .m-summary-day-theme {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 2px 5px;
+  font-family: var(--font-display);
+  font-size: clamp(0.7rem, 3.05cqi, 0.76rem) !important;
   font-weight: 600 !important;
-  color: #475569 !important;
-  line-height: 1.25 !important;
-  white-space: nowrap;
+  color: #0e5a35;
+  border-bottom: 1px solid rgba(10, 46, 92, 0.07);
+  margin-bottom: 2px;
+}
+
+.phone-screen .m-summary-day-theme .ic {
+  width: 12px;
+  height: 12px;
+  color: #006c35;
+  flex: none;
 }
 
   </style>
@@ -14858,7 +14916,7 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
         slugToGuideId('khulb', 10),
       ],
       tripManualDays: {},
-      tripOpenDays: [1],
+      tripOpenDays: [],
       tripEditDay: null,
       tripShareOpen: false,
       tripApproved: false,
@@ -17902,11 +17960,11 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
                         <button type="button" class="m-summary-day-toggle" data-toggle-summary-day="${dRow.day}" aria-expanded="${isOpen}">
                           <span class="m-summary-day-num-badge">${dRow.day}</span>
                           <span class="m-summary-day-info">
-                            <strong class="m-summary-day-heading">${ordinalLbl} · ${esc(themeLbl)}</strong>
-                            <span class="m-summary-day-subrow">
+                            <span class="m-summary-day-toprow">
+                              <strong class="m-summary-day-heading">${ordinalLbl}</strong>
                               <span class="m-summary-stops-count">${countLbl}</span>
-                              <span class="m-summary-time-span ltr">${fmtClockAr(dRow.start)} – ${fmtClockAr(dRow.end)}</span>
                             </span>
+                            <span class="m-summary-day-timerow">من <span class="ltr">${fmtClockAr(dRow.start)}</span> إلى <span class="ltr">${fmtClockAr(dRow.end)}</span></span>
                           </span>
                           <span class="m-summary-day-chev" aria-hidden="true">${ic('chevron', 'ic ic-sm')}</span>
                         </button>
@@ -17914,6 +17972,7 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
                         ${
                           isOpen
                             ? `<div class="m-summary-day-stops">
+                                <div class="m-summary-day-theme">${ic('route', 'ic')} <span>${esc(themeLbl)}</span></div>
                                 ${dRow.items
                                   .map(
                                     (it, idx) => `
