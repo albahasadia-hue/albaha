@@ -12985,6 +12985,130 @@ html {
   background-color: #0a223d;
 }
 
+/* ==========================================================================
+   HOME SCROLL-GATED BELOW-THE-FOLD + EXECUTIVE 60FPS CHOREOGRAPHED MOTION
+   1. Hides Home below-the-fold sections at scrollTop=0 so nothing peeks behind
+      #appBottomNav, while preserving natural spacing on the very first scroll!
+   2. GPU-composited (transform + opacity) staggered entrance & scroll reveals
+      across all screens, cards, headings, accordions, chat bubbles & showcase.
+   ========================================================================== */
+
+/* 1. Home Scroll Gate: Clean Hero + Dual Cards at top, zero peeking behind Bottom Bar */
+.phone-screen .m-home-below-fold {
+  transition:
+    opacity 0.44s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.phone-screen.is-home-screen:not(.is-home-scrolled) .m-home-below-fold {
+  opacity: 0 !important;
+  transform: translate3d(0, 22px, 0) !important;
+  pointer-events: none !important;
+}
+
+.phone-screen.is-home-screen.is-home-scrolled .m-home-below-fold {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  pointer-events: auto;
+}
+
+/* 2. Universal Staggered Reveal System (60fps GPU transform + opacity) */
+.m-anim-item {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0) scale(0.985);
+  will-change: transform, opacity;
+}
+
+.m-anim-item.is-inview,
+.phone-screen .m-anim-item.is-inview {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  transition:
+    opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1) var(--anim-delay, 0ms),
+    transform 0.56s cubic-bezier(0.16, 1, 0.3, 1) var(--anim-delay, 0ms),
+    box-shadow 0.26s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.m-anim-item.is-inview:hover,
+.phone-screen .m-anim-item.is-inview:hover,
+.m-anim-item.is-inview:active,
+.phone-screen .m-anim-item.is-inview:active {
+  transition-delay: 0ms !important;
+}
+
+/* 3. Micro-Animations for Dynamic Sub-Elements (Accordions, Chat Messages, Sheets, Station Switch) */
+@keyframes albahaSlideReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes albahaSoftFade {
+  from {
+    opacity: 0.35;
+    transform: translate3d(0, 5px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.phone-screen .m-summary-day-stops,
+.phone-screen .m-share-sheet,
+.phone-screen .m-guide-filter-panel,
+.phone-screen .m-msg:last-child {
+  animation: albahaSlideReveal 0.34s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.phone-screen #mapStationCardSlot .m-station-copy {
+  animation: albahaSoftFade 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* 4. Tactile Spring Press Physics on Interactive Cards & Pills */
+.phone-screen .m-dual-card,
+.phone-screen .m-bento-tile,
+.phone-screen .m-ed-card,
+.phone-screen .m-ed-trail-card,
+.phone-screen .m-sla-card,
+.phone-screen .m-chat-starter-rich,
+.phone-screen .m-voice-scen-btn,
+.phone-screen .m-summary-day-card {
+  transition:
+    transform 0.26s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.26s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.48s cubic-bezier(0.16, 1, 0.3, 1) var(--anim-delay, 0ms);
+}
+
+.phone-screen .m-dual-cta:active,
+.phone-screen .m-bento-tile:active,
+.phone-screen .m-ed-card:active,
+.phone-screen .m-sla-card:active,
+.phone-screen .m-rep-subcat-btn:active,
+.phone-screen .m-chat-starter-rich:active,
+.phone-screen .m-voice-scen-btn:active,
+.phone-screen .m-station-btn:active,
+.phone-screen .m-btn:active {
+  transform: scale(0.976) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .m-anim-item,
+  .m-anim-item.is-inview,
+  .phone-screen .m-home-below-fold {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
   </style>
 </head>
 <body>
@@ -15222,10 +15346,20 @@ window.ALBAHA_MAP_DATA = {"width":1024,"height":896,"stations":{"hussam":[659.3,
     const phoneScreenEl = $('phoneScreen');
     if (!phoneScreenEl) return;
     if (state.screen === 'home' && !state.subView) {
-      const p = Math.min(1, Math.max(0, (viewport.scrollTop - 8) / 120));
+      const sc = viewport.scrollTop;
+      const p = Math.min(1, Math.max(0, (sc - 8) / 120));
       phoneScreenEl.style.setProperty('--topbar-p', p.toFixed(3));
+      const wasScrolled = phoneScreenEl.classList.contains('is-home-scrolled');
+      const nowScrolled = sc > 6;
+      if (wasScrolled !== nowScrolled) {
+        phoneScreenEl.classList.toggle('is-home-scrolled', nowScrolled);
+        if (nowScrolled && typeof revealHomeBelowFoldNow === 'function') {
+          revealHomeBelowFoldNow();
+        }
+      }
     } else {
       phoneScreenEl.style.setProperty('--topbar-p', '1');
+      phoneScreenEl.classList.remove('is-home-scrolled');
     }
   }
 
@@ -15958,8 +16092,8 @@ window.ALBAHA_MAP_DATA = {"width":1024,"height":896,"stations":{"hussam":[659.3,
           </div>
         </div>
 
-        <!-- Below-the-Fold Sections (Website Exact Order: 1. City of Al-Baha & Events → 2. Enjoy Al-Baha Carousel → 3. 4 Service Bento Cards → 4. Vision 2030 Pulse) -->
-        <div class="m-pad m-stack" style="padding-top:6px;gap:14px">
+        <!-- Below-the-Fold Sections (Scroll-Gated until first scroll so nothing peeks behind Bottom Nav!) -->
+        <div class="m-pad m-stack m-home-below-fold" id="homeBelowFold" style="padding-top:6px;gap:14px">
 
           <!-- 1. FIRST SECTION AFTER HERO: مدينة الباحة والفعاليات والأرشيف (DiscoverIntroSection) -->
           <section class="m-home-section">
@@ -21228,8 +21362,222 @@ window.ALBAHA_MAP_DATA = {"width":1024,"height":896,"stations":{"hussam":[659.3,
     }
   }
 
+  // --------------------------------------------------------------------------
+  // Choreographed 60fps Motion Engine + Scroll-Gated Home Fold Reveal
+  // --------------------------------------------------------------------------
+  const MOTION_SELECTOR = [
+    '.m-site-hero-overlay > *',
+    '.m-dual-card',
+    '.m-sec-head--compact',
+    '.m-city-home-card',
+    '.m-scenic-marquee',
+    '.m-bento-tile',
+    '.m-pulse-box',
+    '.m-chat-topbar',
+    '.m-chat-welcome > *',
+    '.m-chat-starter-rich',
+    '.m-subbar',
+    '.m-voice-center > *',
+    '.m-voice-scen-btn',
+    '.m-guide-toolbar',
+    '.m-gov-story-strip',
+    '.m-guide-top-pills',
+    '.m-near-me-bar',
+    '.m-guide-count-bar',
+    '.m-ed-card',
+    '.m-ed-trail-card',
+    '.m-detail-carousel',
+    '.m-detail-glass-sheet > *',
+    '.m-map-filter-card',
+    '.m-map-focus-card',
+    '.m-map-canvas-shell',
+    '.m-route-station-card',
+    '.m-summary-board',
+    '.m-summary-day-card',
+    '.m-rep-hero-card',
+    '.m-scenic-hero-card',
+    '.m-seg-filter',
+    '.m-rep-step-head',
+    '.m-sla-card',
+    '.m-rep-subcat-btn',
+    '.m-upload-zone',
+    '.m-ai-callout',
+    '.m-confirm-box',
+    '.m-tl-item',
+    '.m-place-card',
+    '.m-official-kpi-card',
+    '.m-climate-zone-btn',
+    '.m-climate-fact-card',
+  ].join(',');
+
+  let vpMotionObserver = null;
+  let lastMotionViewKey = '';
+  const seenGuideCardKeys = new Set();
+
+  function getMotionViewKey() {
+    return `${state.screen}:${state.subView || ''}:${state.screen === 'report' ? `${state.reportMode}:${state.reportStep}` : ''}`;
+  }
+
+  function revealBatchWithStagger(elements, baseStepMs = 45, maxDelayMs = 270) {
+    if (!elements || !elements.length) return;
+    elements.forEach((el, idx) => {
+      el.style.setProperty('--anim-delay', `${Math.min(idx * baseStepMs, maxDelayMs)}ms`);
+    });
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        elements.forEach((el) => el.classList.add('is-inview'));
+      });
+    });
+  }
+
+  function ensureVpMotionObserver() {
+    if (vpMotionObserver || typeof IntersectionObserver === 'undefined' || !viewport) return vpMotionObserver;
+    vpMotionObserver = new IntersectionObserver(
+      (entries) => {
+        const isHomeLocked =
+          state.screen === 'home' && !state.subView && viewport.scrollTop <= 6;
+        const newlyIntersecting = [];
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          if (isHomeLocked && el.closest('.m-home-below-fold')) return;
+          vpMotionObserver.unobserve(el);
+          newlyIntersecting.push(el);
+        });
+        if (newlyIntersecting.length) {
+          revealBatchWithStagger(newlyIntersecting, 44, 240);
+        }
+      },
+      {
+        root: viewport,
+        threshold: 0.06,
+        rootMargin: '0px 0px -8px 0px',
+      }
+    );
+    return vpMotionObserver;
+  }
+
+  function revealHomeBelowFoldNow() {
+    if (!viewport) return;
+    const fold = $('homeBelowFold');
+    if (!fold) return;
+    const vpRect = viewport.getBoundingClientRect();
+    const obs = ensureVpMotionObserver();
+    const visibleNow = [];
+    fold.querySelectorAll('.m-anim-item:not(.is-inview)').forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if (r.top < vpRect.bottom + 40) {
+        if (obs) obs.unobserve(el);
+        visibleNow.push(el);
+      } else if (obs) {
+        obs.observe(el);
+      }
+    });
+    revealBatchWithStagger(visibleNow, 52, 280);
+  }
+
+  function orchestrateViewportMotion() {
+    if (!viewport) return;
+    const reduceMotion =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) return;
+
+    const curKey = getMotionViewKey();
+    const isNewScreen = curKey !== lastMotionViewKey;
+    lastMotionViewKey = curKey;
+
+    if (isNewScreen) {
+      if (vpMotionObserver) {
+        vpMotionObserver.disconnect();
+        vpMotionObserver = null;
+      }
+      if (state.screen !== 'guide') seenGuideCardKeys.clear();
+    }
+
+    const obs = ensureVpMotionObserver();
+    const vpRect = viewport.getBoundingClientRect();
+    const isHomeTopLocked =
+      state.screen === 'home' && !state.subView && viewport.scrollTop <= 6;
+
+    if (isNewScreen) {
+      const targets = Array.from(viewport.querySelectorAll(MOTION_SELECTOR));
+      const immediate = [];
+      targets.forEach((el) => {
+        // Track initial Guide cards so subsequent "Load More" only animates newly appended cards
+        if (state.screen === 'guide' && el.hasAttribute('data-go-guide-detail')) {
+          seenGuideCardKeys.add(el.getAttribute('data-go-guide-detail'));
+        }
+        el.classList.add('m-anim-item');
+        if (isHomeTopLocked && el.closest('.m-home-below-fold')) {
+          if (obs) obs.observe(el);
+          return;
+        }
+        const r = el.getBoundingClientRect();
+        if (r.top < vpRect.bottom - 6 && r.bottom > vpRect.top - 20) {
+          immediate.push(el);
+        } else if (obs) {
+          obs.observe(el);
+        } else {
+          immediate.push(el);
+        }
+      });
+      revealBatchWithStagger(immediate, 42, 280);
+    } else if (state.screen === 'guide' && !state.subView) {
+      // Same Guide screen re-rendered (e.g. "Load More" or filter/heart toggle): animate ONLY newly added cards
+      const newCards = [];
+      viewport.querySelectorAll('.m-ed-card, .m-ed-trail-card').forEach((el) => {
+        const id = el.getAttribute('data-go-guide-detail') || el.getAttribute('data-open-trail') || 'trail';
+        if (!seenGuideCardKeys.has(id)) {
+          seenGuideCardKeys.add(id);
+          el.classList.add('m-anim-item');
+          const r = el.getBoundingClientRect();
+          if (r.top < vpRect.bottom + 24) {
+            newCards.push(el);
+          } else if (obs) {
+            obs.observe(el);
+          } else {
+            newCards.push(el);
+          }
+        }
+      });
+      if (newCards.length) revealBatchWithStagger(newCards, 40, 240);
+    }
+  }
+
+  function initShowcaseScrollReveal() {
+    if (typeof IntersectionObserver === 'undefined') return;
+    const reduceMotion =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) return;
+
+    const showcaseTargets = document.querySelectorAll(
+      '.hero-eyebrow, .hero-title, .hero-lead, .hero-cta-row, .hero-kpi-card, .section-head, .explainer-card, .engine-card, .dest-showcase-card, .kpi-glass-card, .arch-card, .faq-item'
+    );
+    const pageObs = new IntersectionObserver(
+      (entries) => {
+        const batch = [];
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          pageObs.unobserve(entry.target);
+          batch.push(entry.target);
+        });
+        if (batch.length) revealBatchWithStagger(batch, 50, 260);
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+    );
+    showcaseTargets.forEach((el) => {
+      el.classList.add('m-anim-item');
+      pageObs.observe(el);
+    });
+  }
+
   if (viewport && typeof MutationObserver !== 'undefined') {
-    const vpObs = new MutationObserver(() => enhanceProgressiveViewportImages());
+    const vpObs = new MutationObserver(() => {
+      enhanceProgressiveViewportImages();
+      orchestrateViewportMotion();
+    });
     vpObs.observe(viewport, { childList: true });
   }
 
@@ -21283,6 +21631,8 @@ window.ALBAHA_MAP_DATA = {"width":1024,"height":896,"stations":{"hussam":[659.3,
   renderExplainers();
   renderPhoneScreen();
   enhanceProgressiveViewportImages();
+  orchestrateViewportMotion();
+  initShowcaseScrollReveal();
   syncTopbarScroll();
   renderFaq(0);
 
