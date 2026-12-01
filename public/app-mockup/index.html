@@ -10921,8 +10921,7 @@ html {
 }
 
 .phone-screen .m-ed-pill.is-active,
-.phone-screen .m-station-btn--dark,
-.phone-screen .m-station-btn--added {
+.phone-screen .m-station-btn--dark {
   color: #ffffff !important;
 }
 
@@ -12108,6 +12107,342 @@ html {
     inset 0 1.5px 0 #ffffff !important;
 }
 
+/* ==========================================================================
+   MY TRIP (رحلتي) SIMPLIFICATION & UX UPGRADE:
+   1. Photo-First Station Card with Below-Photo Counter + Auto-Rotating Arrows
+   2. Spacious, Single-Open Accordion Day Cards (Zero Cramped Multi-Column Text)
+   3. Clean 2-Button Share Sheet (Real Link + Real PDF Download)
+   4. Sleek Matte Slate-Gray + Crisp Charcoal Ink for "Added to Trip" Buttons
+   ========================================================================== */
+
+/* 1. Photo-First Station Card + Below-Photo Stepper Bar */
+.phone-screen .m-route-station-card {
+  gap: 9px !important;
+  padding: 10px !important;
+}
+
+.phone-screen .m-station-head--below {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 2px 0;
+}
+
+.phone-screen .m-station-arrow-btn.is-auto-on {
+  background: linear-gradient(135deg, rgba(0, 108, 53, 0.14), rgba(43, 182, 115, 0.2)) !important;
+  border-color: rgba(0, 108, 53, 0.36) !important;
+  color: #005c2d !important;
+}
+
+/* 2. Spacious, Easy-to-Read Single-Open Accordion Day Cards */
+.phone-screen .m-summary-days-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.phone-screen .m-summary-day-card {
+  border-radius: 16px !important;
+  overflow: hidden;
+  transition: box-shadow 0.22s var(--ease), transform 0.18s var(--ease);
+}
+
+.phone-screen .m-summary-day-card.is-open {
+  box-shadow:
+    0 0 0 1.5px rgba(0, 108, 53, 0.36),
+    0 12px 26px -6px rgba(6, 26, 51, 0.13),
+    inset 0 1.5px 0 #ffffff !important;
+}
+
+.phone-screen .m-summary-day-toggle {
+  width: 100%;
+  min-height: 62px;
+  padding: 11px 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  border: 0;
+  background: transparent;
+  text-align: right;
+  cursor: pointer;
+}
+
+.phone-screen .m-summary-day-num-badge {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #0a2e5c 0%, #163e6c 100%);
+  box-shadow: 0 4px 10px rgba(6, 26, 51, 0.16);
+}
+
+.phone-screen .m-summary-day-card.is-open .m-summary-day-num-badge {
+  background: linear-gradient(135deg, #061a33 0%, #006c35 100%);
+  box-shadow: 0 6px 14px rgba(0, 108, 53, 0.24);
+}
+
+.phone-screen .m-summary-day-info {
+  flex: 1 1 0%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.phone-screen .m-summary-day-heading {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--fs-base) !important;
+  font-weight: 700 !important;
+  color: var(--ink-strong) !important;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.phone-screen .m-summary-day-subrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.phone-screen .m-summary-stops-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(0, 108, 53, 0.11);
+  border: 1px solid rgba(0, 108, 53, 0.22);
+  color: var(--ink-emerald-strong);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+}
+
+.phone-screen .m-summary-time-span {
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.phone-screen .m-summary-day-chev {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(10, 46, 92, 0.06);
+  border: 1px solid rgba(10, 46, 92, 0.1);
+  color: var(--ink-strong);
+  display: grid;
+  place-items: center;
+  transition: transform 0.22s var(--ease), background 0.2s, color 0.2s;
+}
+
+.phone-screen .m-summary-day-card.is-open .m-summary-day-chev {
+  transform: rotate(180deg);
+  background: rgba(0, 108, 53, 0.14);
+  border-color: rgba(0, 108, 53, 0.28);
+  color: var(--ink-emerald-strong);
+}
+
+.phone-screen .m-summary-day-stops {
+  padding: 2px 11px 11px !important;
+  gap: 7px !important;
+}
+
+.phone-screen .m-summary-stop-card {
+  padding: 8.5px 10px !important;
+  border-radius: 12px !important;
+  gap: 5px !important;
+}
+
+/* 3. Clean 2-Button QR Share & PDF Export Sheet */
+.phone-screen .m-share-qr-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.86);
+  padding: 9px 10px;
+  border-radius: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.96);
+  box-shadow: 0 0 0 1px rgba(10, 46, 92, 0.08), inset 0 1px 0 #ffffff;
+}
+
+.phone-screen .m-share-close-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid rgba(10, 46, 92, 0.12);
+  background: rgba(10, 46, 92, 0.06);
+  color: var(--ink-strong);
+  font-size: var(--fs-xs);
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+
+.phone-screen .m-share-grid--two {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+}
+
+.phone-screen .m-share-grid--two .m-share-plat-btn {
+  height: 36px;
+  border-radius: 11px;
+  font-size: var(--fs-xs) !important;
+  font-weight: 700 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(10, 46, 92, 0.14);
+  color: var(--ink-strong);
+}
+
+.phone-screen .m-share-grid--two .m-share-plat-btn--pdf {
+  background: linear-gradient(135deg, #061a33 0%, #0a2e5c 52%, #006c35 100%) !important;
+  color: #ffffff !important;
+  border-color: rgba(218, 175, 105, 0.45) !important;
+  box-shadow: 0 6px 14px rgba(6, 26, 51, 0.15);
+}
+
+/* 4. Sleek Matte Slate-Gray + Crisp Charcoal-Black Ink for "Added to Trip" Buttons */
+.phone-screen .m-station-btn--added,
+.phone-screen .m-detail-chip-action.is-added,
+.phone-screen .m-guide-act-btn.is-added,
+.phone-screen .m-pill-action--added {
+  background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%) !important;
+  color: #0f172a !important;
+  border: 1px solid rgba(15, 23, 42, 0.22) !important;
+  font-weight: 700 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 2px 6px rgba(15, 23, 42, 0.07) !important;
+}
+
+.phone-screen .m-station-btn--added:hover,
+.phone-screen .m-detail-chip-action.is-added:hover,
+.phone-screen .m-guide-act-btn.is-added:hover {
+  background: linear-gradient(135deg, #cbd5e1 0%, #b8c4d4 100%) !important;
+  color: #020617 !important;
+}
+
+/* ==========================================================================
+   SCREEN 02 (المساعد السياحي الذكي) AIRY GRADIENT TOPBAR & TWIN ICON BUTTONS
+   - Seamless transparent blend with general aurora background (no white strip!)
+   - Clean distinctive title without cramped "جاهز بالصوت · 152 وجهة" subtitle
+   - Equal-size matching icon-only buttons for Sound (🔊 / 🔇✕) and Mic (🎙️)
+   ========================================================================== */
+.phone-screen .m-chat-topbar {
+  position: relative !important;
+  top: auto !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+  padding: 14px 14px 9px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+}
+
+.phone-screen .m-chat-topbar::after {
+  inset-inline: 16% !important;
+  opacity: 0.65;
+}
+
+.phone-screen .m-chat-brand-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.3;
+  background: linear-gradient(135deg, #061a33 0%, #006c35 58%, #0c5f76 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #005c2d;
+  letter-spacing: -0.01em;
+}
+
+.phone-screen .m-chat-head-btns {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  flex: none;
+}
+
+.phone-screen .m-chat-ico-btn {
+  width: 36px !important;
+  height: 36px !important;
+  padding: 0 !important;
+  border-radius: 12px !important;
+  display: grid !important;
+  place-items: center !important;
+  flex: none;
+  cursor: pointer;
+  transition: transform 0.18s var(--ease), box-shadow 0.2s, background 0.2s, border-color 0.2s;
+}
+
+.phone-screen .m-chat-ico-btn .ic {
+  width: 17px !important;
+  height: 17px !important;
+}
+
+/* Sound ON: Distinctive Saudi Emerald Jewel Icon */
+.phone-screen .m-chat-ico-btn--sound.is-on {
+  background: linear-gradient(135deg, #006c35 0%, #14864c 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.72) !important;
+  box-shadow:
+    0 6px 14px rgba(0, 108, 53, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45) !important;
+}
+
+/* Sound MUTED (Speaker with X): Clear Ruby-Slate Muted State */
+.phone-screen .m-chat-ico-btn--sound.is-muted {
+  background: linear-gradient(135deg, #be123c 0%, #881337 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.65) !important;
+  box-shadow:
+    0 6px 14px rgba(136, 19, 55, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35) !important;
+}
+
+/* Mic / Voice Screen Button: Matching Size & Shape in Royal Sapphire-Gold */
+.phone-screen .m-chat-ico-btn--mic {
+  background: linear-gradient(135deg, #061a33 0%, #0d466b 100%) !important;
+  color: #f6d58e !important;
+  border: 1px solid rgba(243, 208, 137, 0.55) !important;
+  box-shadow:
+    0 6px 14px rgba(6, 26, 51, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+}
+
+.phone-screen .m-chat-ico-btn--reset {
+  background: rgba(255, 255, 255, 0.78) !important;
+  color: var(--ink-strong) !important;
+  border: 1px solid rgba(10, 46, 92, 0.16) !important;
+  box-shadow: 0 4px 10px rgba(6, 26, 51, 0.08), inset 0 1px 0 #ffffff !important;
+}
+
+.phone-screen .m-chat-ico-btn:hover {
+  transform: translateY(-1px);
+}
+
 /* 2. Four Hero KPI Glass Cards — Pure Crisp White Subtitle Copy (Zero Washed-Out Gray!) */
 .hero-kpi-card {
   background: linear-gradient(
@@ -12480,7 +12815,7 @@ html {
               </button>
               <button type="button" class="nav-tab" data-nav="map" data-tab-idx="3">
                 <span class="nav-tab-ico"><svg class="ic ic-sm"><use href="#i-map"/></svg></span>
-                <span>الخريطة</span>
+                <span>رحلتي</span>
               </button>
               <button type="button" class="nav-tab" data-nav="report" data-tab-idx="4">
                 <span class="nav-tab-ico"><svg class="ic ic-sm"><use href="#i-camera"/></svg></span>
@@ -13570,7 +13905,7 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
     {
       id: 'map',
       num: '05',
-      title: 'الخريطة التفاعلية ومخطط المسار',
+      title: 'رحلتي والخريطة التفاعلية',
       en: 'Live Map',
       drawerTag: 'Maps',
       icon: 'pin',
@@ -14067,7 +14402,7 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
       mapLayer: 'street',     // 'street' | 'terrain'
       mapExpanded: false,
       mapPhotoIdx: 0,
-      mapAutoPlay: false,
+      mapAutoPlay: true,
       focusedMapPlaceId: null,
       mapZoom: 1,
       accountPrefs: { weatherAlerts: true, offlineMap: true },
@@ -14103,7 +14438,7 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
         slugToGuideId('khulb', 10),
       ],
       tripManualDays: {},
-      tripOpenDays: [1, 2],
+      tripOpenDays: [1],
       tripEditDay: null,
       tripShareOpen: false,
       tripApproved: false,
@@ -15116,7 +15451,7 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
               <span class="m-dual-ico">${ic('route', 'ic')}</span>
               <strong>مخطط الرحلة</strong>
               <small>مسارك اليومي (${state.tripStopIds.length} محطات)</small>
-              <button type="button" class="m-dual-cta m-dual-cta--emerald" data-nav-jump="planner">خطّط لرحلتك</button>
+              <button type="button" class="m-dual-cta m-dual-cta--emerald" data-plan-jump-map="1">خطّط لرحلتك</button>
             </div>
           </div>
         </div>
@@ -15640,29 +15975,33 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
       { icon: 'mountain', title: 'اكتشف قرية ذي عين التراثية', sub: 'العمارة الحجرية وعين الماء والموقع', prompt: 'وش يميز قرية ذي عين التراثية؟' },
     ];
 
+    const isVoiceOn = state.chatAutoSpeak && !state.voiceMuted;
+
     viewport.innerHTML = `
       <div class="m-chat-shell">
-        <!-- Website-Matched Concierge Identity Header + Voice Controls -->
+        <!-- Airy Gradient-Blended Concierge Header + Matching Icon-Only Controls -->
         <div class="m-chat-topbar">
-          <div class="m-chat-id-row">
-            <span class="m-chat-avatar-orb ${isSpeaking || isListening ? 'is-active' : ''}">${ic('guide-bot')}</span>
-            <div class="m-chat-id-copy">
-              <strong>المساعد السياحي الذكي</strong>
-              <span class="m-chat-live-pill ${isSpeaking ? 'is-speaking' : isListening ? 'is-listening' : ''}">
-                <i></i>
-                <span>${esc(statusText)}</span>
-              </span>
-            </div>
-          </div>
+          <h3 class="m-chat-brand-title">المساعد السياحي الذكي</h3>
           <div class="m-chat-head-btns">
-            <button type="button" class="m-chat-tool-pill ${state.chatAutoSpeak && !state.voiceMuted ? 'is-on' : ''}" id="chatVoiceToggle" title="تفعيل أو كتم القراءة الصوتية التلقائية">
-              ${ic(state.chatAutoSpeak && !state.voiceMuted ? 'volume' : 'volume-off', 'ic')}
-              <span>${state.chatAutoSpeak && !state.voiceMuted ? 'صوت' : 'صامت'}</span>
+            <button
+              type="button"
+              class="m-chat-ico-btn m-chat-ico-btn--sound ${isVoiceOn ? 'is-on' : 'is-muted'}"
+              id="chatVoiceToggle"
+              aria-label="${isVoiceOn ? 'كتم الصوت' : 'تشغيل الصوت'}"
+              title="${isVoiceOn ? 'الصوت مفعّل (اضغط للكتم)' : 'الصوت مكتوم (اضغط للتشغيل)'}"
+            >
+              ${ic(isVoiceOn ? 'volume' : 'volume-off', 'ic')}
             </button>
-            <button type="button" class="m-chat-tool-pill" data-nav-jump="voice" title="شاشة صوت الباحة الكاملة">
+            <button
+              type="button"
+              class="m-chat-ico-btn m-chat-ico-btn--mic"
+              data-nav-jump="voice"
+              aria-label="شاشة صوت الباحة"
+              title="التحدث في شاشة صوت الباحة"
+            >
               ${ic('mic', 'ic')}
             </button>
-            ${hasMsgs ? `<button type="button" class="m-chat-tool-pill" id="chatResetBtn" title="محادثة جديدة">${ic('plus', 'ic')}</button>` : ''}
+            ${hasMsgs ? `<button type="button" class="m-chat-ico-btn m-chat-ico-btn--reset" id="chatResetBtn" aria-label="محادثة جديدة" title="محادثة جديدة">${ic('plus', 'ic')}</button>` : ''}
           </div>
         </div>
 
@@ -16712,6 +17051,364 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
     return { totalDays, stops, dayRows, totalVisitMin, totalDriveMin };
   }
 
+  const DAY_ORDINALS_AR = [
+    'اليوم الأول',
+    'اليوم الثاني',
+    'اليوم الثالث',
+    'اليوم الرابع',
+    'اليوم الخامس',
+    'اليوم السادس',
+    'اليوم السابع',
+  ];
+
+  function buildShareableTripUrl(totalDaysInput) {
+    const plan = computeScheduledDays(totalDaysInput);
+    const base =
+      typeof window !== 'undefined' && window.location && window.location.origin && window.location.origin !== 'null'
+        ? `${window.location.origin}${window.location.pathname}`
+        : 'https://albaha-albahasadia-hue.vercel.app/app-mockup';
+    const stopParam = plan.stops.map((s) => s.id).join('-');
+    return `${base}?trip=${encodeURIComponent(stopParam)}&days=${plan.totalDays}&style=${encodeURIComponent(state.mapStyle || 'all')}`;
+  }
+
+  function copyTextRobust(text) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      navigator.clipboard.writeText(text).catch(() => {});
+    }
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      ta.style.top = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function makeBinaryPdfFromJpegPages(pages) {
+    const encoder = new TextEncoder();
+    const chunks = [];
+    const offsets = [0];
+    let size = 0;
+
+    function append(val) {
+      const bytes = typeof val === 'string' ? encoder.encode(val) : val;
+      chunks.push(bytes);
+      size += bytes.length;
+    }
+
+    function addObj(id, contents, stream) {
+      offsets[id] = size;
+      append(`${id} 0 obj\n${contents}`);
+      if (stream) {
+        append('\nstream\n');
+        append(stream);
+        append('\nendstream');
+      }
+      append('\nendobj\n');
+    }
+
+    append('%PDF-1.4\n');
+    append(new Uint8Array([37, 226, 227, 207, 211, 10]));
+    addObj(1, '<< /Type /Catalog /Pages 2 0 R >>');
+    const pageObjIds = pages.map((_, idx) => 3 + idx * 3);
+    addObj(2, `<< /Type /Pages /Count ${pages.length} /Kids [${pageObjIds.map((id) => `${id} 0 R`).join(' ')}] >>`);
+
+    pages.forEach(({ bytes, width, height }, idx) => {
+      const pid = pageObjIds[idx];
+      const drawCmd = encoder.encode('q 595.28 0 0 841.89 0 0 cm /PageImage Do Q\n');
+      addObj(
+        pid,
+        `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /PageImage ${pid + 1} 0 R >> >> /Contents ${pid + 2} 0 R >>`
+      );
+      addObj(
+        pid + 1,
+        `<< /Type /XObject /Subtype /Image /Width ${width} /Height ${height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${bytes.length} >>`,
+        bytes
+      );
+      addObj(pid + 2, `<< /Length ${drawCmd.length} >>`, drawCmd);
+    });
+
+    const xrefOffset = size;
+    append(`xref\n0 ${offsets.length}\n0000000000 65535 f \n`);
+    append(
+      offsets
+        .slice(1)
+        .map((off) => `${String(off).padStart(10, '0')} 00000 n \n`)
+        .join('')
+    );
+    append(`trailer\n<< /Size ${offsets.length} /Root 1 0 R >>\nstartxref\n${xrefOffset}\n%%EOF\n`);
+    return new Blob(chunks, { type: 'application/pdf' });
+  }
+
+  function dataUrlToUint8Array(dataUrl) {
+    const base64 = dataUrl.split(',')[1] || '';
+    const bin = atob(base64);
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  function drawRoundedRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+
+  async function downloadRealTripPdf(totalDaysInput) {
+    const plan = computeScheduledDays(totalDaysInput);
+    if (!plan.dayRows.length) {
+      showToast('أضف محطة واحدة على الأقل لتصدير ملف PDF');
+      return;
+    }
+    if (document.fonts && document.fonts.ready) {
+      try { await document.fonts.ready; } catch (_) {}
+    }
+
+    const dayThemes = [
+      'مرتفعات السراة والغابات',
+      'قرى التراث الحجري والشلالات',
+      'بلجرشي والأسواق والمتاحف',
+      'المندق والقرى والإطلالات',
+      'العقيق والمزارع الريفية',
+      'جبال شدا ومغارات الجرانيت',
+      'قلوة والحصون الأثرية',
+    ];
+
+    // Paginate rows cleanly across A4 sheets (840 x 1188 logical, 2x Retina)
+    const W = 840;
+    const H = 1188;
+    const SCALE = 2;
+    const MARGIN = 48;
+    const INNER_W = W - MARGIN * 2;
+
+    const flatBlocks = [];
+    plan.dayRows.forEach((dr) => {
+      flatBlocks.push({
+        type: 'dayHeader',
+        day: dr.day,
+        title: `${DAY_ORDINALS_AR[dr.day - 1] || `اليوم ${dr.day}`} — ${dayThemes[(dr.day - 1) % dayThemes.length]}`,
+        meta: `${dr.items.length} ${dr.items.length === 1 ? 'محطة' : 'محطات'} · ${fmtClockAr(dr.start)} – ${fmtClockAr(dr.end)}`,
+        h: 48,
+      });
+      dr.items.forEach((it, idx) => {
+        flatBlocks.push({
+          type: 'stopCard',
+          idx: idx + 1,
+          name: it.stop.name,
+          sub: `${it.stop.gov} · ${it.stop.catAr || 'معلم سياحي'}${it.driveMin ? ` · مسافة الانتقال ${it.driveMin} دقيقة` : ' · نقطة الانطلاق'}`,
+          time: `${fmtClockAr(it.start)} – ${fmtClockAr(it.end)} (${it.visitMin} د)`,
+          h: 70,
+        });
+      });
+    });
+
+    const pagesBlocks = [];
+    let curPage = [];
+    let curY = 236;
+    const maxBottom = H - 78;
+    flatBlocks.forEach((blk) => {
+      if (curPage.length && curY + blk.h > maxBottom) {
+        pagesBlocks.push(curPage);
+        curPage = [];
+        curY = 132;
+      }
+      // Avoid stranding a dayHeader alone at the bottom of a page
+      if (blk.type === 'dayHeader' && curY + blk.h + 76 > maxBottom && curPage.length) {
+        pagesBlocks.push(curPage);
+        curPage = [];
+        curY = 132;
+      }
+      curPage.push({ ...blk, y: curY });
+      curY += blk.h + (blk.type === 'dayHeader' ? 8 : 10);
+    });
+    if (curPage.length) pagesBlocks.push(curPage);
+
+    const jpegPages = pagesBlocks.map((blocks, pIdx) => {
+      const canvas = document.createElement('canvas');
+      canvas.width = W * SCALE;
+      canvas.height = H * SCALE;
+      const ctx = canvas.getContext('2d');
+      ctx.scale(SCALE, SCALE);
+      ctx.direction = 'rtl';
+      ctx.textAlign = 'right';
+
+      // Background Paper
+      ctx.fillStyle = '#FCFBF8';
+      ctx.fillRect(0, 0, W, H);
+
+      if (pIdx === 0) {
+        // Executive Hero Header on Page 1
+        const grad = ctx.createLinearGradient(0, 0, W, 152);
+        grad.addColorStop(0, '#061A33');
+        grad.addColorStop(0.58, '#0A2E5C');
+        grad.addColorStop(1, '#006C35');
+        drawRoundedRect(ctx, MARGIN, 34, INNER_W, 126, 20);
+        ctx.fillStyle = grad;
+        ctx.fill();
+
+        // Gold Accent Bar
+        drawRoundedRect(ctx, W - MARGIN - 110, 52, 86, 4, 2);
+        ctx.fillStyle = '#E9B451';
+        ctx.fill();
+
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '700 26px "Readex Pro", "IBM Plex Sans Arabic", sans-serif';
+        ctx.fillText('خطة رحلتي في منطقة الباحة', W - MARGIN - 24, 92);
+
+        ctx.fillStyle = '#D1FAE5';
+        ctx.font = '500 15px "IBM Plex Sans Arabic", "Readex Pro", sans-serif';
+        const daysLabel = plan.totalDays === 1 ? 'يوم واحد' : plan.totalDays === 2 ? 'يومان' : `${plan.totalDays} أيام`;
+        ctx.fillText(`تطبيق الباحة الذكي · أمانة منطقة الباحة · ${daysLabel} (${plan.stops.length} محطات معتمدة)`, W - MARGIN - 24, 122);
+
+        // 3 KPI Summary Pills Row
+        const kpis = [
+          { lbl: 'إجمالي المحطات', val: `${plan.stops.length} محطات` },
+          { lbl: 'مدة الزيارات', val: `${(plan.totalVisitMin / 60).toFixed(1)} ساعة` },
+          { lbl: 'إجمالي التنقّل', val: `${plan.totalDriveMin} دقيقة` },
+        ];
+        const kpiW = (INNER_W - 20) / 3;
+        kpis.forEach((k, ki) => {
+          const kx = W - MARGIN - kpiW * (ki + 1) - ki * 10;
+          drawRoundedRect(ctx, kx, 172, kpiW, 48, 12);
+          ctx.fillStyle = '#EEF6F2';
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(0, 108, 53, 0.2)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.fillStyle = '#061A33';
+          ctx.font = '700 15px "Readex Pro", "IBM Plex Sans Arabic", sans-serif';
+          ctx.fillText(k.val, kx + kpiW - 14, 194);
+          ctx.fillStyle = '#3B556D';
+          ctx.font = '500 12px "IBM Plex Sans Arabic", sans-serif';
+          ctx.fillText(k.lbl, kx + kpiW - 14, 211);
+        });
+      } else {
+        // Compact Continuation Header on Page 2+
+        drawRoundedRect(ctx, MARGIN, 36, INNER_W, 74, 16);
+        ctx.fillStyle = '#061A33';
+        ctx.fill();
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '700 20px "Readex Pro", "IBM Plex Sans Arabic", sans-serif';
+        ctx.fillText('تابع خطة رحلتي في منطقة الباحة', W - MARGIN - 20, 79);
+      }
+
+      // Render Day Headers & Stop Cards
+      blocks.forEach((blk) => {
+        if (blk.type === 'dayHeader') {
+          drawRoundedRect(ctx, MARGIN, blk.y, INNER_W, 42, 11);
+          ctx.fillStyle = '#E6F4EC';
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(0, 108, 53, 0.28)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.fillStyle = '#005C2D';
+          ctx.font = '700 16px "Readex Pro", "IBM Plex Sans Arabic", sans-serif';
+          ctx.fillText(blk.title, W - MARGIN - 16, blk.y + 27);
+
+          ctx.save();
+          ctx.textAlign = 'left';
+          ctx.fillStyle = '#1E3A54';
+          ctx.font = '600 13px "IBM Plex Sans Arabic", sans-serif';
+          ctx.fillText(blk.meta, MARGIN + 16, blk.y + 26);
+          ctx.restore();
+        } else {
+          drawRoundedRect(ctx, MARGIN, blk.y, INNER_W, 64, 12);
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fill();
+          ctx.strokeStyle = '#DCE6F0';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          // Number Circle on Right
+          const cx = W - MARGIN - 28;
+          const cy = blk.y + 32;
+          ctx.beginPath();
+          ctx.arc(cx, cy, 15, 0, Math.PI * 2);
+          ctx.fillStyle = '#061A33';
+          ctx.fill();
+          ctx.save();
+          ctx.textAlign = 'center';
+          ctx.direction = 'ltr';
+          ctx.fillStyle = '#FFFFFF';
+          ctx.font = '700 13px "Readex Pro", sans-serif';
+          ctx.fillText(String(blk.idx), cx, cy + 4.5);
+          ctx.restore();
+
+          // Stop Name & Metadata
+          ctx.fillStyle = '#061A33';
+          ctx.font = '700 15.5px "Readex Pro", "IBM Plex Sans Arabic", sans-serif';
+          ctx.fillText(blk.name, W - MARGIN - 54, blk.y + 27);
+
+          ctx.fillStyle = '#47627B';
+          ctx.font = '400 12.5px "IBM Plex Sans Arabic", sans-serif';
+          ctx.fillText(blk.sub, W - MARGIN - 54, blk.y + 48);
+
+          // Time Badge on Left
+          ctx.save();
+          ctx.textAlign = 'left';
+          ctx.direction = 'ltr';
+          ctx.fillStyle = '#006C35';
+          ctx.font = '700 12.5px "Readex Pro", "IBM Plex Sans Arabic", sans-serif';
+          ctx.fillText(blk.time, MARGIN + 16, blk.y + 36);
+          ctx.restore();
+        }
+      });
+
+      // Official Page Footer
+      ctx.strokeStyle = '#E2E8F0';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(MARGIN, H - 52);
+      ctx.lineTo(W - MARGIN, H - 52);
+      ctx.stroke();
+
+      ctx.fillStyle = '#526D85';
+      ctx.font = '500 12px "IBM Plex Sans Arabic", sans-serif';
+      ctx.fillText('أمانة منطقة الباحة — تطبيق الباحة الذكي (مسار معتمد)', W - MARGIN, H - 30);
+
+      ctx.save();
+      ctx.textAlign = 'left';
+      ctx.fillText(`صفحة ${pIdx + 1} من ${pagesBlocks.length}`, MARGIN, H - 30);
+      ctx.restore();
+
+      const dataUrl = canvas.toDataURL('image/jpeg', 0.92);
+      return {
+        bytes: dataUrlToUint8Array(dataUrl),
+        width: W * SCALE,
+        height: H * SCALE,
+      };
+    });
+
+    const pdfBlob = makeBinaryPdfFromJpegPages(jpegPages);
+    const blobUrl = URL.createObjectURL(pdfBlob);
+    const link = document.createElement('a');
+    link.href = blobUrl;
+    link.download = `خطة-رحلتي-الباحة-${plan.totalDays}-أيام.pdf`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    setTimeout(() => URL.revokeObjectURL(blobUrl), 12000);
+    showToast('تم تحميل ملف PDF لخطة رحلتك بنجاح ✓');
+  }
+
   function renderSharedSummaryBoardHtml(totalDaysInput) {
     const plan = computeScheduledDays(totalDaysInput);
     const allDays = Array.from({ length: plan.totalDays }, (_, i) => i + 1);
@@ -16724,106 +17421,118 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
       'جبال شدا ومغارات الجرانيت',
       'قلوة والحصون الأثرية',
     ];
+    const shareUrl = buildShareableTripUrl(totalDaysInput);
 
     return `
-      <section class="m-summary-board" aria-label="مخطط المسار المعتمد">
+      <section class="m-summary-board" aria-label="جدول رحلتي">
         <div class="m-summary-head">
           <div>
-            <h4 class="m-summary-title">${ic('route', 'ic ic-sm')} مخطط المسار المعتمد (${plan.stops.length} ${plan.stops.length === 1 ? 'محطة' : 'محطات'} · ${plan.totalDays === 1 ? 'يوم واحد' : plan.totalDays === 2 ? 'يومان' : `${plan.totalDays} أيام`})</h4>
-            <p class="m-summary-sub">اضغط على أي يوم لفتح محطاته، أو اضغط «تعديل» لنقل المحطات بين الأيام الـ ${plan.totalDays}</p>
+            <h4 class="m-summary-title">${ic('route', 'ic ic-sm')} جدول رحلتي (${plan.totalDays === 1 ? 'يوم واحد' : plan.totalDays === 2 ? 'يومان' : `${plan.totalDays} أيام`} · ${plan.stops.length} ${plan.stops.length === 1 ? 'محطة' : 'محطات'})</h4>
+            <p class="m-summary-sub">اضغط على أي يوم لاستعراض محطاته بالترتيب</p>
           </div>
         </div>
 
-        <div style="display:flex;gap:5px;flex-wrap:wrap">
-          <button type="button" class="m-ed-pill" style="height:27px;font-size:0.75rem" id="loadFull16PresetBtn">
-            ${ic('sparkle', 'ic ic-sm')} تحميل مسار 7 أيام الكامل (16 محطة)
-          </button>
-          ${
-            plan.stops.length > 0
-              ? `<button type="button" class="m-ed-pill" style="height:27px;font-size:0.75rem" id="expandAllDaysBtn">فتح كل الأيام</button>`
-              : ''
-          }
-        </div>
+        ${
+          plan.stops.length < 16
+            ? `<div style="display:flex;gap:5px;flex-wrap:wrap">
+                <button type="button" class="m-ed-pill" style="height:29px" id="loadFull16PresetBtn">
+                  ${ic('sparkle', 'ic ic-sm')} <span>تحميل مسار 7 أيام الكامل (16 محطة)</span>
+                </button>
+              </div>`
+            : ''
+        }
 
         ${
           !plan.dayRows.length
-            ? `<div style="text-align:center;padding:12px 8px;font-size:0.75rem;color:var(--muted);background:#f9fafb;border-radius:11px">
-                أضف المحطات من الخريطة أو الدليل لتنظيم جدول أيام رحلتك هنا (من يوم واحد حتى 7 أيام).
+            ? `<div style="text-align:center;padding:16px 10px;font-size:var(--fs-xs);color:var(--ink-secondary);background:rgba(255,255,255,0.65);border-radius:13px">
+                أضف المحطات من الأعلى أو من الدليل لتكوين جدول أيام رحلتك هنا.
               </div>`
-            : plan.dayRows
-                .map((dRow) => {
-                  const isOpen = (state.tripOpenDays || []).includes(dRow.day);
-                  const isEditing = state.tripEditDay === dRow.day;
-                  return `
-                    <div class="m-summary-day-card ${isOpen ? 'is-open' : ''} ${isEditing ? 'is-editing' : ''}">
-                      <div class="m-summary-day-head">
+            : `<div class="m-summary-days-stack">
+                ${plan.dayRows
+                  .map((dRow) => {
+                    const isOpen = (state.tripOpenDays || [])[0] === dRow.day;
+                    const isEditing = state.tripEditDay === dRow.day;
+                    const ordinalLbl = DAY_ORDINALS_AR[dRow.day - 1] || `اليوم ${dRow.day}`;
+                    const themeLbl = dayThemes[(dRow.day - 1) % dayThemes.length];
+                    const countLbl =
+                      dRow.items.length === 1
+                        ? 'محطة واحدة'
+                        : dRow.items.length === 2
+                        ? 'محطتان'
+                        : `${dRow.items.length} محطات`;
+
+                    return `
+                      <div class="m-summary-day-card ${isOpen ? 'is-open' : ''} ${isEditing ? 'is-editing' : ''}">
                         <button type="button" class="m-summary-day-toggle" data-toggle-summary-day="${dRow.day}" aria-expanded="${isOpen}">
-                          <span style="display:inline-flex;align-items:center;gap:6px">
-                            <span class="m-summary-day-pill">اليوم ${dRow.day}</span>
-                            <small style="font-size:0.75rem;color:#16324a;font-weight:600">${esc(dayThemes[(dRow.day - 1) % dayThemes.length])}</small>
+                          <span class="m-summary-day-num-badge">${dRow.day}</span>
+                          <span class="m-summary-day-info">
+                            <strong class="m-summary-day-heading">${ordinalLbl} · ${esc(themeLbl)}</strong>
+                            <span class="m-summary-day-subrow">
+                              <span class="m-summary-stops-pill">${countLbl}</span>
+                              <span class="m-summary-time-span ltr">${fmtClockAr(dRow.start)} – ${fmtClockAr(dRow.end)}</span>
+                            </span>
                           </span>
-                          <span class="m-summary-day-meta">
-                            <span>${dRow.items.length} ${dRow.items.length === 1 ? 'محطة' : 'محطات'}</span>
-                            <span class="ltr">${fmtClockAr(dRow.start)}–${fmtClockAr(dRow.end)}</span>
-                            ${ic('chevron', 'ic ic-sm')}
-                          </span>
+                          <span class="m-summary-day-chev" aria-hidden="true">${ic('chevron', 'ic ic-sm')}</span>
                         </button>
+
                         ${
-                          plan.totalDays > 1
-                            ? `<button type="button" class="m-summary-edit-btn ${isEditing ? 'is-active' : ''}" data-edit-summary-day="${dRow.day}" title="نقل محطات اليوم ${dRow.day}">
-                                ${isEditing ? 'تم' : 'نقل'}
-                              </button>`
+                          isOpen
+                            ? `<div class="m-summary-day-stops">
+                                ${dRow.items
+                                  .map(
+                                    (it, idx) => `
+                                    <div class="m-summary-stop-card">
+                                      <div class="m-summary-stop-top">
+                                        <span class="m-summary-stop-idx">${idx + 1}</span>
+                                        <strong class="m-summary-stop-name" data-go-guide-detail="${it.stop.id}">${esc(it.stop.name)}</strong>
+                                        <button type="button" class="m-summary-stop-del" data-toggle-trip="${it.stop.id}" title="حذف المحطة">${ic('trash', 'ic ic-sm')}</button>
+                                      </div>
+                                      <div class="m-summary-stop-meta">
+                                        <span class="ltr">${fmtClockAr(it.start)} – ${fmtClockAr(it.end)} (${it.visitMin} د)</span>
+                                        <span>${esc(it.stop.gov)}${it.driveMin ? ` · انتقال ${it.driveMin} د` : ' · نقطة البداية'}</span>
+                                      </div>
+                                      ${
+                                        isEditing && plan.totalDays > 1
+                                          ? `<div class="m-summary-move-row">
+                                              <small>نقل لليوم:</small>
+                                              ${allDays
+                                                .map(
+                                                  (targetD) =>
+                                                    `<button type="button" class="m-summary-move-pill ${targetD === dRow.day ? 'is-current' : ''}" data-move-trip-stop="${it.stop.id}" data-move-to-day="${targetD}" ${targetD === dRow.day ? 'disabled' : ''}>ي${targetD}</button>`
+                                                )
+                                                .join('')}
+                                            </div>`
+                                          : ''
+                                      }
+                                    </div>`
+                                  )
+                                  .join('')}
+                                ${
+                                  plan.totalDays > 1
+                                    ? `<div style="display:flex;justify-content:flex-end;padding-top:2px">
+                                        <button type="button" class="m-clear-link" data-edit-summary-day="${dRow.day}">
+                                          ${isEditing ? 'إنهاء نقل المحطات ✓' : 'نقل محطة ليوم آخر'}
+                                        </button>
+                                      </div>`
+                                    : ''
+                                }
+                              </div>`
                             : ''
                         }
-                      </div>
-                      ${
-                        isOpen
-                          ? `<div class="m-summary-day-stops">
-                              ${dRow.items
-                                .map(
-                                  (it, idx) => `
-                                  <div class="m-summary-stop-card">
-                                    <div class="m-summary-stop-top">
-                                      <span class="m-summary-stop-idx">${idx + 1}</span>
-                                      <strong class="m-summary-stop-name" data-go-guide-detail="${it.stop.id}">${esc(it.stop.name)}</strong>
-                                      <button type="button" class="m-summary-stop-del" data-toggle-trip="${it.stop.id}" title="حذف المحطة">${ic('trash', 'ic ic-sm')}</button>
-                                    </div>
-                                    <div class="m-summary-stop-meta">
-                                      <span class="ltr">${fmtClockAr(it.start)} – ${fmtClockAr(it.end)} (${it.visitMin} د)</span>
-                                      <span>${esc(it.stop.gov)}${it.driveMin ? ` · انتقال ${it.driveMin} د` : ' · نقطة البداية'}</span>
-                                    </div>
-                                    ${
-                                      isEditing && plan.totalDays > 1
-                                        ? `<div class="m-summary-move-row">
-                                            <small style="font-size:0.75rem;color:#16324a">نقل لليوم:</small>
-                                            ${allDays
-                                              .map(
-                                                ( targetD ) =>
-                                                  `<button type="button" class="m-summary-move-pill ${targetD === dRow.day ? 'is-current' : ''}" data-move-trip-stop="${it.stop.id}" data-move-to-day="${targetD}" ${targetD === dRow.day ? 'disabled' : ''}>ي${targetD}</button>`
-                                              )
-                                              .join('')}
-                                          </div>`
-                                        : ''
-                                    }
-                                  </div>`
-                                )
-                                .join('')}
-                            </div>`
-                          : ''
-                      }
-                    </div>`;
-                })
-                .join('')
+                      </div>`;
+                  })
+                  .join('')}
+              </div>`
         }
 
-        <div style="display:grid;grid-template-columns:${state.tripApproved ? '1fr 1fr' : '1fr'};gap:6px;margin-top:2px">
+        <div style="display:grid;grid-template-columns:${state.tripApproved ? '1fr 1fr' : '1fr'};gap:7px;margin-top:3px">
           <button type="button" class="m-btn ${state.tripApproved ? 'm-btn--green' : 'm-btn--navy'}" id="approveTripBtn" ${plan.stops.length ? '' : 'disabled'}>
             ${ic('check', 'ic ic-sm')} <span>${state.tripApproved ? 'اعتُمدت الرحلة' : 'اعتمد رحلتي'}</span>
           </button>
           ${
             state.tripApproved
               ? `<button type="button" class="m-btn m-btn--soft" id="shareTripToggleBtn">
-                  ${ic('share', 'ic ic-sm')} مشاركة الخطة
+                  ${ic('share', 'ic ic-sm')} <span>مشاركة الخطة</span>
                 </button>`
               : ''
           }
@@ -16832,21 +17541,26 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
         ${
           state.tripApproved && state.tripShareOpen
             ? `<div class="m-share-sheet">
-                <div style="display:flex;align-items:center;justify-content:space-between">
-                  <strong style="font-size:0.75rem;color:#061a33">مشاركة وتصدير خطة الرحلة (${plan.totalDays} أيام · ${plan.stops.length} محطات)</strong>
-                  <button type="button" style="border:0;background:none;color:#16324a;font-size:0.75rem" id="shareTripToggleBtn">✕</button>
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+                  <strong style="font-size:var(--fs-sm);color:var(--ink-strong)">مشاركة وتحميل خطة الرحلة (${plan.totalDays} أيام · ${plan.stops.length} محطات)</strong>
+                  <button type="button" class="m-share-close-btn" id="shareTripToggleBtn" aria-label="إغلاق">✕</button>
                 </div>
-                <div style="display:flex;align-items:center;gap:8px;background:#fff;padding:7px;border-radius:10px;border:1px solid rgba(10,46,92,.1)">
-                  <div style="width:62px;height:62px;flex:none">${generateQrSvg(`BAHA-${plan.totalDays}D-${plan.stops.length}S`)}</div>
-                  <div style="flex:1;min-width:0;font-size:0.75rem;color:#16324a;line-height:1.5">
-                    <strong style="display:block;color:#061a33;font-size:0.75rem">بطاقة المسار الرقمية (QR)</strong>
-                    إجمالي الزيارة ${(plan.totalVisitMin / 60).toFixed(1)} ساعة · التنقّل ${plan.totalDriveMin} دقيقة
+                <div class="m-share-qr-box">
+                  <div style="width:64px;height:64px;flex:none">${generateQrSvg(shareUrl)}</div>
+                  <div style="flex:1;min-width:0">
+                    <strong style="display:block;color:var(--ink-strong);font-size:var(--fs-sm);margin-bottom:2px">بطاقة المسار الرقمية (QR)</strong>
+                    <span style="display:block;font-size:var(--fs-xs);color:var(--ink-secondary);line-height:1.45">امسح الرمز أو انسخ الرابط لإرسال الخطة لأي شخص، أو حمّل ملف PDF جاهز.</span>
                   </div>
                 </div>
-                <div class="m-share-grid">
-                  <button type="button" class="m-share-plat-btn" data-share-trip-act="copy">${ic('copy', 'ic ic-sm')} نسخ الرابط</button>
-                  <button type="button" class="m-share-plat-btn" data-share-trip-act="summary">${ic('check', 'ic ic-sm')} نسخ الجدول</button>
-                  <button type="button" class="m-share-plat-btn" data-share-trip-act="print">${ic('download', 'ic ic-sm')} حفظ PDF</button>
+                <div class="m-share-grid m-share-grid--two">
+                  <button type="button" class="m-share-plat-btn" data-share-trip-act="copy">
+                    ${ic('copy', 'ic ic-sm')}
+                    <span>${state.tripLinkCopied ? '✓ تم نسخ الرابط' : 'نسخ رابط الخطة'}</span>
+                  </button>
+                  <button type="button" class="m-share-plat-btn m-share-plat-btn--pdf" data-share-trip-act="pdf">
+                    ${ic('download', 'ic ic-sm')}
+                    <span>تحميل PDF</span>
+                  </button>
                 </div>
               </div>`
             : ''
@@ -16871,34 +17585,26 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
     const allInTrip = pins.every((p) => state.tripStopIds.includes(p.guideId));
 
     return `
-      ${
-        !focusedPlace
-          ? `<div class="m-station-head">
-              <span class="m-station-counter">${ic('route', 'ic')} المحطة ${activeIdx + 1} من ${pins.length}</span>
-              <div class="m-station-arrows" style="display:flex;gap:4px">
-                <button type="button" class="m-station-arrow-btn" data-map-step="-1" aria-label="المحطة السابقة">${ic('chevron-r', 'ic')}</button>
-                <button type="button" class="m-station-arrow-btn" id="mapToggleAutoBtn" aria-label="${state.mapAutoPlay ? 'إيقاف التبديل التلقائي' : 'تشغيل جولة المحطات'}" title="${state.mapAutoPlay ? 'إيقاف التبديل' : 'تشغيل تلقائي'}">
-                  ${ic(state.mapAutoPlay ? 'pause' : 'play', 'ic ic-sm')}
-                </button>
-                <button type="button" class="m-station-arrow-btn" data-map-step="1" aria-label="المحطة التالية">${ic('chevron-l', 'ic')}</button>
-              </div>
-            </div>
-            <div class="m-station-num-strip" role="group" aria-label="محطات المسار">
-              ${pins
-                .map(
-                  (p, idx) =>
-                    `<button type="button" class="m-station-num-btn ${p.id === activePin.id ? 'is-active' : ''} ${state.tripStopIds.includes(p.guideId) ? 'is-in-trip' : ''}" data-map-pin="${p.id}" title="${esc(p.name)}">${idx + 1}</button>`
-                )
-                .join('')}
-            </div>`
-          : ''
-      }
-
       <div class="m-station-media" style="cursor:pointer" id="mapStationGalleryTap" title="اضغط لتبديل صور المحطة">
         <img src="${MEDIA[curSlide.img] || MEDIA[activePin.img] || MEDIA.raghdan}" alt="${esc(activePin.name)}" />
         <span class="m-station-cat-overlay">${esc(activePin.cat)} · ${esc(activePin.gov)}</span>
         ${slides.length > 1 ? `<span class="m-station-photo-count">صور ${pIdx + 1}/${slides.length} ↻</span>` : ''}
       </div>
+
+      ${
+        !focusedPlace
+          ? `<div class="m-station-head m-station-head--below">
+              <span class="m-station-counter">${ic('route', 'ic')} المحطة ${activeIdx + 1} من ${pins.length}</span>
+              <div class="m-station-arrows" style="display:flex;gap:5px;align-items:center">
+                <button type="button" class="m-station-arrow-btn" data-map-step="-1" aria-label="المحطة السابقة" title="المحطة السابقة">${ic('chevron-r', 'ic')}</button>
+                <button type="button" class="m-station-arrow-btn ${state.mapAutoPlay ? 'is-auto-on' : ''}" id="mapToggleAutoBtn" aria-label="${state.mapAutoPlay ? 'إيقاف التبديل التلقائي' : 'تشغيل التبديل التلقائي'}" title="${state.mapAutoPlay ? 'التبديل التلقائي يعمل (اضغط للإيقاف)' : 'تشغيل التبديل التلقائي'}">
+                  ${ic(state.mapAutoPlay ? 'pause' : 'play', 'ic ic-sm')}
+                </button>
+                <button type="button" class="m-station-arrow-btn" data-map-step="1" aria-label="المحطة التالية" title="المحطة التالية">${ic('chevron-l', 'ic')}</button>
+              </div>
+            </div>`
+          : ''
+      }
 
       <div class="m-station-copy">
         <div style="display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap">
@@ -18640,6 +19346,13 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
       return;
     }
 
+    const planJumpMap = t.closest('[data-plan-jump-map]');
+    if (planJumpMap) {
+      state.focusedMapPlaceId = null;
+      navigate('map');
+      return;
+    }
+
     const openClim = t.closest('[data-open-climate]');
     if (openClim) {
       state.plannerTab = 'climate';
@@ -18726,14 +19439,17 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
     }
 
     if (t.closest('#chatVoiceToggle')) {
-      if (state.voiceMuted) {
-        state.voiceMuted = false;
-        state.chatAutoSpeak = true;
+      const wasActive = state.chatAutoSpeak && !state.voiceMuted;
+      if (wasActive) {
+        state.chatAutoSpeak = false;
+        state.voiceMuted = true;
+        stopArabicSpeech();
+        showToast('تم كتم الصوت');
       } else {
-        state.chatAutoSpeak = !state.chatAutoSpeak;
+        state.chatAutoSpeak = true;
+        state.voiceMuted = false;
+        showToast('تم تشغيل الصوت ✓');
       }
-      if (!state.chatAutoSpeak) stopArabicSpeech();
-      showToast(state.chatAutoSpeak ? 'تم تفعيل القراءة الصوتية العربية للردود ✓' : 'تم التحويل إلى الرد النصي فقط');
       renderChat();
       return;
     }
@@ -19125,7 +19841,7 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
         if (!state.tripStopIds.includes(p.guideId)) state.tripStopIds.push(p.guideId);
       });
       state.plannerDays = state.mapDays;
-      state.tripOpenDays = [1, 2];
+      state.tripOpenDays = [1];
       state.tripApproved = false;
       renderPhoneScreen();
       renderExplainers();
@@ -19540,28 +20256,22 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
       state.mapRegion = 'all';
       state.mapStyle = 'all';
       state.tripManualDays = {};
-      state.tripOpenDays = [1, 2, 3, 4, 5, 6, 7];
+      state.tripOpenDays = [1];
       state.tripEditDay = null;
       state.tripApproved = false;
+      state.tripLinkCopied = false;
       renderPhoneScreen();
       renderExplainers();
       showToast('تم تحميل مسار الـ 7 أيام الكامل (16 محطة معتمدة) ✓');
       return;
     }
 
-    if (t.closest('#expandAllDaysBtn')) {
-      const maxD = state.screen === 'map' ? state.mapDays : state.plannerDays;
-      state.tripOpenDays = Array.from({ length: maxD }, (_, i) => i + 1);
-      renderPhoneScreen();
-      return;
-    }
-
     const togSumDay = t.closest('[data-toggle-summary-day]');
     if (togSumDay) {
       const d = Number(togSumDay.getAttribute('data-toggle-summary-day'));
-      const idx = state.tripOpenDays.indexOf(d);
-      if (idx >= 0) state.tripOpenDays.splice(idx, 1);
-      else state.tripOpenDays.push(d);
+      const currentlyOpen = (state.tripOpenDays || [])[0] === d;
+      state.tripOpenDays = currentlyOpen ? [] : [d];
+      if (currentlyOpen) state.tripEditDay = null;
       renderPhoneScreen();
       return;
     }
@@ -19570,7 +20280,7 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
     if (editSumDay) {
       const d = Number(editSumDay.getAttribute('data-edit-summary-day'));
       state.tripEditDay = state.tripEditDay === d ? null : d;
-      if (state.tripEditDay && !state.tripOpenDays.includes(d)) state.tripOpenDays.push(d);
+      if (state.tripEditDay) state.tripOpenDays = [d];
       renderPhoneScreen();
       return;
     }
@@ -19580,7 +20290,6 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
       const sid = Number(moveStopBtn.getAttribute('data-move-trip-stop'));
       const targetD = Number(moveStopBtn.getAttribute('data-move-to-day'));
       const totalD = state.screen === 'map' ? state.mapDays : state.plannerDays;
-      // Snapshot current auto-assigned days before moving
       const snap = computeScheduledDays(totalD);
       snap.dayRows.forEach((dr) => {
         dr.items.forEach((it) => {
@@ -19588,18 +20297,20 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
         });
       });
       state.tripManualDays[sid] = targetD;
-      if (!state.tripOpenDays.includes(targetD)) state.tripOpenDays.push(targetD);
+      state.tripOpenDays = [targetD];
       state.tripApproved = false;
+      state.tripLinkCopied = false;
       renderPhoneScreen();
-      showToast(`نُقلت المحطة إلى اليوم ${targetD} ✓`);
+      showToast(`نُقلت المحطة إلى ${DAY_ORDINALS_AR[targetD - 1] || `اليوم ${targetD}`} ✓`);
       return;
     }
 
     if (t.closest('#approveTripBtn')) {
       state.tripApproved = true;
       state.tripShareOpen = true;
+      state.tripLinkCopied = false;
       renderPhoneScreen();
-      showToast('اعتُمدت رحلتك وحُفظت بطاقة المسار ✓');
+      showToast('اعتُمدت رحلتك وجاهزة للمشاركة أو التحميل ✓');
       return;
     }
 
@@ -19613,18 +20324,14 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
     if (shareAct) {
       const act = shareAct.getAttribute('data-share-trip-act');
       const totalD = state.screen === 'map' ? state.mapDays : state.plannerDays;
-      const plan = computeScheduledDays(totalD);
-      const summaryTxt = plan.dayRows
-        .map((dr) => `اليوم ${dr.day}: ${dr.items.map((it) => it.stop.name).join(' ← ')}`)
-        .join('\n');
       if (act === 'copy') {
-        try { navigator.clipboard.writeText(`https://albaha.gov.sa/planner?days=${totalD}&stops=${plan.stops.length}`); } catch (_) {}
-        showToast('تم نسخ رابط مشاركة خطة الرحلة ✓');
-      } else if (act === 'summary') {
-        try { navigator.clipboard.writeText(summaryTxt); } catch (_) {}
-        showToast('تم نسخ ملخص جدول الأيام بالكامل ✓');
-      } else if (act === 'print') {
-        showToast('بطاقة المسار جاهزة للطباعة أو الحفظ بصيغة PDF ✓');
+        const shareUrl = buildShareableTripUrl(totalD);
+        copyTextRobust(shareUrl);
+        state.tripLinkCopied = true;
+        renderPhoneScreen();
+        showToast('تم نسخ رابط خطة الرحلة لمشاركته مباشرة ✓');
+      } else if (act === 'pdf' || act === 'print') {
+        downloadRealTripPdf(totalD);
       }
       return;
     }
@@ -19914,8 +20621,37 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
   // Smooth scroll-linked transparent-to-dark glass transition for Home Top App Bar
   viewport.addEventListener('scroll', syncTopbarScroll, { passive: true });
 
+  function hydrateTripFromUrl() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const tripParam = params.get('trip') || params.get('stops');
+      if (!tripParam) return;
+      const parsedIds = tripParam
+        .split(/[-,]/)
+        .map((n) => Number(n))
+        .filter((n) => Number.isFinite(n) && GUIDE_144.some((g) => g.id === n));
+      if (parsedIds.length) {
+        state.tripStopIds = parsedIds;
+      }
+      const d = Number(params.get('days'));
+      if (d >= 1 && d <= 7) {
+        state.mapDays = d;
+        state.plannerDays = d;
+      }
+      const st = params.get('style');
+      if (st && ['all', 'nature', 'heritage', 'family'].includes(st)) {
+        state.mapStyle = st;
+      }
+      state.tripApproved = true;
+      state.tripOpenDays = [1];
+      state.screen = 'map';
+      togglePhoneFullscreen(true);
+    } catch (_) {}
+  }
+
   // Boot!
   hydrateStaticMedia();
+  hydrateTripFromUrl();
   renderExplainers();
   renderPhoneScreen();
   syncTopbarScroll();
