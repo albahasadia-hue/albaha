@@ -12765,6 +12765,159 @@ html {
   color: var(--ink-emerald-strong) !important;
 }
 
+/* ==========================================================================
+   MY TRIP (رحلتي) STATION CARD & DAY ACCORDION PRECISION POLISH:
+   1. Sleeker Compact Station Counter Pill & Stepper Arrows
+   2. Larger Prominent Station Title + Smaller Optically-Centered Clock & Duration
+   3. Airy Spacing Below Title + Tagless Arrival Info (Variable Tag Removed)
+   4. Tagless Contrasting Stops Count + 50/50 Distributed Time Range on Day Cards
+   ========================================================================== */
+.phone-screen .m-station-head--below {
+  padding: 1px 1px 0 !important;
+}
+
+.phone-screen .m-station-counter {
+  padding: 3.5px 9px !important;
+  gap: 4px !important;
+  font-size: clamp(0.64rem, 2.8cqi, 0.7rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+}
+
+.phone-screen .m-station-counter .ic {
+  width: 11px !important;
+  height: 11px !important;
+  display: block !important;
+  flex: none !important;
+}
+
+.phone-screen .m-station-arrows {
+  gap: 4px !important;
+}
+
+.phone-screen .m-station-arrow-btn {
+  width: 26px !important;
+  height: 26px !important;
+}
+
+.phone-screen .m-station-arrow-btn .ic {
+  width: 11.5px !important;
+  height: 11.5px !important;
+}
+
+.phone-screen .m-station-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.phone-screen .m-station-copy h4.m-station-title {
+  margin: 0 !important;
+  font-family: var(--font-display);
+  font-size: clamp(0.93rem, 4.15cqi, 1.04rem) !important;
+  font-weight: 700 !important;
+  color: #061a33 !important;
+  line-height: 1.3 !important;
+}
+
+.phone-screen .m-station-dur {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  font-size: clamp(0.63rem, 2.75cqi, 0.69rem) !important;
+  font-weight: 600 !important;
+  color: #0d6842 !important;
+  line-height: 1 !important;
+  white-space: nowrap;
+  flex: none;
+}
+
+.phone-screen .m-station-dur .ic {
+  width: 11.5px !important;
+  height: 11.5px !important;
+  display: block !important;
+  flex: none !important;
+  transform: translateY(0.5px);
+}
+
+.phone-screen .m-station-copy p.m-station-desc {
+  margin: 8px 0 9px !important;
+  font-size: clamp(0.73rem, 3.18cqi, 0.79rem) !important;
+  line-height: 1.58 !important;
+  color: #445a70 !important;
+}
+
+.phone-screen .m-station-arrival {
+  display: flex;
+  align-items: center;
+  padding-top: 2px;
+}
+
+.phone-screen .m-station-arrival .m-guide-dist {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  font-size: clamp(0.68rem, 2.95cqi, 0.74rem) !important;
+  font-weight: 600 !important;
+  color: #334155 !important;
+  line-height: 1.2 !important;
+}
+
+.phone-screen .m-station-arrival .m-guide-dist .ic {
+  width: 12.5px !important;
+  height: 12.5px !important;
+  display: block !important;
+  flex: none !important;
+  transform: translateY(0.5px);
+}
+
+/* Day Card 50/50 Subrow: Tagless Contrasting Stops Count + Left-Aligned Time */
+.phone-screen .m-summary-day-num-badge {
+  width: 35px !important;
+  height: 35px !important;
+  border-radius: 10px !important;
+}
+
+.phone-screen .m-summary-day-info {
+  gap: 5px !important;
+}
+
+.phone-screen .m-summary-day-heading {
+  font-size: clamp(0.76rem, 3.38cqi, 0.84rem) !important;
+}
+
+.phone-screen .m-summary-day-subrow {
+  width: 100% !important;
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+.phone-screen .m-summary-stops-count {
+  justify-self: start;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  color: #006c35 !important;
+  font-size: clamp(0.68rem, 2.95cqi, 0.74rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+
+.phone-screen .m-summary-time-span {
+  justify-self: end;
+  padding-inline-end: 4px;
+  font-size: clamp(0.68rem, 2.95cqi, 0.74rem) !important;
+  font-weight: 600 !important;
+  color: #475569 !important;
+  line-height: 1.25 !important;
+  white-space: nowrap;
+}
+
   </style>
 </head>
 <body>
@@ -17726,16 +17879,6 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
         </div>
 
         ${
-          plan.stops.length < 16
-            ? `<div style="display:flex;gap:5px;flex-wrap:wrap">
-                <button type="button" class="m-ed-pill" style="height:29px" id="loadFull16PresetBtn">
-                  ${ic('sparkle', 'ic ic-sm')} <span>تحميل مسار 7 أيام الكامل (16 محطة)</span>
-                </button>
-              </div>`
-            : ''
-        }
-
-        ${
           !plan.dayRows.length
             ? `<div style="text-align:center;padding:16px 10px;font-size:var(--fs-xs);color:var(--ink-secondary);background:rgba(255,255,255,0.65);border-radius:13px">
                 أضف المحطات من الأعلى أو من الدليل لتكوين جدول أيام رحلتك هنا.
@@ -17761,7 +17904,7 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
                           <span class="m-summary-day-info">
                             <strong class="m-summary-day-heading">${ordinalLbl} · ${esc(themeLbl)}</strong>
                             <span class="m-summary-day-subrow">
-                              <span class="m-summary-stops-pill">${countLbl}</span>
+                              <span class="m-summary-stops-count">${countLbl}</span>
                               <span class="m-summary-time-span ltr">${fmtClockAr(dRow.start)} – ${fmtClockAr(dRow.end)}</span>
                             </span>
                           </span>
@@ -17900,14 +18043,19 @@ window.ALBAHA_VOICES = {"v01":"UklGRsSjBwBXQVZFZm10IBAAAAABAAEAwF0AAAB3AQACABAAZ
       }
 
       <div class="m-station-copy">
-        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap">
-          <h4 style="margin:0">${esc(activePin.name)}</h4>
-          <span style="font-size:0.75rem;color:#004d25;font-weight:600">${ic('clock', 'ic ic-sm')} مدة الزيارة · ${activePin.visitMin || 65} دقيقة</span>
+        <div class="m-station-title-row">
+          <h4 class="m-station-title">${esc(activePin.name)}</h4>
+          <span class="m-station-dur">
+            ${ic('clock', 'ic')}
+            <span>مدة الزيارة · ${activePin.visitMin || 65} دقيقة</span>
+          </span>
         </div>
-        <p>${esc(activePin.desc || '')}</p>
-        <div class="m-guide-meta-row">
-          <span class="m-guide-dist">${ic('car', 'ic')} الوصول: ${esc(activePin.min)} (${esc(activePin.km)})</span>
-          <span class="m-crowd-pill">${esc(activePin.crowd)}</span>
+        <p class="m-station-desc">${esc(activePin.desc || '')}</p>
+        <div class="m-station-arrival">
+          <span class="m-guide-dist">
+            ${ic('car', 'ic')}
+            <span>الوصول: ${esc(activePin.min)} (${esc(activePin.km)})</span>
+          </span>
         </div>
       </div>
 
