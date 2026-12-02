@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState, type MouseEvent, type PointerEvent } from 'react';
+import { useCallback, useEffect, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent } from 'react';
 import domMedia from '@/data/domMedia.json';
 
 function formatTime(seconds: number): string {
@@ -184,13 +184,15 @@ export function PrinceSpeechPlayer() {
         }
       }}
     >
-      {/* Underlying Enhanced Full HD 1080p Video */}
+      {/* Underlying AI-Enhanced Full HD 1080p Video */}
       <video
         ref={videoRef}
         className="prince-video-el"
-        src="/media/prince-speech-hd.mp4"
+        src="/media/prince-speech-hd.mp4?v=2"
         poster={domMedia.cityCover}
         playsInline
+        disablePictureInPicture
+        controlsList="nodownload noplaybackrate"
         preload="metadata"
         aria-label="كلمة صاحب السمو الملكي الأمير الدكتور حسام بن سعود بن عبدالعزيز أمير منطقة الباحة"
         onClick={togglePlay}
@@ -248,7 +250,7 @@ export function PrinceSpeechPlayer() {
             <span>كلمة سمو أمير المنطقة</span>
           </span>
           <span className="prince-duration-pill" dir="ltr">
-            HD · {formatTime(duration)}
+            Full HD · {formatTime(duration)}
           </span>
         </div>
 
@@ -404,6 +406,7 @@ export function PrinceSpeechPlayer() {
                   max={1}
                   step={0.05}
                   value={muted ? 0 : volume}
+                  style={{ '--vol-pct': `${(muted ? 0 : volume) * 100}%` } as CSSProperties}
                   aria-label="مستوى الصوت"
                   onChange={(e) => handleVolumeChange(Number(e.target.value))}
                 />
