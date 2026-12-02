@@ -295,7 +295,7 @@ export function TripPlannerSection() {
                     aria-pressed="false"
                     aria-describedby="stopPhoto"
                   >
-                    <img className="photo" id="stopPhoto" alt="" decoding="async" draggable={false} />
+                    <img className="photo" id="stopPhoto" alt="" loading="lazy" decoding="async" draggable={false} />
                     <span className="route-category route-category--overlay" id="stopCategory" />
                     <span className="stop-explore-banner" id="stopExploreBanner" role="status" hidden>
                       <span id="stopExploreText" />

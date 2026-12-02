@@ -32,7 +32,7 @@ export function AppPromoSection() {
               dir="ltr"
               aria-label="حمّل تطبيق باحة من Google Play"
             >
-              <img src={domMedia.googlePlayBadge} alt="" width={21} height={24} />
+              <img src={domMedia.googlePlayBadge} alt="" width={21} height={24} loading="lazy" decoding="async" />
               <span>
                 <small dir="rtl">متوفر على</small>
                 <strong lang="en">Google Play</strong>
@@ -45,7 +45,7 @@ export function AppPromoSection() {
               dir="ltr"
               aria-label="حمّل تطبيق باحة من App Store"
             >
-              <img src={domMedia.appStoreBadge} alt="" width={20} height={24} />
+              <img src={domMedia.appStoreBadge} alt="" width={20} height={24} loading="lazy" decoding="async" />
               <span>
                 <small dir="rtl">متوفر على</small>
                 <strong lang="en">App Store</strong>

@@ -7,11 +7,13 @@ export function HeroSection() {
         <video
           id="heroVideo"
           className="hero-video is-active"
-          src="/albaha-hero-1440p.mp4"
+          src="/albaha-hero-1440p.mp4?v=2"
+          poster={domMedia.heroOpeningWide}
           muted
           loop
           playsInline
           autoPlay
+          disablePictureInPicture
           preload="auto"
           aria-hidden="true"
         />

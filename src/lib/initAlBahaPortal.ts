@@ -808,10 +808,19 @@ export function initAlBahaPortal(initialView: PortalInitialView = 'home'): () =>
     }
   }
 
+  let heroStageAnnounced = false;
+  const announceHeroReady = (): void => {
+    if (heroStageAnnounced) return;
+    heroStageAnnounced = true;
+    (window as Window & { __albahaHeroReady?: boolean }).__albahaHeroReady = true;
+    window.dispatchEvent(new CustomEvent('albaha:hero-ready'));
+  };
+
   if (heroVideo) {
     applyHeroPlaybackRate();
     heroVideo.addEventListener('loadedmetadata', applyHeroPlaybackRate, { signal });
     heroVideo.addEventListener('canplay', syncHeroVideo, { signal });
+    heroVideo.addEventListener('canplaythrough', announceHeroReady, { once: true, signal });
     heroVideo.addEventListener('loadeddata', syncHeroVideo, { signal });
     heroVideo.addEventListener(
       'play',
@@ -821,6 +830,7 @@ export function initAlBahaPortal(initialView: PortalInitialView = 'home'): () =>
       },
       { signal }
     );
+    heroVideo.addEventListener('playing', announceHeroReady, { once: true, signal });
     heroVideo.addEventListener('pause', stopHeroCueLoop, { signal });
     heroVideo.addEventListener('timeupdate', () => syncHeroCueFromVideo(true), { signal });
     heroVideo.addEventListener('seeked', () => syncHeroCueFromVideo(false), { signal });
@@ -830,9 +840,13 @@ export function initAlBahaPortal(initialView: PortalInitialView = 'home'): () =>
         heroVideoFailed = true;
         heroVideo.classList.remove('is-active');
         stopHeroCueLoop();
+        announceHeroReady();
       },
       { signal }
     );
+    if (heroVideo.readyState >= 3) announceHeroReady();
+  } else {
+    announceHeroReady();
   }
 
   window.addEventListener(

@@ -12,12 +12,17 @@ function formatTime(seconds: number): string {
 }
 
 const SPEED_OPTIONS = [1, 1.25, 1.5];
+const PRINCE_VIDEO_SRC = '/media/prince-speech-hd.mp4?v=3';
 
 export function PrinceSpeechPlayer() {
   const containerRef = useRef<HTMLElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const progressRef = useRef<HTMLDivElement>(null);
   const hideTimerRef = useRef<number>(0);
+
+  // Staged media loading: Stage 1 (Hero) finishes first; Prince video downloads 0 bytes until hover (Stage 2) or Play click (Stage 3).
+  const [heroReady, setHeroReady] = useState(false);
+  const [videoAttached, setVideoAttached] = useState(false);
 
   const [started, setStarted] = useState(false);
   const [playing, setPlaying] = useState(false);
@@ -44,22 +49,51 @@ export function PrinceSpeechPlayer() {
   }, []);
 
   useEffect(() => {
+    const win = window as Window & { __albahaHeroReady?: boolean };
+    if (win.__albahaHeroReady) {
+      setHeroReady(true);
+    }
+    const onHeroReady = () => setHeroReady(true);
+    window.addEventListener('albaha:hero-ready', onHeroReady, { once: true });
+    const fallbackTimer = window.setTimeout(() => setHeroReady(true), 4500);
+
     const onFsChange = () => {
       setIsFullscreen(document.fullscreenElement === containerRef.current);
     };
     document.addEventListener('fullscreenchange', onFsChange);
     return () => {
+      window.removeEventListener('albaha:hero-ready', onHeroReady);
+      window.clearTimeout(fallbackTimer);
       document.removeEventListener('fullscreenchange', onFsChange);
       window.clearTimeout(hideTimerRef.current);
     };
   }, []);
 
+  const prefetchMetadataOnIntent = useCallback(() => {
+    if (heroReady && !videoAttached) {
+      setVideoAttached(true);
+    }
+  }, [heroReady, videoAttached]);
+
   const startPlayback = useCallback(() => {
     const video = videoRef.current;
     if (!video) return;
+
+    // Pause background Hero video so 100% network & decode focus stays on the Prince's speech
+    const heroVideo = document.getElementById('heroVideo') as HTMLVideoElement | null;
+    if (heroVideo && !heroVideo.paused) {
+      heroVideo.pause();
+    }
+
+    if (!video.getAttribute('src')) {
+      video.src = PRINCE_VIDEO_SRC;
+    }
+    video.preload = 'auto';
+    setVideoAttached(true);
     setStarted(true);
     setEnded(false);
     if (video.ended) video.currentTime = 0;
+
     const playPromise = video.play();
     if (playPromise) {
       playPromise.catch(() => {
@@ -174,6 +208,8 @@ export function PrinceSpeechPlayer() {
     <figure
       ref={containerRef}
       className={`intro-badge prince-video-card${started ? ' is-started' : ''}${playing ? ' is-playing' : ''}${ended ? ' is-ended' : ''}${controlsVisible || !playing ? ' show-controls' : ''}`}
+      onMouseEnter={prefetchMetadataOnIntent}
+      onFocus={prefetchMetadataOnIntent}
       onMouseMove={() => {
         if (started) scheduleHideControls();
       }}
@@ -184,16 +220,16 @@ export function PrinceSpeechPlayer() {
         }
       }}
     >
-      {/* Underlying AI-Enhanced Full HD 1080p Video */}
+      {/* Staged AI-Enhanced Full HD 1080p Video — Zero bytes downloaded until hover (after Hero) or Play click */}
       <video
         ref={videoRef}
         className="prince-video-el"
-        src="/media/prince-speech-hd.mp4?v=2"
+        src={videoAttached ? PRINCE_VIDEO_SRC : undefined}
         poster={domMedia.cityCover}
         playsInline
         disablePictureInPicture
         controlsList="nodownload noplaybackrate"
-        preload="metadata"
+        preload={videoAttached ? (started ? 'auto' : 'metadata') : 'none'}
         aria-label="كلمة صاحب السمو الملكي الأمير الدكتور حسام بن سعود بن عبدالعزيز أمير منطقة الباحة"
         onClick={togglePlay}
         onLoadedMetadata={(e) => {
@@ -233,27 +269,18 @@ export function PrinceSpeechPlayer() {
         data-embedded-photo="cityCover"
         src={domMedia.cityCover}
         alt="إطلالة مدينة الباحة — كلمة صاحب السمو الملكي الأمير الدكتور حسام بن سعود بن عبدالعزيز"
-        loading="eager"
+        loading="lazy"
         decoding="async"
+        fetchPriority="low"
         aria-hidden={started}
       />
 
-      {/* Pre-Play Executive Overlay (Royal Title + Premium Play Button) — disappears immediately on Play */}
+      {/* Minimal Pre-Play Overlay (Single Clean Glass Play Button + Royal Caption) — disappears on Play */}
       <div
         className="prince-intro-overlay"
         aria-hidden={started}
         onClick={startPlayback}
       >
-        <div className="prince-top-bar">
-          <span className="prince-official-pill">
-            <span className="prince-pill-dot" aria-hidden="true" />
-            <span>كلمة سمو أمير المنطقة</span>
-          </span>
-          <span className="prince-duration-pill" dir="ltr">
-            Full HD · {formatTime(duration)}
-          </span>
-        </div>
-
         <button
           type="button"
           className="prince-play-btn"
@@ -263,13 +290,9 @@ export function PrinceSpeechPlayer() {
           }}
           aria-label="تشغيل كلمة صاحب السمو الملكي الأمير الدكتور حسام بن سعود بن عبدالعزيز أمير منطقة الباحة"
         >
-          <span className="prince-play-halo" aria-hidden="true" />
-          <span className="prince-play-ring" aria-hidden="true" />
-          <span className="prince-play-core" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M8.2 5.4c0-1.1 1.2-1.78 2.14-1.22l9.65 5.8c.91.55.91 1.88 0 2.43l-9.65 5.8c-.94.57-2.14-.11-2.14-1.21V5.4Z" />
-            </svg>
-          </span>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8.4 5.5c0-1.08 1.18-1.74 2.1-1.2l9.4 5.65c.89.54.89 1.84 0 2.38l-9.4 5.65c-.92.54-2.1-.12-2.1-1.2V5.5Z" />
+          </svg>
         </button>
 
         <figcaption className="prince-royal-caption">
@@ -301,7 +324,7 @@ export function PrinceSpeechPlayer() {
             </svg>
           ) : (
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M8.2 5.4c0-1.1 1.2-1.78 2.14-1.22l9.65 5.8c.91.55.91 1.88 0 2.43l-9.65 5.8c-.94.57-2.14-.11-2.14-1.21V5.4Z" />
+              <path d="M8.4 5.5c0-1.08 1.18-1.74 2.1-1.2l9.4 5.65c.89.54.89 1.84 0 2.38l-9.4 5.65c-.92.54-2.1-.12-2.1-1.2V5.5Z" />
             </svg>
           )}
         </button>
