@@ -26,14 +26,6 @@ const nextConfig: NextConfig = {
           source: '/public/app-mockup/index.html',
           destination: '/app-mockup/index.html',
         },
-        {
-          source: '/comparison-guide',
-          destination: '/comparison-guide/index.html',
-        },
-        {
-          source: '/comparison',
-          destination: '/comparison-guide/index.html',
-        },
       ],
     };
   },
