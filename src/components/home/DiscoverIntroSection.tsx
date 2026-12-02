@@ -1,4 +1,5 @@
 import domMedia from '@/data/domMedia.json';
+import { PrinceSpeechPlayer } from './PrinceSpeechPlayer';
 
 interface ReelCardItem {
   id: keyof typeof domMedia & ('royal-visit' | 'khair' | 'raghdan-market' | 'honey-festival');
@@ -89,25 +90,7 @@ export function DiscoverIntroSection() {
         </div>
 
         <div className="intro-visuals reveal">
-          <figure className="intro-badge">
-            <img
-              className="photo"
-              data-embedded-photo="cityCover"
-              src={domMedia.cityCover}
-              alt="أحياء الباحة من مرتفع يطل على المدينة"
-              loading="lazy"
-              decoding="async"
-            />
-            <figcaption>
-              <strong>
-                <svg className="ic tiny" aria-hidden="true">
-                  <use href="#i-pin" />
-                </svg>{' '}
-                مدينة الباحة
-              </strong>
-              <span>إطلالة من مرتفعات السروات</span>
-            </figcaption>
-          </figure>
+          <PrinceSpeechPlayer />
           <button
             type="button"
             className="intro-reel-motion"

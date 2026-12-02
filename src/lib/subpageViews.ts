@@ -271,6 +271,111 @@ function cityStoryCard(story: CityStory): string {
     </a>`;
 }
 
+interface BahaProductItem {
+  id: string;
+  name: string;
+  image: string;
+  origin: string;
+  season: string;
+  description: string;
+}
+
+const BAHA_PRODUCTS: BahaProductItem[] = [
+  {
+    id: 'honey',
+    name: 'العسل',
+    image: '/media/products/honey.webp',
+    origin: 'مرتفعات السراة وأودية تهامة',
+    season: 'موسم الصيف والخريف',
+    description: 'تشتهر الباحة بأجود أنواع العسل الجبلي الطبيعي مثل عسل السدر والطلح والمجرى والسمرة، ويُحتفى به سنوياً في مهرجان العسل الدولي.',
+  },
+  {
+    id: 'coffee',
+    name: 'البن',
+    image: '/media/products/coffee.webp',
+    origin: 'مدرجات جبلي شدا الأعلى والأسفل',
+    season: 'فصل الخريف والشتاء',
+    description: 'البُن الشدوي العربي الأصيل المزروع على المدرجات الجبلية العريقة، ويتميز بنكهته العطرية الغنية وجودته الفاخرة.',
+  },
+  {
+    id: 'pomegranate',
+    name: 'الرمان',
+    image: '/media/products/pomegranate.webp',
+    origin: 'وادي بيدة ومحافظة القرى',
+    season: 'أواخر الصيف وبداية الخريف',
+    description: 'رمان الباحة من أشهر الفواكه السعودية؛ يتميز بحباته الياقوتية الغنية بالعصارة ومذاقه الحلو المتوازن، ويُقام له مهرجان سنوي شهير.',
+  },
+  {
+    id: 'almond',
+    name: 'اللوز البجلي',
+    image: '/media/products/almond.webp',
+    origin: 'قرى ومرتفعات السراة',
+    season: 'فصل الصيف',
+    description: 'محصول جبلي تراثي عريق يُزرع في المدرجات الزراعية بالمنطقة ويتميز بطعمه الغني وقيمته الغذائية العالية.',
+  },
+  {
+    id: 'grapes',
+    name: 'العنب',
+    image: '/media/products/grapes.webp',
+    origin: 'بساتين السراة وبني حسن',
+    season: 'فصل الصيف',
+    description: 'أصناف بلدية فاخرة من العنب الأبيض والأحمر والأسود تنضج في أجواء المرتفعات المعتدلة ومياه العيون الجبلية.',
+  },
+  {
+    id: 'peach',
+    name: 'الخوخ',
+    image: '/media/products/peach.webp',
+    origin: 'مزارع السراة وبلجرشي والمندق',
+    season: 'فصل الصيف',
+    description: 'خوخ جبلي عطري المذاق يقطف طازجاً من البساتين المحلية طوال أشهر الصيف المعتدلة في مرتفعات الباحة.',
+  },
+  {
+    id: 'apricot',
+    name: 'المشمش',
+    image: '/media/products/apricot.webp',
+    origin: 'بساتين السراة والقرى',
+    season: 'أواخر الربيع وبداية الصيف',
+    description: 'مشمش بلدي ذهبي اللون وطري القوام يزدهر في المزارع الجبلية المرتفعة ويُعرض طازجاً في الأسواق الشعبية.',
+  },
+  {
+    id: 'millet',
+    name: 'الدخن',
+    image: '/media/products/millet.webp',
+    origin: 'المدرجات الزراعية في السراة وتهامة',
+    season: 'فصل الخريف',
+    description: 'من الحبوب التراثية الأصيلة في مائدة الباحة، يُحصد من المدرجات الزراعية ويُحضّر منه خبز الدخن والأطباق الشعبية.',
+  },
+  {
+    id: 'olives',
+    name: 'الزيتون',
+    image: '/media/products/olives.webp',
+    origin: 'مدرجات ومزارع منطقة الباحة',
+    season: 'فصل الخريف',
+    description: 'تنتشر أشجار الزيتون البري والمستزرع في مرتفعات المنطقة، وتنتج ثماراً غنية وزيت زيتون بكر عالي الجودة.',
+  },
+];
+
+function renderCityProducts(): string {
+  return `<section id="bahaProducts" class="city-products" aria-labelledby="bahaProductsTitle">
+      <div class="city-products-head">
+        <div class="caption section-kicker">${glyph('leaf', 'section-mark')}<span>خيرات السراة وتهامة</span></div>
+        <h2 id="bahaProductsTitle">منتجات الباحة</h2>
+        <p class="lead">أجود المنتجات الزراعية والطبيعية التي تشتهر بها منطقة الباحة</p>
+      </div>
+      <div class="city-products-grid" role="list" aria-label="أبرز منتجات منطقة الباحة">
+        ${BAHA_PRODUCTS.map(
+          (item) => `<button type="button" class="city-product-item" role="listitem" data-baha-product="${item.id}" aria-pressed="false" aria-controls="bahaProductDetail">
+            <span class="city-product-medallion">
+              <img src="${item.image}" alt="${item.name} من منتجات منطقة الباحة" loading="lazy" decoding="async" width="160" height="160">
+            </span>
+            <span class="city-product-name">${item.name}</span>
+          </button>`
+        ).join('')}
+      </div>
+      <div class="city-product-detail" id="bahaProductDetail" hidden aria-live="polite"></div>
+    </section>`;
+}
+
 function renderCityStories(): string {
   const counts: Record<string, number> = {
     all: cityStories.length,
@@ -644,6 +749,7 @@ export function createSubpageViewsController(deps: SubpageViewsDeps): SubpageVie
         </div>
       </div>
       ${localWeatherMarkup(key, '', currentSeason, deps.getSelectedSeason())}
+      ${hasStories ? renderCityProducts() : ''}
       ${hasStories ? renderCityStories() : ''}
       <section class="city-stops-section" aria-labelledby="cityStops">
         <div class="city-stops-head">
@@ -658,7 +764,51 @@ export function createSubpageViewsController(deps: SubpageViewsDeps): SubpageVie
       interval: 4000,
       signal: viewSignal,
     });
-    if (hasStories) bindCityStories(viewSignal);
+    if (hasStories) {
+      bindCityStories(viewSignal);
+      const productButtons = Array.from(
+        placeView.querySelectorAll<HTMLButtonElement>('[data-baha-product]')
+      );
+      const detailEl = byId('bahaProductDetail');
+      let activeProductId = '';
+      productButtons.forEach((btn) => {
+        btn.addEventListener(
+          'click',
+          () => {
+            const id = btn.dataset.bahaProduct || '';
+            if (!detailEl) return;
+            if (activeProductId === id) {
+              activeProductId = '';
+              detailEl.hidden = true;
+              detailEl.innerHTML = '';
+              productButtons.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+              return;
+            }
+            const product = BAHA_PRODUCTS.find((p) => p.id === id);
+            if (!product) return;
+            activeProductId = id;
+            productButtons.forEach((b) =>
+              b.setAttribute('aria-pressed', String(b.dataset.bahaProduct === id))
+            );
+            detailEl.hidden = false;
+            detailEl.innerHTML = `
+              <div class="city-product-detail-inner">
+                <img class="city-product-detail-img" src="${product.image}" alt="" width="76" height="76">
+                <div class="city-product-detail-copy">
+                  <div class="city-product-detail-top">
+                    <h3>${product.name}</h3>
+                    <span class="city-product-meta">${glyph('pin', 'ic tiny')} ${product.origin}</span>
+                    <span class="city-product-meta city-product-meta--season">${glyph('weather', 'ic tiny')} ${product.season}</span>
+                  </div>
+                  <p>${product.description}</p>
+                </div>
+                <a class="btn btn-soft city-product-guide-btn" href="/guide"><span>استكشف المزارع والأسواق</span>${glyph('arrow', 'ic tiny')}</a>
+              </div>`;
+          },
+          { signal: viewSignal }
+        );
+      });
+    }
     openVisitPage(city.name, key);
     if (hasStories && storyId !== null) {
       scrollToCityStories('instant');
