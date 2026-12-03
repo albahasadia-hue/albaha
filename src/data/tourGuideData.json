@@ -72,13 +72,34 @@
       "source": "https://baha.gov.sa/ar/Albums/ImageDetails/174",
       "photo": "raghdan-park-overview",
       "gallery": [
-        { "photo": "raghdan-park-overview", "caption": "ممرات التنزّه والمساحات الخضراء في غابة رغدان" },
-        { "photo": "raghdan-suspended-bikes", "caption": "تجربة الدراجات المعلّقة فوق أشجار الغابة" },
-        { "photo": "raghdan-entrance", "caption": "بوابة منتزه غابة رغدان" },
-        { "photo": "raghdan-lookout", "caption": "مطلّ المنتزه والجسر المعلّق على المنحدر" },
-        { "photo": "raghdan-zipline", "caption": "الانزلاق الحر فوق منحدرات رغدان" },
-        { "photo": "raghdan-bridge", "caption": "عبور الجسر المعلّق في غابة رغدان" },
-        { "photo": "raghdan", "caption": "إطلالة بانورامية على المنتزه ومرتفعات الباحة" }
+        {
+          "photo": "raghdan-park-overview",
+          "caption": "ممرات التنزّه والمساحات الخضراء في غابة رغدان"
+        },
+        {
+          "photo": "raghdan-suspended-bikes",
+          "caption": "تجربة الدراجات المعلّقة فوق أشجار الغابة"
+        },
+        {
+          "photo": "raghdan-entrance",
+          "caption": "بوابة منتزه غابة رغدان"
+        },
+        {
+          "photo": "raghdan-lookout",
+          "caption": "مطلّ المنتزه والجسر المعلّق على المنحدر"
+        },
+        {
+          "photo": "raghdan-zipline",
+          "caption": "الانزلاق الحر فوق منحدرات رغدان"
+        },
+        {
+          "photo": "raghdan-bridge",
+          "caption": "عبور الجسر المعلّق في غابة رغدان"
+        },
+        {
+          "photo": "raghdan",
+          "caption": "إطلالة بانورامية على المنتزه ومرتفعات الباحة"
+        }
       ],
       "trip": "raghdan",
       "coordinates": [
@@ -169,16 +190,25 @@
       "address": "بني كبير، محافظة بلجرشي",
       "district": "بلجرشي",
       "description": "ممشى وجلسات مطلّة على بحيرة السد.",
-      "coordinates": [19.906871, 41.712867],
+      "coordinates": [
+        19.906871,
+        41.712867
+      ],
       "map": "https://maps.app.goo.gl/7NCaJyLF8xanAcqr5",
       "photo": "janabeen-dam-aerial",
       "gallery": [
-        { "photo": "janabeen-dam-aerial", "caption": "لقطة جوية لبحيرة سد وادي الجنابين والمنتزه المطلّ عليها" }
+        {
+          "photo": "janabeen-dam-aerial",
+          "caption": "لقطة جوية لبحيرة سد وادي الجنابين والمنتزه المطلّ عليها"
+        }
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/al-janabeen-dam-park",
       "sourceLabel": "روح السعودية",
       "facts": [
-        ["الدخول", "مجاني"]
+        [
+          "الدخول",
+          "مجاني"
+        ]
       ]
     },
     {
@@ -191,11 +221,26 @@
       "sourceLabel": "روح السعودية",
       "photo": "shada-sunset",
       "gallery": [
-        { "photo": "shada-sunset", "caption": "غروب الشمس خلف قمم جبل شدا الأعلى" },
-        { "photo": "shada-clouds", "caption": "قمم جبل شدا الأعلى فوق السحاب" },
-        { "photo": "shada-valley", "caption": "وادٍ تحيط به المنحدرات الصخرية في المحمية" },
-        { "photo": "shada-ridge", "caption": "شجيرات خضراء بين صخور القمة" },
-        { "photo": "shada-wildlife", "caption": "سحلية على صخور المحمية" }
+        {
+          "photo": "shada-sunset",
+          "caption": "غروب الشمس خلف قمم جبل شدا الأعلى"
+        },
+        {
+          "photo": "shada-clouds",
+          "caption": "قمم جبل شدا الأعلى فوق السحاب"
+        },
+        {
+          "photo": "shada-valley",
+          "caption": "وادٍ تحيط به المنحدرات الصخرية في المحمية"
+        },
+        {
+          "photo": "shada-ridge",
+          "caption": "شجيرات خضراء بين صخور القمة"
+        },
+        {
+          "photo": "shada-wildlife",
+          "caption": "سحلية على صخور المحمية"
+        }
       ],
       "trip": "shada",
       "coordinates": [
@@ -212,11 +257,23 @@
       "description": "مسار جبلي تاريخي في بلجرشي كان يربط القرى قبل إنشاء الطرق الحديثة. يمر بين الصخور والأشجار ويطل على الجبال والأودية، وتظهر على امتداده بقايا مبانٍ قديمة.",
       "photo": "humaida-trail",
       "gallery": [
-        { "photo": "humaida-trail", "caption": "ممر المشي بين الصخور والأشجار في عقبة حميدة" },
-        { "photo": "humaida-lookout", "caption": "إطلالة جبلية من أحد مطلات عقبة حميدة" },
-        { "photo": "humaida-valley", "caption": "الأودية والجبال كما تبدو من المسار" }
+        {
+          "photo": "humaida-trail",
+          "caption": "ممر المشي بين الصخور والأشجار في عقبة حميدة"
+        },
+        {
+          "photo": "humaida-lookout",
+          "caption": "إطلالة جبلية من أحد مطلات عقبة حميدة"
+        },
+        {
+          "photo": "humaida-valley",
+          "caption": "الأودية والجبال كما تبدو من المسار"
+        }
       ],
-      "coordinates": [19.8566331, 41.5368043],
+      "coordinates": [
+        19.8566331,
+        41.5368043
+      ],
       "map": "https://www.google.com/maps/search/?api=1&query=19.8566331,41.5368043",
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/humaida-stairs",
       "sourceLabel": "روح السعودية"
@@ -230,8 +287,14 @@
       "source": "https://baha.gov.sa/ar/Albums/ImageDetails/123",
       "photo": "ain",
       "gallery": [
-        { "photo": "ain", "caption": "قرية ذي عين مضاءة عند الغروب" },
-        { "photo": "dhee-ain-village-visit", "caption": "زائران أمام البيوت الحجرية المتدرّجة في قرية ذي عين" }
+        {
+          "photo": "ain",
+          "caption": "قرية ذي عين مضاءة عند الغروب"
+        },
+        {
+          "photo": "dhee-ain-village-visit",
+          "caption": "زائران أمام البيوت الحجرية المتدرّجة في قرية ذي عين"
+        }
       ],
       "trip": "ain",
       "coordinates": [
@@ -268,17 +331,35 @@
       "description": "مركز تعريفي في مبنى حجري مُرمّم بقرية ذي عين في المخواة. تعرض قاعاته تاريخ القرية وعمارتها والحرف التقليدية في الباحة باستخدام لوحات وعروض مرئية.",
       "photo": "dhee-ain-center-facade",
       "gallery": [
-        { "photo": "dhee-ain-center-facade", "caption": "الواجهة الحجرية لمركز زوار قرية ذي عين" },
-        { "photo": "dhee-ain-center-history", "caption": "قاعة تعرض تاريخ الباحة وعمارة ذي عين" },
-        { "photo": "dhee-ain-center-display", "caption": "لوحات مصوّرة عن قرى الباحة وتاريخها" },
-        { "photo": "dhee-ain-center-crafts", "caption": "معروضات عن الحرف التقليدية والأكلات الشعبية" }
+        {
+          "photo": "dhee-ain-center-facade",
+          "caption": "الواجهة الحجرية لمركز زوار قرية ذي عين"
+        },
+        {
+          "photo": "dhee-ain-center-history",
+          "caption": "قاعة تعرض تاريخ الباحة وعمارة ذي عين"
+        },
+        {
+          "photo": "dhee-ain-center-display",
+          "caption": "لوحات مصوّرة عن قرى الباحة وتاريخها"
+        },
+        {
+          "photo": "dhee-ain-center-crafts",
+          "caption": "معروضات عن الحرف التقليدية والأكلات الشعبية"
+        }
       ],
-      "coordinates": [19.9314638, 41.4425802],
+      "coordinates": [
+        19.9314638,
+        41.4425802
+      ],
       "map": "https://www.google.com/maps/search/?api=1&query=19.9314638,41.4425802",
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/visitor-center-thee-ain-heritage-village",
       "sourceLabel": "روح السعودية",
       "facts": [
-        ["مساحة المبنى", "نحو 700 م²"]
+        [
+          "مساحة المبنى",
+          "نحو 700 م²"
+        ]
       ]
     },
     {
@@ -299,7 +380,8 @@
           "نقطة الوصول المنشورة",
           "موقع متنزه غابة خيرة (أمانة منطقة الباحة)"
         ]
-      ]
+      ],
+      "photo": "guide-khairah-waterfall"
     },
     {
       "id": "almond-farm",
@@ -387,7 +469,8 @@
           "مسطحات خضراء وملاعب كرة قدم"
         ]
       ],
-      "trip": "north-park"
+      "trip": "north-park",
+      "photo": "guide-north-park"
     },
     {
       "id": "shahbah",
@@ -412,7 +495,8 @@
           "مسطحات خضراء وألعاب أطفال"
         ]
       ],
-      "trip": "shahbah"
+      "trip": "shahbah",
+      "photo": "guide-shahbah"
     },
     {
       "id": "habashi",
@@ -437,7 +521,8 @@
           "ألعاب أطفال وملاعب كرة قدم"
         ]
       ],
-      "trip": "habashi"
+      "trip": "habashi",
+      "photo": "guide-habashi"
     },
     {
       "id": "mohammed-bin-saud-park",
@@ -462,7 +547,8 @@
           "مسطحات خضراء ومصلى ودورات مياه"
         ]
       ],
-      "trip": "mohammed-bin-saud-park"
+      "trip": "mohammed-bin-saud-park",
+      "photo": "guide-mohammed-bin-saud-park"
     },
     {
       "id": "parks-07",
@@ -470,7 +556,10 @@
       "category": "parks",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6",
+      "photo": "guide-parks-07",
+      "description": "من أفضل المنتزهات بتصميم فريد ومرافق متنوعة.",
+      "map": "https://www.google.com/maps/search/?api=1&query=19.981237965829916,41.465711541384486"
     },
     {
       "id": "parks-08",
@@ -478,7 +567,9 @@
       "category": "parks",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6",
+      "photo": "guide-parks-08",
+      "map": "https://maps.app.goo.gl/nrEU8DVmdYRwQREe9"
     },
     {
       "id": "parks-09",
@@ -494,7 +585,10 @@
       "category": "parks",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6",
+      "photo": "guide-parks-10",
+      "description": "حديقة عائلية بمساحات خضراء.",
+      "map": "https://maps.app.goo.gl/amR3mmxiN7UFnV1k7"
     },
     {
       "id": "parks-11",
@@ -502,7 +596,10 @@
       "category": "parks",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6",
+      "photo": "guide-parks-11",
+      "description": "حديقة عامة بأجواء مميزة.",
+      "map": "https://maps.app.goo.gl/JJ9PCKSbBRgMhfdt5"
     },
     {
       "id": "parks-12",
@@ -510,7 +607,10 @@
       "category": "parks",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6",
+      "photo": "guide-parks-12",
+      "description": "حديقة ومطل بإطلالات على وادي شرى.",
+      "map": "https://maps.app.goo.gl/tGd53u5CGpxgLFfd8"
     },
     {
       "id": "parks-13",
@@ -518,7 +618,10 @@
       "category": "parks",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6",
+      "photo": "guide-parks-13",
+      "description": "حديقة مميزة في بلجرشي.",
+      "map": "https://maps.app.goo.gl/MHk9z1oajk7qUE3AA"
     },
     {
       "id": "parks-14",
@@ -542,7 +645,10 @@
       "category": "parks",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6",
+      "photo": "guide-parks-16",
+      "description": "حديقة نموذجية متكاملة المرافق.",
+      "map": "https://maps.app.goo.gl/pe2bSfuuErtikEPV8"
     },
     {
       "id": "parks-17",
@@ -550,7 +656,9 @@
       "category": "parks",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6",
+      "photo": "guide-parks-17",
+      "map": "https://maps.app.goo.gl/n7LMuZ5BoYp2eFua8"
     },
     {
       "id": "parks-18",
@@ -558,7 +666,10 @@
       "category": "parks",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=6",
+      "photo": "guide-parks-18",
+      "description": "حديقة عامة في بلخزمر.",
+      "map": "https://maps.app.goo.gl/fjHjTWjbY1dyLUPp7"
     },
     {
       "id": "sharashir",
@@ -573,7 +684,9 @@
           "الموقع",
           "قرية جدرة"
         ]
-      ]
+      ],
+      "photo": "guide-sharashir",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%B4%D9%8A%D8%B1%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%AD%D8%B3%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "water-03",
@@ -597,7 +710,9 @@
       "category": "water",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20",
+      "photo": "guide-water-05",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%BA%D8%AF%D9%8A%D8%B1%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "water-06",
@@ -605,7 +720,9 @@
       "category": "water",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20",
+      "photo": "guide-water-06",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D9%88%D9%84%D8%A9%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%AD%D8%B3%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "water-07",
@@ -622,19 +739,37 @@
       "address": "حي النزهة، الباحة 65711",
       "district": "الباحة",
       "description": "شلال متدرّج وسط الصخور والأشجار.",
-      "coordinates": [20.0244112, 41.4942794],
+      "coordinates": [
+        20.0244112,
+        41.4942794
+      ],
       "map": "https://maps.app.goo.gl/dQspDwGPT9oms6PcA?g_st=ic",
       "photo": "hamda-cascade",
       "gallery": [
-        { "photo": "hamda-cascade", "caption": "مياه شلال الحمدة تتدرّج بين المنحدرات الخضراء" },
-        { "photo": "hamda-stream", "caption": "المياه تنساب فوق حافة صخرية في مجرى الشلال" },
-        { "photo": "hamda-valley", "caption": "مجرى وادي الحمدة بين الصخور والأشجار" }
+        {
+          "photo": "hamda-cascade",
+          "caption": "مياه شلال الحمدة تتدرّج بين المنحدرات الخضراء"
+        },
+        {
+          "photo": "hamda-stream",
+          "caption": "المياه تنساب فوق حافة صخرية في مجرى الشلال"
+        },
+        {
+          "photo": "hamda-valley",
+          "caption": "مجرى وادي الحمدة بين الصخور والأشجار"
+        }
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/al-hamda-waterfall",
       "sourceLabel": "روح السعودية",
       "facts": [
-        ["يُعرف أيضًا باسم", "شلال ووادي قرية الحمدة"],
-        ["الدخول", "مجاني"]
+        [
+          "يُعرف أيضًا باسم",
+          "شلال ووادي قرية الحمدة"
+        ],
+        [
+          "الدخول",
+          "مجاني"
+        ]
       ]
     },
     {
@@ -643,7 +778,9 @@
       "category": "water",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20",
+      "photo": "guide-water-09",
+      "map": "https://maps.app.goo.gl/8YxECcnfm6k9kzGi6"
     },
     {
       "id": "water-10",
@@ -667,7 +804,9 @@
       "category": "water",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20",
+      "photo": "guide-water-12",
+      "map": "https://maps.app.goo.gl/7C3YxSchFrraE539A"
     },
     {
       "id": "water-13",
@@ -675,7 +814,10 @@
       "category": "water",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20",
+      "photo": "guide-water-13",
+      "description": "وادٍ طبيعي بمناظر خلابة.",
+      "map": "https://maps.app.goo.gl/WXCXt4wsExFL9DY97"
     },
     {
       "id": "water-14",
@@ -683,7 +825,10 @@
       "category": "water",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20",
+      "photo": "guide-water-14",
+      "description": "أحد أكبر أودية الجزيرة العربية بطول يتجاوز 330 كم.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%AA%D8%B1%D8%A8%D8%A9%20%D8%B2%D9%87%D8%B1%D8%A7%D9%86%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%82%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "water-15",
@@ -691,7 +836,9 @@
       "category": "water",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20",
+      "photo": "guide-water-15",
+      "map": "https://maps.app.goo.gl/hrfBCSknYE3jGkvh8"
     },
     {
       "id": "water-16",
@@ -699,7 +846,10 @@
       "category": "water",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20",
+      "photo": "guide-water-16",
+      "description": "من أشهر وديان المنطقة ويتميز بموقعه الطبيعي الجميل.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D9%82%D8%AF%D8%AD%D8%A9%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%82%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "water-17",
@@ -707,7 +857,10 @@
       "category": "water",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=20",
+      "photo": "guide-water-17",
+      "description": "سد بإطلالة طبيعية.",
+      "map": "https://maps.app.goo.gl/5VKq6pkbQBYT6qzJ7"
     },
     {
       "id": "water-18",
@@ -723,7 +876,10 @@
       "category": "farms",
       "address": "الباحة - المندق - مزرعة العمر الريفية",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-02",
+      "description": "مزرعة ريفية بأجواء عائلية وسط الطبيعة.",
+      "map": "https://maps.app.goo.gl/NuinM4HnXYmABev98"
     },
     {
       "id": "farms-03",
@@ -731,7 +887,10 @@
       "category": "farms",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-03",
+      "description": "مزرعة نموذجية تجمع بين الزراعة الحديثة والأجواء الريفية.",
+      "map": "https://maps.app.goo.gl/9N6PfseeWPejteDq6"
     },
     {
       "id": "farms-04",
@@ -739,7 +898,10 @@
       "category": "farms",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-04",
+      "description": "مزرعة ريفية بين أشجار التين والمحاصيل الموسمية.",
+      "map": "https://maps.app.goo.gl/h7wo78MiLygTkxMaA"
     },
     {
       "id": "farms-06",
@@ -763,7 +925,10 @@
       "category": "farms",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-08",
+      "description": "تقع في قرية القريع وتضم قرابة 300 شجرة وأزهار وورود، مع جسر خشبي معلق بطول 100 متر.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B3%D8%B1%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "farms-09",
@@ -771,7 +936,10 @@
       "category": "farms",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-09",
+      "description": "مزرعة جميلة تحتضن أشجار الفاكهة والمحاصيل الموسمية.",
+      "map": "https://maps.app.goo.gl/WT5dHJt74yjb1QGT9"
     },
     {
       "id": "farms-10",
@@ -779,7 +947,10 @@
       "category": "farms",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-10",
+      "description": "أكواخ ريفية بأجواء هادئة.",
+      "map": "https://maps.app.goo.gl/ngAPPyje8TaM178Q8"
     },
     {
       "id": "farms-11",
@@ -787,7 +958,10 @@
       "category": "farms",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-11",
+      "description": "منتجع بطابع تراثي وأجواء أصيلة.",
+      "map": "https://maps.app.goo.gl/BoNumUM1uANUxs3C9"
     },
     {
       "id": "farms-12",
@@ -795,7 +969,10 @@
       "category": "farms",
       "address": "الباحة - المخواة",
       "district": "المخواة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-12",
+      "description": "مزرعة سياحية بأجواء ريفية ومرافق للزوار.",
+      "map": "https://maps.app.goo.gl/ak7xzkDiWxpdJc278"
     },
     {
       "id": "farms-13",
@@ -813,10 +990,22 @@
       "description": "مزرعة سياحية في مركز بهر تجمع مدرجات الزيتون والزراعة المائية للفراولة، مع حديقة للطيور.",
       "photo": "zaytouna-greenhouse",
       "gallery": [
-        { "photo": "zaytouna-greenhouse", "caption": "تجربة زراعة عائلية داخل أحد البيوت المحمية" },
-        { "photo": "zaytouna-dome", "caption": "إطلالة على الجبال من داخل إحدى القباب" },
-        { "photo": "zaytouna-terraces", "caption": "لقطة جوية لمدرّجات مزرعة الزيتونة على سفوح الجبال" },
-        { "photo": "zaytouna-harvest", "caption": "ثمار المزرعة في سلة تقليدية" }
+        {
+          "photo": "zaytouna-greenhouse",
+          "caption": "تجربة زراعة عائلية داخل أحد البيوت المحمية"
+        },
+        {
+          "photo": "zaytouna-dome",
+          "caption": "إطلالة على الجبال من داخل إحدى القباب"
+        },
+        {
+          "photo": "zaytouna-terraces",
+          "caption": "لقطة جوية لمدرّجات مزرعة الزيتونة على سفوح الجبال"
+        },
+        {
+          "photo": "zaytouna-harvest",
+          "caption": "ثمار المزرعة في سلة تقليدية"
+        }
       ],
       "facts": [
         [
@@ -867,7 +1056,10 @@
       "category": "farms",
       "address": "الباحة - العقيق",
       "district": "العقيق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-16",
+      "description": "مزرعة سياحية بمرافق ترفيهية وأجواء ريفية.",
+      "map": "https://maps.app.goo.gl/Ryu3ZF5WT21wwtJMA"
     },
     {
       "id": "farms-17",
@@ -875,7 +1067,10 @@
       "category": "farms",
       "address": "الباحة - القرى",
       "district": "القرى",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-17",
+      "description": "مزرعة ريفية بأجواء عائلية وأشجار الفاكهة.",
+      "map": "https://maps.app.goo.gl/M3j37UxRoqTUf5mD7"
     },
     {
       "id": "farms-18",
@@ -883,7 +1078,10 @@
       "category": "farms",
       "address": "الباحة - القرى",
       "district": "القرى",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=15",
+      "photo": "guide-farms-18",
+      "description": "وجهة ريفية هادئة توفر أجواء طبيعية ومساحات خضراء مناسبة للاسترخاء والاستمتاع بالهواء الطلق مع العائلة والأصدقاء",
+      "map": "https://maps.app.goo.gl/tuvJP4NR3SmNH86E9"
     },
     {
       "id": "ibn-raqoush-palace",
@@ -893,11 +1091,17 @@
       "district": "الباحة",
       "description": "شُيّد القصر عام 1249هـ على سفح تلّة في قرية بني سار شمال مدينة الباحة. ويضمّ خمسة بيوت حجرية، ودارًا للضيافة يتقدّمها مجلس زهران.",
       "visitStatus": "مغلق مؤقتًا",
-      "coordinates": [20.101534, 41.445842],
+      "coordinates": [
+        20.101534,
+        41.445842
+      ],
       "map": "https://www.google.com/maps/search/?api=1&query=20.101534,41.445842",
       "photo": "ibn-raqoush-palace",
       "gallery": [
-        { "photo": "ibn-raqoush-palace", "caption": "المباني الحجرية لقصر بن رقوش على سفح التل في بني سار" }
+        {
+          "photo": "ibn-raqoush-palace",
+          "caption": "المباني الحجرية لقصر بن رقوش على سفح التل في بني سار"
+        }
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/ben-rakosh-historic-palace-in-al-baha",
       "sourceLabel": "روح السعودية"
@@ -935,9 +1139,18 @@
       "map": "https://www.google.com/maps/search/?api=1&query=19.9449832,41.5610161",
       "photo": "alabadil-houses",
       "gallery": [
-        { "photo": "alabadil-houses", "caption": "البيوت الحجرية في قرية العبادل" },
-        { "photo": "alabadil-lane", "caption": "ممر بين البيوت الحجرية في قرية العبادل" },
-        { "photo": "alabadil-roof", "caption": "العوارض الخشبية والجدران الحجرية في القرية" }
+        {
+          "photo": "alabadil-houses",
+          "caption": "البيوت الحجرية في قرية العبادل"
+        },
+        {
+          "photo": "alabadil-lane",
+          "caption": "ممر بين البيوت الحجرية في قرية العبادل"
+        },
+        {
+          "photo": "alabadil-roof",
+          "caption": "العوارض الخشبية والجدران الحجرية في القرية"
+        }
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/alabadil-heritage-village",
       "sourceLabel": "روح السعودية"
@@ -956,10 +1169,22 @@
       "map": "https://www.google.com/maps/search/?api=1&query=20.012245,41.497685",
       "photo": "almalad-forts-aerial",
       "gallery": [
-        { "photo": "almalad-forts-aerial", "caption": "لقطة جوية لحصني الأخوين وقرية الملد" },
-        { "photo": "almalad-forts-traditions", "caption": "الأزياء التقليدية بجوار المباني الحجرية في قرية الملد" },
-        { "photo": "almalad-forts-hospitality", "caption": "جلسة ضيافة وأطباق شعبية في قرية الملد" },
-        { "photo": "almalad-forts-performance", "caption": "عرض شعبي في قرية الملد" }
+        {
+          "photo": "almalad-forts-aerial",
+          "caption": "لقطة جوية لحصني الأخوين وقرية الملد"
+        },
+        {
+          "photo": "almalad-forts-traditions",
+          "caption": "الأزياء التقليدية بجوار المباني الحجرية في قرية الملد"
+        },
+        {
+          "photo": "almalad-forts-hospitality",
+          "caption": "جلسة ضيافة وأطباق شعبية في قرية الملد"
+        },
+        {
+          "photo": "almalad-forts-performance",
+          "caption": "عرض شعبي في قرية الملد"
+        }
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/al-akhawain-castle-in-almald-village-al-baha",
       "sourceLabel": "روح السعودية"
@@ -971,20 +1196,41 @@
       "address": "الأطاولة، محافظة القرى 65792",
       "district": "القرى",
       "description": "قرية حجرية تشتهر بسوق ربوع قريش.",
-      "coordinates": [20.250397, 41.3616835],
+      "coordinates": [
+        20.250397,
+        41.3616835
+      ],
       "map": "https://www.google.com/maps/search/?api=1&query=20.250397,41.3616835",
       "photo": "alatawilah-houses",
       "gallery": [
-        { "photo": "alatawilah-houses", "caption": "البيوت الحجرية والسلالم في قرية الأطاولة" },
-        { "photo": "alatawilah-square", "caption": "ساحة القرية الحجرية بجوار متحف الشملاني" },
-        { "photo": "alatawilah-crafts", "caption": "عرض الحرف والمنتجات التراثية في الأطاولة" },
-        { "photo": "alatawilah-market", "caption": "التوابل والمنتجات المحلية في أحد أركان السوق" }
+        {
+          "photo": "alatawilah-houses",
+          "caption": "البيوت الحجرية والسلالم في قرية الأطاولة"
+        },
+        {
+          "photo": "alatawilah-square",
+          "caption": "ساحة القرية الحجرية بجوار متحف الشملاني"
+        },
+        {
+          "photo": "alatawilah-crafts",
+          "caption": "عرض الحرف والمنتجات التراثية في الأطاولة"
+        },
+        {
+          "photo": "alatawilah-market",
+          "caption": "التوابل والمنتجات المحلية في أحد أركان السوق"
+        }
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/al-atawilah-heritage-village",
       "sourceLabel": "روح السعودية",
       "facts": [
-        ["يُعرف أيضًا باسم", "القرية الأثرية بالأطاولة"],
-        ["التواصل والحجز", "هاتف: 966-55-192-5605"]
+        [
+          "يُعرف أيضًا باسم",
+          "القرية الأثرية بالأطاولة"
+        ],
+        [
+          "التواصل والحجز",
+          "هاتف: 966-55-192-5605"
+        ]
       ]
     },
     {
@@ -996,16 +1242,31 @@
       "description": "متحف تراثي في بني كبير يضم بيوتًا حجرية مُرمّمة تعرض أثاثًا قديمًا وأدوات منزلية وعملات ورقية، وتعرّف مجالسه الشعبية الزوّار بتقاليد الضيافة في الباحة.",
       "photo": "bayt-alayed-courtyard",
       "gallery": [
-        { "photo": "bayt-alayed-courtyard", "caption": "فناء متحف بيت العايد مضاءً ليلًا" },
-        { "photo": "bayt-alayed-interior", "caption": "باب خشبي مزخرف يفتح على إحدى غرف المتحف" },
-        { "photo": "bayt-alayed-majlis", "caption": "جلسة شعبية تحت سقف خشبي تطل على الفناء" }
+        {
+          "photo": "bayt-alayed-courtyard",
+          "caption": "فناء متحف بيت العايد مضاءً ليلًا"
+        },
+        {
+          "photo": "bayt-alayed-interior",
+          "caption": "باب خشبي مزخرف يفتح على إحدى غرف المتحف"
+        },
+        {
+          "photo": "bayt-alayed-majlis",
+          "caption": "جلسة شعبية تحت سقف خشبي تطل على الفناء"
+        }
       ],
-      "coordinates": [19.9444396, 41.5651054],
+      "coordinates": [
+        19.9444396,
+        41.5651054
+      ],
       "map": "https://www.google.com/maps/search/?api=1&query=19.9444396,41.5651054",
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/al-ayed-heritage-museum",
       "sourceLabel": "روح السعودية",
       "facts": [
-        ["يُعرف أيضًا باسم", "نزل العائد"]
+        [
+          "يُعرف أيضًا باسم",
+          "نزل العائد"
+        ]
       ]
     },
     {
@@ -1014,7 +1275,10 @@
       "category": "museums",
       "address": "الباحة - الأطاولة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Heritage&type=12"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Heritage&type=12",
+      "photo": "guide-museums-02",
+      "description": "متحف يعرض تراث المنطقة.",
+      "map": "https://maps.app.goo.gl/BKMmZVEN1AxN7j9X8"
     },
     {
       "id": "museums-03",
@@ -1025,12 +1289,30 @@
       "description": "أسّس ناصر الفيان هذا المتحف في قرية الأطاولة، وبناه على طراز بيوت الباحة الحجرية القديمة. تعرض غرفه مخطوطات إسلامية وعملات قديمة ومنسوجات وأدوات من الحياة اليومية، ويضمّ مقهى بجلسات شعبية.",
       "photo": "fayan-art",
       "gallery": [
-        { "photo": "fayan-art", "caption": "ركن الرسم داخل متحف الفيان للتراث" },
-        { "photo": "fayan-courtyard", "caption": "زائران في ساحة المتحف أمام البرج الحجري" },
-        { "photo": "fayan-entrance", "caption": "بوابة متحف ناصر الفيان" },
-        { "photo": "fayan-architecture", "caption": "المبنى الحجري للمتحف من الفناء الداخلي" },
-        { "photo": "fayan-textiles", "caption": "منسوجات شعبية معروضة في ساحة المتحف" },
-        { "photo": "fayan-room", "caption": "غرفة بتفاصيل نسيج تراثي" }
+        {
+          "photo": "fayan-art",
+          "caption": "ركن الرسم داخل متحف الفيان للتراث"
+        },
+        {
+          "photo": "fayan-courtyard",
+          "caption": "زائران في ساحة المتحف أمام البرج الحجري"
+        },
+        {
+          "photo": "fayan-entrance",
+          "caption": "بوابة متحف ناصر الفيان"
+        },
+        {
+          "photo": "fayan-architecture",
+          "caption": "المبنى الحجري للمتحف من الفناء الداخلي"
+        },
+        {
+          "photo": "fayan-textiles",
+          "caption": "منسوجات شعبية معروضة في ساحة المتحف"
+        },
+        {
+          "photo": "fayan-room",
+          "caption": "غرفة بتفاصيل نسيج تراثي"
+        }
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/al-fian-heritage-museum",
       "sourceLabel": "روح السعودية"
@@ -1041,7 +1323,10 @@
       "category": "museums",
       "address": "الباحة - المخواه",
       "district": "المخواة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Heritage&type=12"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Heritage&type=12",
+      "photo": "guide-museums-04",
+      "description": "متحف يعرض تراث المنطقة وقطع أثرية.",
+      "map": "https://maps.app.goo.gl/xpJfHp63DhZXtqGH9"
     },
     {
       "id": "museums-05",
@@ -1049,7 +1334,10 @@
       "category": "museums",
       "address": "الباحة- بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Heritage&type=12"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Heritage&type=12",
+      "photo": "guide-museums-05",
+      "description": "متحف يعرض تراث المنطقة.",
+      "map": "https://maps.app.goo.gl/BZp7XP4bvh8qY3fw6"
     },
     {
       "id": "museums-06",
@@ -1057,7 +1345,10 @@
       "category": "museums",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Heritage&type=12"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Heritage&type=12",
+      "photo": "guide-museums-06",
+      "description": "يحتوي على أدوات تمثل الحياة القديمة والزراعة والصناعة.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%A3%D8%AE%D9%88%D9%8A%D9%86%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "museums-07",
@@ -1067,14 +1358,23 @@
       "district": "الباحة",
       "description": "متحف يوثّق تاريخ الباحة وتراثها. خُصّصت قاعاته الثماني لعرض مقتنيات أثرية تمتدّ من العصر الحجري إلى العصور الإسلامية.",
       "visitStatus": "تحقّق من إتاحة الزيارة قبل التوجّه",
-      "coordinates": [20.024783, 41.443927],
+      "coordinates": [
+        20.024783,
+        41.443927
+      ],
       "map": "https://www.google.com/maps/search/?api=1&query=20.024783,41.443927",
       "photo": "albaha-regional-museum",
       "gallery": [
-        { "photo": "albaha-regional-museum", "caption": "الواجهة الحجرية لمتحف الباحة الإقليمي للآثار والتراث" }
+        {
+          "photo": "albaha-regional-museum",
+          "caption": "الواجهة الحجرية لمتحف الباحة الإقليمي للآثار والتراث"
+        }
       ],
       "facts": [
-        ["يُعرف أيضًا باسم", "المتحف المركزي في الباحة"]
+        [
+          "يُعرف أيضًا باسم",
+          "المتحف المركزي في الباحة"
+        ]
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/al-baha-museum",
       "sourceLabel": "روح السعودية"
@@ -1138,7 +1438,10 @@
       "category": "museums",
       "address": "الباحة - المندق",
       "district": "المندق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Heritage&type=12"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Heritage&type=12",
+      "photo": "guide-museums-12",
+      "description": "متحف يعرض تاريخ المنطقة وحياة الأجداد.",
+      "map": "https://maps.app.goo.gl/YGLSNeou1TqpKuJk9"
     },
     {
       "id": "museums-13",
@@ -1162,7 +1465,10 @@
       "category": "hotels",
       "address": "الباحة - بني سار",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=4"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=4",
+      "photo": "guide-hotels-01",
+      "description": "فندق بخدمات مميزة وأجواء مريحة.",
+      "map": "https://maps.app.goo.gl/U6ptXS6jauTZSowx5"
     },
     {
       "id": "hotels-02",
@@ -1189,7 +1495,10 @@
       "category": "hotels",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=4"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=4",
+      "photo": "guide-hotels-03",
+      "description": "فندق فاخر بأجواء راقية.",
+      "map": "https://maps.app.goo.gl/BaYTkzSXJVkTZCSA9"
     },
     {
       "id": "hotels-04",
@@ -1197,7 +1506,10 @@
       "category": "hotels",
       "address": "الباحة - شهبة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=4"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=4",
+      "photo": "guide-hotels-04",
+      "description": "فندق بخدمات مميزة وأجواء مريحة.",
+      "map": "https://maps.app.goo.gl/2UYxVZNRN3HHgnTW6"
     },
     {
       "id": "hotels-05",
@@ -1293,15 +1605,30 @@
       "description": "أكواخ وقباب زجاجية قرب غابة رغدان.",
       "photo": "makamaya-deer",
       "gallery": [
-        { "photo": "makamaya-deer", "caption": "الغزلان في الساحة الخارجية للمنتجع" },
-        { "photo": "makamaya-interior", "caption": "غرفة نوم بنوافذ بانورامية داخل إحدى الكبائن" },
-        { "photo": "makamaya-panorama", "caption": "إطلالة على قباب المنتجع وجبال الباحة" },
-        { "photo": "makamaya-cabin", "caption": "كابينة بواجهة زجاجية وجلسة خارجية" }
+        {
+          "photo": "makamaya-deer",
+          "caption": "الغزلان في الساحة الخارجية للمنتجع"
+        },
+        {
+          "photo": "makamaya-interior",
+          "caption": "غرفة نوم بنوافذ بانورامية داخل إحدى الكبائن"
+        },
+        {
+          "photo": "makamaya-panorama",
+          "caption": "إطلالة على قباب المنتجع وجبال الباحة"
+        },
+        {
+          "photo": "makamaya-cabin",
+          "caption": "كابينة بواجهة زجاجية وجلسة خارجية"
+        }
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/makamaya-resorts",
       "sourceLabel": "روح السعودية",
       "facts": [
-        ["التواصل والحجز", "هاتف: 966-55-844-5301 | حجز مباشر عبر الموقع الرسمي أو Booking.com أو الهاتف"]
+        [
+          "التواصل والحجز",
+          "هاتف: 966-55-844-5301 | حجز مباشر عبر الموقع الرسمي أو Booking.com أو الهاتف"
+        ]
       ]
     },
     {
@@ -1310,7 +1637,10 @@
       "category": "chalets",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5",
+      "photo": "guide-chalets-01",
+      "description": "فلل فندقية فاخرة بخدمات راقية.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D8%AA%D8%AC%D8%B9%20%D8%A7%D9%84%D8%B1%D9%8A%D9%81%20%D9%84%D9%84%D9%81%D9%84%D9%84%20%D8%A7%D9%84%D9%81%D9%86%D8%AF%D9%82%D9%8A%D8%A9%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "chalets-02",
@@ -1358,7 +1688,10 @@
       "category": "chalets",
       "address": "الباحة- بني سار",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5",
+      "photo": "guide-chalets-07",
+      "description": "أكواخ خشبية ريفية أصيلة.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D9%83%D9%88%D8%A7%D8%AE%20%D8%B3%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B1%D9%8A%D9%81%D9%8A%D8%A9%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "chalets-08",
@@ -1374,7 +1707,10 @@
       "category": "chalets",
       "address": "الباحة- بني سار",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5",
+      "photo": "guide-chalets-09",
+      "description": "منتجع بإطلالات خضراء وأجواء هادئة.",
+      "map": "https://maps.app.goo.gl/xHFoR7N5ECQZBqtt7"
     },
     {
       "id": "chalets-10",
@@ -1382,7 +1718,10 @@
       "category": "chalets",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5",
+      "photo": "guide-chalets-10",
+      "description": "وجهة مثالية للاسترخاء العائلي.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D9%84%D9%8A%D9%87%20%D8%A7%D9%84%D8%A8%D8%AF%D8%B1%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A8%D9%84%D8%AC%D8%B1%D8%B4%D9%8A%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "chalets-11",
@@ -1390,7 +1729,10 @@
       "category": "chalets",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5",
+      "photo": "guide-chalets-11",
+      "description": "منتجع بحدائق وأجواء عائلية بمحافظة بلجرشي.",
+      "map": "https://maps.app.goo.gl/z92eLXokukKTG9aDA"
     },
     {
       "id": "chalets-12",
@@ -1398,7 +1740,10 @@
       "category": "chalets",
       "address": "الباحة - العقيق",
       "district": "العقيق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5",
+      "photo": "guide-chalets-12",
+      "description": "شاليهات بإطلالات ساحرة.",
+      "map": "https://maps.app.goo.gl/VhUnMKFDiqhNut7m8"
     },
     {
       "id": "chalets-13",
@@ -1445,7 +1790,10 @@
       "category": "chalets",
       "address": "الباحة - العقيق",
       "district": "العقيق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=5",
+      "photo": "guide-chalets-16",
+      "description": "شاليه بإطلالات مميزة.",
+      "map": "https://maps.app.goo.gl/vjWyQ5KzYk3YNmFYA"
     },
     {
       "id": "restaurants-01",
@@ -1483,7 +1831,9 @@
           "التصنيف في الدليل",
           "أطباق لبنانية"
         ]
-      ]
+      ],
+      "photo": "guide-restaurants-02",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D8%B3%D8%AA%D8%A7%D9%86%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "restaurants-03",
@@ -1499,7 +1849,10 @@
       "category": "restaurants",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7",
+      "photo": "guide-restaurants-04",
+      "description": "مطعم بأطباق شعبية متنوعة.",
+      "map": "https://maps.app.goo.gl/oeMJdVk63EK3CEh88"
     },
     {
       "id": "restaurants-05",
@@ -1507,7 +1860,10 @@
       "category": "restaurants",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7",
+      "photo": "guide-restaurants-05",
+      "description": "سلسلة بيتزا عالمية.",
+      "map": "https://maps.app.goo.gl/pa39UoxXxg4mFVz78"
     },
     {
       "id": "restaurants-06",
@@ -1515,7 +1871,10 @@
       "category": "restaurants",
       "address": "الباحة - طريق بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7",
+      "photo": "guide-restaurants-06",
+      "description": "سلسلة بيتزا عالمية.",
+      "map": "https://maps.app.goo.gl/TPMMscNBjioAG7Mu7"
     },
     {
       "id": "restaurants-07",
@@ -1523,7 +1882,10 @@
       "category": "restaurants",
       "address": "الباحة - طريق العقيق",
       "district": "العقيق",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7",
+      "photo": "guide-restaurants-07",
+      "description": "سلسلة دجاج مشوي شهيرة.",
+      "map": "https://maps.app.goo.gl/M1gg4rkiUQcMJmTFA"
     },
     {
       "id": "restaurants-08",
@@ -1531,7 +1893,10 @@
       "category": "restaurants",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7",
+      "photo": "guide-restaurants-08",
+      "description": "سلسلة دجاج مقلي شهيرة.",
+      "map": "https://maps.app.goo.gl/1anT4MAf7yauiXxj9"
     },
     {
       "id": "restaurants-09",
@@ -1563,7 +1928,10 @@
       "category": "restaurants",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?type=7",
+      "photo": "guide-restaurants-12",
+      "description": "مطعم برجر ووجبات عصرية.",
+      "map": "https://maps.app.goo.gl/4qq3on8rdbe2mAKBA"
     },
     {
       "id": "restaurants-13",
@@ -1588,19 +1956,43 @@
       "address": "وسط مدينة الباحة",
       "district": "الباحة",
       "description": "مطعم ومقهى بطابع أندلسي في وسط الباحة، يقدّم أطباقًا عالمية وقهوة وحلويات في جلسات داخلية وخارجية.",
-      "coordinates": [20.0045625, 41.4604375],
+      "coordinates": [
+        20.0045625,
+        41.4604375
+      ],
       "map": "https://maps.app.goo.gl/wEL7jp6SNTPPPMot7",
       "photo": "soul-facade",
       "gallery": [
-        { "photo": "soul-facade", "caption": "الواجهة الحجرية والفناء الخارجي لمطعم سول" },
-        { "photo": "soul-dining-room", "caption": "جلسات داخلية في مطعم سول" },
-        { "photo": "soul-window-seating", "caption": "جلسة بجوار النوافذ المطلة على الأشجار" },
-        { "photo": "soul-main-hall", "caption": "قاعة الطعام الرئيسية في سول" },
-        { "photo": "soul-table", "caption": "تشكيلة من أطباق مطعم سول" }
+        {
+          "photo": "soul-facade",
+          "caption": "الواجهة الحجرية والفناء الخارجي لمطعم سول"
+        },
+        {
+          "photo": "soul-dining-room",
+          "caption": "جلسات داخلية في مطعم سول"
+        },
+        {
+          "photo": "soul-window-seating",
+          "caption": "جلسة بجوار النوافذ المطلة على الأشجار"
+        },
+        {
+          "photo": "soul-main-hall",
+          "caption": "قاعة الطعام الرئيسية في سول"
+        },
+        {
+          "photo": "soul-table",
+          "caption": "تشكيلة من أطباق مطعم سول"
+        }
       ],
       "facts": [
-        ["ساعات العمل", "يوميًا من 7 صباحًا إلى منتصف الليل"],
-        ["يُعرف أيضًا باسم", "سول كافي (Soul)"]
+        [
+          "ساعات العمل",
+          "يوميًا من 7 صباحًا إلى منتصف الليل"
+        ],
+        [
+          "يُعرف أيضًا باسم",
+          "سول كافي (Soul)"
+        ]
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/soul",
       "sourceLabel": "روح السعودية"
@@ -1614,7 +2006,10 @@
       "description": "مشاوي وأطباق أرز وسلطات طازجة، بطابع يجمع بين الضيافة السعودية والطهي العصري.",
       "photo": "meshraq",
       "gallery": [
-        { "photo": "meshraq", "caption": "أطباق مطعم مشراق" }
+        {
+          "photo": "meshraq",
+          "caption": "أطباق مطعم مشراق"
+        }
       ],
       "source": "https://baha.gov.sa/ar/Albums/Sites?type=7"
     },
@@ -1624,7 +2019,10 @@
       "category": "cafes",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8",
+      "photo": "guide-cafes-01",
+      "description": "تجربة قهوة مميزة بأجواء راقية.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D9%8A%D8%B4%D9%8A%D9%88%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "cafes-02",
@@ -1640,7 +2038,10 @@
       "category": "cafes",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8",
+      "photo": "guide-cafes-03",
+      "description": "مقهى هادئ بقهوة مختصة.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%84%D9%85%D8%A7%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "cafes-04",
@@ -1656,7 +2057,10 @@
       "category": "cafes",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8",
+      "photo": "guide-cafes-05",
+      "description": "مقهى بأجواء عصرية مستوحاة من الثمانينات.",
+      "map": "https://www.google.com/maps/search/?api=1&query=80Z%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "cafes-06",
@@ -1664,7 +2068,10 @@
       "category": "cafes",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8",
+      "photo": "guide-cafes-06",
+      "description": "مقهى عصري بتصميم أنيق.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%8A%D9%86%D9%8A%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "cafes-07",
@@ -1672,7 +2079,10 @@
       "category": "cafes",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8",
+      "photo": "guide-cafes-07",
+      "description": "مقهى ومخبوزات بمحافظة بلجرشي بأجواء عصرية وجلسات مريحة.",
+      "map": "https://maps.app.goo.gl/HWYNbqaRFhZbLmED9"
     },
     {
       "id": "cafes-09",
@@ -1688,7 +2098,10 @@
       "category": "cafes",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8",
+      "photo": "guide-cafes-10",
+      "description": "مقهى عصري بأجواء مميزة.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A7%D9%88%D8%B1%D9%88%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "cafes-11",
@@ -1696,7 +2109,10 @@
       "category": "cafes",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8",
+      "photo": "guide-cafes-11",
+      "description": "مقهى عصري بقهوة مختصة.",
+      "map": "https://maps.app.goo.gl/xcHp8DuHN2YADY4c6"
     },
     {
       "id": "cafes-12",
@@ -1705,15 +2121,27 @@
       "address": "حي الباهر، مدينة الباحة",
       "district": "الباحة",
       "description": "مقهى للقهوة المختصة في حي الباهر، يقدّم مخبوزات طازجة ووجبات خفيفة مع جلسات داخلية وخارجية.",
-      "coordinates": [20.0225573, 41.4719223],
+      "coordinates": [
+        20.0225573,
+        41.4719223
+      ],
       "map": "https://maps.app.goo.gl/gFA5WJsv58okwHjz9",
       "photo": "bocca-facade",
       "gallery": [
-        { "photo": "bocca-facade", "caption": "الواجهة الزجاجية لمقهى بوكا دي كافيه في حي الباهر" }
+        {
+          "photo": "bocca-facade",
+          "caption": "الواجهة الزجاجية لمقهى بوكا دي كافيه في حي الباهر"
+        }
       ],
       "facts": [
-        ["ساعات العمل المنشورة", "السبت إلى الخميس من 6:30 صباحًا، والجمعة من 2 ظهرًا. الإغلاق الساعة 2:30 فجر اليوم التالي."],
-        ["يُعرف أيضًا باسم", "مقهى بوكا (Bocca)"]
+        [
+          "ساعات العمل المنشورة",
+          "السبت إلى الخميس من 6:30 صباحًا، والجمعة من 2 ظهرًا. الإغلاق الساعة 2:30 فجر اليوم التالي."
+        ],
+        [
+          "يُعرف أيضًا باسم",
+          "مقهى بوكا (Bocca)"
+        ]
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/bocca-di-cafe",
       "sourceLabel": "روح السعودية"
@@ -1724,7 +2152,10 @@
       "category": "cafes",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8",
+      "photo": "guide-cafes-13",
+      "description": "مقهى بطابع عصري وقائمة متنوعة.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%88%D8%B2%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "cafes-14",
@@ -1732,7 +2163,10 @@
       "category": "cafes",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8",
+      "photo": "guide-cafes-14",
+      "description": "مقهى أنيق بأجواء إيطالية.",
+      "map": "https://maps.app.goo.gl/iAVMEXAQAmxbaW18A"
     },
     {
       "id": "cafes-15",
@@ -1764,7 +2198,10 @@
       "category": "cafes",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=8",
+      "photo": "guide-cafes-10",
+      "description": "مقهى عصري بأجواء مميزة.",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A7%D9%88%D8%B1%D9%88%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "suhail-viewpoint-cafe",
@@ -1773,18 +2210,39 @@
       "address": "مركز بني كبير، طريق الباحة–بلجرشي",
       "district": "بلجرشي",
       "description": "مقهى جبلي في بني كبير على طريق الباحة إلى بلجرشي. تُقدّم فيه القهوة المختصة والشاي في جلسات مفتوحة تطلّ على قرى المنطقة وأوديتها.",
-      "coordinates": [19.950876, 41.528123],
+      "coordinates": [
+        19.950876,
+        41.528123
+      ],
       "map": "https://www.google.com/maps/search/?api=1&query=19.950876,41.528123",
       "photo": "suhail-lookout",
       "gallery": [
-        { "photo": "suhail-lookout", "caption": "منصة الرصد في مطل سهيل" },
-        { "photo": "suhail-entrance", "caption": "الممرّ المؤدّي إلى المقهى تحت مظلات مزخرفة بالخط العربي" },
-        { "photo": "suhail-terrace", "caption": "جلسات المقهى الخارجية المطلة على الجبال" },
-        { "photo": "suhail-coffee", "caption": "تحميص حبوب البن بأدوات تقليدية" }
+        {
+          "photo": "suhail-lookout",
+          "caption": "منصة الرصد في مطل سهيل"
+        },
+        {
+          "photo": "suhail-entrance",
+          "caption": "الممرّ المؤدّي إلى المقهى تحت مظلات مزخرفة بالخط العربي"
+        },
+        {
+          "photo": "suhail-terrace",
+          "caption": "جلسات المقهى الخارجية المطلة على الجبال"
+        },
+        {
+          "photo": "suhail-coffee",
+          "caption": "تحميص حبوب البن بأدوات تقليدية"
+        }
       ],
       "facts": [
-        ["ساعات العمل", "الاثنين إلى الخميس من 11 صباحًا، والجمعة إلى الأحد من 3 عصرًا. الإغلاق يوميًا الساعة 3 فجر اليوم التالي."],
-        ["يُعرف أيضًا باسم", "كوفي ومطل سهيل، شتوية سهيل"]
+        [
+          "ساعات العمل",
+          "الاثنين إلى الخميس من 11 صباحًا، والجمعة إلى الأحد من 3 عصرًا. الإغلاق يوميًا الساعة 3 فجر اليوم التالي."
+        ],
+        [
+          "يُعرف أيضًا باسم",
+          "كوفي ومطل سهيل، شتوية سهيل"
+        ]
       ],
       "source": "https://www.visitsaudi.com/ar/al-baha/attractions/suhail-viewpoint-and-cafe",
       "sourceLabel": "روح السعودية"
@@ -1795,7 +2253,10 @@
       "category": "malls",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=9"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=9",
+      "photo": "guide-malls-01",
+      "description": "مركز تسوق حديث يضم متاجر ومطاعم متنوعة.",
+      "map": "https://maps.app.goo.gl/S26WZy14VxM77msT7"
     },
     {
       "id": "malls-02",
@@ -1803,7 +2264,10 @@
       "category": "malls",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=9"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=9",
+      "photo": "guide-malls-02",
+      "description": "وجهة تسوق وترفيه متكاملة بطابع عصري.",
+      "map": "https://maps.app.goo.gl/TDb69zz96WMMRUYX8"
     },
     {
       "id": "malls-03",
@@ -1827,7 +2291,10 @@
       "category": "malls",
       "address": "الباحة",
       "district": "الباحة",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=9"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=9",
+      "photo": "guide-malls-05",
+      "description": "سلسلة أسواق تجزئة كبرى توفر منتجات غذائية واستهلاكية متنوعة بأسعار منافسة.",
+      "map": "https://maps.app.goo.gl/CKFWSsAzvFq67CMk6"
     },
     {
       "id": "malls-06",
@@ -1835,7 +2302,10 @@
       "category": "malls",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=9"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=9",
+      "photo": "guide-malls-06",
+      "description": "مركز تسوق يوفر متاجر ومرافق خدمية.",
+      "map": "https://maps.app.goo.gl/gzcdY9tgbvJzmQvZ7"
     },
     {
       "id": "malls-07",
@@ -1851,7 +2321,10 @@
       "category": "malls",
       "address": "الباحة - بلجرشي",
       "district": "بلجرشي",
-      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=9"
+      "source": "https://baha.gov.sa/ar/Albums/Sites?category=Entertainment&type=9",
+      "photo": "guide-malls-08",
+      "description": "مجمع أبو الخير وجهة تضم مجموعة من المحلات والخدمات لتلبية احتياجات الزوار في موقع واحد وتوفر تجربة تسوق مريحة",
+      "map": "https://maps.app.goo.gl/XAoHXGi5q3vffufy8?g_st=ic"
     },
     {
       "id": "malls-09",
@@ -1884,7 +2357,8 @@
           "بحيرة ونوافير وألعاب أطفال ومطعم ومقاهٍ"
         ]
       ],
-      "trip": "park-shorouq"
+      "trip": "park-shorouq",
+      "photo": "guide-park-shorouq"
     },
     {
       "id": "khulb",
@@ -1943,7 +2417,8 @@
           "أمانة منطقة الباحة"
         ]
       ],
-      "trip": "khairah-forest-park"
+      "trip": "khairah-forest-park",
+      "photo": "guide-khairah-forest-park"
     },
     {
       "id": "tuesday-market",
@@ -1966,7 +2441,9 @@
           "المعروضات",
           "منتجات محلية ومصنوعات شعبية من تهامة"
         ]
-      ]
+      ],
+      "photo": "guide-tuesday-market",
+      "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1%20%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9%20-%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D9%85%D8%AE%D9%88%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9"
     },
     {
       "id": "saturday-market",
@@ -1976,9 +2453,18 @@
       "district": "بلجرشي",
       "photo": "saturday-market-alley",
       "gallery": [
-        { "photo": "saturday-market-alley", "caption": "ممر حجري في سوق السبت التاريخي ببلجرشي" },
-        { "photo": "saturday-market-spices", "caption": "أكياس التوابل والأعشاب المعروضة في السوق" },
-        { "photo": "saturday-market-dallah", "caption": "دلال القهوة التقليدية والمنتجات المعروضة في السوق" }
+        {
+          "photo": "saturday-market-alley",
+          "caption": "ممر حجري في سوق السبت التاريخي ببلجرشي"
+        },
+        {
+          "photo": "saturday-market-spices",
+          "caption": "أكياس التوابل والأعشاب المعروضة في السوق"
+        },
+        {
+          "photo": "saturday-market-dallah",
+          "caption": "دلال القهوة التقليدية والمنتجات المعروضة في السوق"
+        }
       ],
       "source": "https://saudipedia.com/أين-يقع-سوق-السبت-التاريخي؟",
       "description": "سوق شعبي أسبوعي في بلجرشي، يبيع فيه التجار العسل والسمن والمنتجات الزراعية والمشغولات اليدوية.",
@@ -2005,9 +2491,18 @@
       "district": "بني حسن",
       "photo": "gamra-aerial",
       "gallery": [
-        { "photo": "gamra-aerial", "caption": "إطلالة جوية على منتجع قمرة الجبلي" },
-        { "photo": "gamra-terraces", "caption": "الجلسات المظللة على سفح جبل خيرة" },
-        { "photo": "gamra-night", "caption": "منتجع قمرة الجبلي ليلًا" }
+        {
+          "photo": "gamra-aerial",
+          "caption": "إطلالة جوية على منتجع قمرة الجبلي"
+        },
+        {
+          "photo": "gamra-terraces",
+          "caption": "الجلسات المظللة على سفح جبل خيرة"
+        },
+        {
+          "photo": "gamra-night",
+          "caption": "منتجع قمرة الجبلي ليلًا"
+        }
       ],
       "source": "https://www.gamramountainresort.com/where-we-are/",
       "coordinates": [

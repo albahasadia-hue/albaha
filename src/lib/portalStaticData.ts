@@ -1391,15 +1391,15 @@ export const cityStoryFilters: [string, string, string][] = [
 
 export const tourGuideCategoryMedia: Record<string, string[]> = {
   parks: ['parks', 'mountainCover'],
-  water: ['guide-water'],
-  farms: ['terraces'],
-  heritage: ['villages', 'ain'],
-  museums: ['guide-museum'],
-  hotels: ['guide-hotel'],
-  chalets: ['guide-chalet'],
-  restaurants: ['guide-dining', 'guide-dining-alt'],
-  cafes: ['guide-coffee', 'guide-coffee-alt'],
-  malls: ['guide-shopping'],
+  water: ['guide-khairah-waterfall', 'guide-sharashir'],
+  farms: ['almond-farm-grounds', 'guide-farms-02'],
+  heritage: ['dhee-ain-village-visit', 'alabadil-houses'],
+  museums: ['guide-museums-12', 'guide-museums-06'],
+  hotels: ['cloud-city-facade', 'sakura-facade'],
+  chalets: ['gamra-aerial', 'guide-chalets-07'],
+  restaurants: ['fifth-season-dining', 'guide-restaurants-02'],
+  cafes: ['guide-cafes-01', 'guide-cafes-10'],
+  malls: ['guide-malls-01', 'guide-malls-02'],
 };
 
 export const tourGuideCategoryIcons: Record<string, string> = {
