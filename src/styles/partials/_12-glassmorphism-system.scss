@@ -2113,9 +2113,9 @@ body:has(#homeView[hidden]) #header .nav-icon:is(:hover, :focus-visible),
   background: linear-gradient(
     180deg,
     transparent 0%,
-    transparent 60%,
-    rgba(6, 26, 51, 0.22) 78%,
-    rgba(4, 18, 36, 0.64) 100%
+    rgba(6, 26, 51, 0.06) 50%,
+    rgba(6, 26, 51, 0.32) 75%,
+    rgba(4, 18, 36, 0.74) 100%
   );
   cursor: pointer;
   opacity: 1;
@@ -2784,36 +2784,36 @@ body:has(#homeView[hidden]) #header .nav-icon:is(:hover, :focus-visible),
        (Strictly preserves #experiences / "عش المتعة" overlays untouched)
    ========================================================================== */
 
-/* A. Tour Guide (/guide) — Brighter, radiant landmark & category photos */
+/* A. Tour Guide (/guide) — Radiant photography with subtle bottom legibility tint */
 .tour-guide-card-media::after {
   background: linear-gradient(
     180deg,
-    transparent 0%,
-    transparent 48%,
-    rgba(6, 26, 51, 0.28) 74%,
-    rgba(5, 21, 39, 0.66) 100%
+    rgba(6, 26, 51, 0.05) 0%,
+    rgba(6, 26, 51, 0.08) 44%,
+    rgba(6, 26, 51, 0.36) 72%,
+    rgba(5, 21, 39, 0.76) 100%
   ) !important;
 }
 
 .tour-guide-category::after {
   background: linear-gradient(
     180deg,
-    rgba(6, 26, 51, 0.02) 0%,
-    rgba(6, 26, 51, 0.18) 54%,
-    rgba(5, 21, 39, 0.58) 100%
+    rgba(6, 26, 51, 0.06) 0%,
+    rgba(6, 26, 51, 0.28) 52%,
+    rgba(5, 21, 39, 0.7) 100%
   ) !important;
 }
 
 .tour-guide-cover-media .ab-showcase-stage::after {
   background:
-    linear-gradient(to left, rgba(8, 57, 82, 0.42), rgba(8, 57, 82, 0.08) 24%, transparent 52%),
-    linear-gradient(0deg, rgba(5, 21, 39, 0.42), transparent 38%) !important;
+    linear-gradient(to left, rgba(8, 57, 82, 0.5), rgba(8, 57, 82, 0.14) 26%, transparent 54%),
+    linear-gradient(0deg, rgba(5, 21, 39, 0.52), transparent 40%) !important;
 }
 
 .tour-guide-cover-media::after {
   background:
-    linear-gradient(180deg, rgba(10, 46, 92, 0.34), transparent 44%),
-    linear-gradient(0deg, rgba(6, 26, 51, 0.4), transparent 40%) !important;
+    linear-gradient(180deg, rgba(10, 46, 92, 0.42), transparent 46%),
+    linear-gradient(0deg, rgba(6, 26, 51, 0.5), transparent 42%) !important;
 }
 
 .tour-guide-card-body h4,
@@ -2822,42 +2822,42 @@ body:has(#homeView[hidden]) #header .nav-icon:is(:hover, :focus-visible),
   text-shadow: 0 1px 6px rgba(4, 16, 32, 0.85) !important;
 }
 
-/* B. Homepage & Subpage Photos — Lightened overlays (excluding #experiences) */
+/* B. Homepage & Subpage Photos — Balanced subtle overlays (excluding #experiences) */
 #home .hero-lens {
   background: linear-gradient(
     0deg,
-    rgba(4, 17, 30, 0.58) 0%,
-    rgba(4, 17, 30, 0.22) 24%,
-    rgba(4, 17, 30, 0.04) 44%,
-    transparent 60%
+    rgba(4, 17, 30, 0.68) 0%,
+    rgba(4, 17, 30, 0.3) 26%,
+    rgba(4, 17, 30, 0.08) 46%,
+    transparent 62%
   ) !important;
 }
 
 #discover .intro-reel-card::before {
   background: linear-gradient(
     to top,
-    rgba(6, 26, 51, 0.6) 0%,
-    rgba(6, 26, 51, 0.26) 42px,
-    transparent 88px
+    rgba(6, 26, 51, 0.7) 0%,
+    rgba(6, 26, 51, 0.35) 46px,
+    transparent 96px
   ) !important;
 }
 
 #destCarousel .dest-card {
   --card-overlay: linear-gradient(
     180deg,
-    transparent 50%,
-    color-mix(in srgb, var(--dest-tint) 14%, transparent) 68%,
-    color-mix(in srgb, var(--dest-tint) 52%, transparent) 86%,
-    color-mix(in srgb, var(--dest-shadow) 70%, transparent) 100%
+    transparent 46%,
+    color-mix(in srgb, var(--dest-tint) 22%, transparent) 66%,
+    color-mix(in srgb, var(--dest-tint) 60%, transparent) 85%,
+    color-mix(in srgb, var(--dest-shadow) 78%, transparent) 100%
   );
 }
 
 .destination-area::before {
   background: linear-gradient(
     180deg,
-    transparent 38%,
-    rgba(6, 26, 51, 0.18) 66%,
-    rgba(6, 26, 51, 0.56) 100%
+    transparent 34%,
+    rgba(6, 26, 51, 0.28) 64%,
+    rgba(6, 26, 51, 0.68) 100%
   ) !important;
 }
 
@@ -2866,10 +2866,10 @@ body:has(#homeView[hidden]) #header .nav-icon:is(:hover, :focus-visible),
     --card-overlay,
     linear-gradient(
       180deg,
-      transparent 0%,
-      transparent 48%,
-      rgba(6, 26, 51, 0.2) 72%,
-      rgba(5, 21, 39, 0.6) 100%
+      rgba(6, 26, 51, 0.04) 0%,
+      rgba(6, 26, 51, 0.06) 44%,
+      rgba(6, 26, 51, 0.3) 70%,
+      rgba(5, 21, 39, 0.72) 100%
     )
   ) !important;
 }
@@ -2878,17 +2878,17 @@ body:has(#homeView[hidden]) #header .nav-icon:is(:hover, :focus-visible),
   background: linear-gradient(
     180deg,
     transparent 0%,
-    rgba(4, 19, 38, 0.42) 52%,
-    rgba(4, 19, 38, 0.68) 100%
+    rgba(4, 19, 38, 0.5) 52%,
+    rgba(4, 19, 38, 0.76) 100%
   ) !important;
 }
 
 #visit-guide .guide-camp-banner {
   --card-overlay: linear-gradient(
     0deg,
-    rgba(3, 21, 38, 0.58) 0%,
-    rgba(7, 27, 53, 0.22) 32%,
-    transparent 58%
+    rgba(3, 21, 38, 0.68) 0%,
+    rgba(7, 27, 53, 0.3) 34%,
+    transparent 60%
   );
 }
 
@@ -2896,14 +2896,14 @@ body:has(#homeView[hidden]) #header .nav-icon:is(:hover, :focus-visible),
   background:
     linear-gradient(
       270deg,
-      rgba(6, 20, 38, 0.44) 0%,
-      rgba(8, 24, 44, 0.2) 52%,
-      rgba(8, 24, 44, 0.04) 100%
+      rgba(6, 20, 38, 0.54) 0%,
+      rgba(8, 24, 44, 0.28) 54%,
+      rgba(8, 24, 44, 0.08) 100%
     ),
     linear-gradient(
       180deg,
       transparent 0%,
-      rgba(5, 16, 30, 0.28) 100%
+      rgba(5, 16, 30, 0.38) 100%
     ) !important;
 }
 
@@ -2911,17 +2911,17 @@ body:has(#homeView[hidden]) #header .nav-icon:is(:hover, :focus-visible),
   background: linear-gradient(
     180deg,
     transparent 0%,
-    transparent 60%,
-    rgba(5, 21, 39, 0.5) 100%
+    rgba(5, 21, 39, 0.08) 54%,
+    rgba(5, 21, 39, 0.62) 100%
   ) !important;
 }
 
 .detail-gallery figcaption {
-  background: linear-gradient(transparent, rgba(6, 26, 51, 0.58)) !important;
+  background: linear-gradient(transparent, rgba(6, 26, 51, 0.68)) !important;
 }
 
 .season-card::after {
-  background: linear-gradient(180deg, transparent 40%, rgba(6, 26, 51, 0.54) 100%) !important;
+  background: linear-gradient(180deg, transparent 36%, rgba(6, 26, 51, 0.66) 100%) !important;
 }
 
 /* C. Staged Below-the-Fold Rendering — prioritizes Stage 1 Hero paint & responsiveness */
